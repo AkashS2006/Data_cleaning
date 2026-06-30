@@ -1,0 +1,851 @@
+OrderID,CustomerName,Email,City,Age,Product,UnitPrice,Quantity,OrderDate,Channel,Revenue,EmailMissing
+560,Mia Dubois,mia.dubois@example.com,Houston,31.0,Webcam Hd,145.03,5,2025-03-21,Online,725.15,False
+38,Sofia Ivanov,sofia.ivanov@example.com,New York,41.0,Desk Lamp,139.09,1,2024-12-09,Phone,139.09,False
+615,Noah Nguyen,noah.nguyen@example.com,Philadelphia,27.0,Webcam Hd,47.92,5,2024-05-04,In-Store,239.6,False
+170,Mateo Smith,mateo.smith@example.com,Houston,45.0,Monitor Arm,253.92,5,2025-04-22,In-Store,1269.6,False
+69,Ava Müller,ava.müller@example.com,Los Angeles,65.0,Wireless Mouse,108.35,3,2025-10-07,In-Store,325.05,False
+666,Ava Kowalski,ava.kowalski@example.com,Chicago,53.0,Wireless Mouse,267.27,2,2024-12-06,,534.54,False
+630,Maria Rossi,maria.rossi@example.com,Chicago,69.0,Monitor Arm,129.49,2,2024-09-21,Online,258.98,False
+570,Sofia Silva,,Chicago,57.0,Noise Cancelling Headphones,130.16,2,2024-01-15,Online,260.32,True
+660,Mateo Ivanov,mateo.ivanov@example.com,Los Angeles,45.0,Wireless Mouse,271.59,1,2024-03-25,,271.59,False
+728,Liam Nguyen,liam.nguyen@example.com,Chicago,57.0,Monitor Arm,57.61,5,2025-10-29,Online,288.05,False
+21,Lucas Hayes,lucas.hayes@example.com,Los Angeles,50.0,Wireless Mouse,190.94,3,2025-08-13,,572.82,False
+487,Elena Chen,,San Antonio,68.0,Mechanical Keyboard,119.26,4,2025-06-08,Phone,477.04,True
+16,Kenji Rossi,kenji.rossi@example.com,Philadelphia,22.0,Mechanical Keyboard,293.72,5,2024-09-14,,1468.6,False
+692,Elena Park,elena.park@example.com,Chicago,43.0,Mechanical Keyboard,205.21,3,2025-05-18,,615.63,False
+739,Chloe Hayes,chloe.hayes@example.com,Houston,22.0,Noise Cancelling Headphones,80.91,1,2024-01-19,Online,80.91,False
+193,Ava Khan,ava.khan@example.com,Houston,38.0,Noise Cancelling Headphones,163.19,3,2025-11-20,Online,489.57,False
+66,Lucas Hayes,lucas.hayes@example.com,Houston,28.0,Mechanical Keyboard,97.16,5,2025-12-09,Online,485.8,False
+597,Yusuf Dubois,yusuf.dubois@example.com,Houston,35.0,Wireless Mouse,32.33,3,2024-07-03,Online,96.99,False
+702,Maria Garcia,maria.garcia@example.com,San Diego,53.0,Mechanical Keyboard,32.07,3,2024-09-09,Online,96.21,False
+281,Sofia Hayes,sofia.hayes@example.com,San Antonio,45.0,Wireless Mouse,153.81,5,2025-08-06,Phone,769.05,False
+506,Diego Hayes,diego.hayes@example.com,Houston,60.0,Laptop Stand,118.66,1,2025-04-05,,118.66,False
+129,James Nguyen,james.nguyen@example.com,Phoenix,57.0,Laptop Stand,127.2,5,2025-04-22,,636.0,False
+334,James Chen,james.chen@example.com,Philadelphia,49.0,Webcam Hd,259.93,3,2025-07-21,In-Store,779.79,False
+403,Olivia Nguyen,olivia.nguyen@example.com,Los Angeles,19.0,Wireless Mouse,186.58,1,2024-01-08,In-Store,186.58,False
+144,James Kowalski,james.kowalski@example.com,Los Angeles,26.0,Noise Cancelling Headphones,155.0,1,2025-04-21,Phone,155.0,False
+173,Mia Khan,mia.khan@example.com,Houston,58.0,Desk Lamp,187.3,4,2025-02-23,In-Store,749.2,False
+459,Sofia Dubois,sofia.dubois@example.com,New York,20.0,Wireless Mouse,289.04,2,2024-04-16,Phone,578.08,False
+138,Priya Smith,priya.smith@example.com,San Antonio,54.0,Webcam Hd,182.59,1,2025-01-20,,182.59,False
+356,James Schmidt,james.schmidt@example.com,San Diego,45.0,Mechanical Keyboard,80.15,1,2025-07-15,In-Store,80.15,False
+318,Kenji Ivanov,kenji.ivanov@example.com,Philadelphia,28.0,Monitor Arm,134.04,1,2025-01-14,Online,134.04,False
+840,Maria Khan,,Los Angeles,42.0,Monitor Arm,50.24,3,2024-10-31,Online,150.72,True
+180,Liam Park,liam.park@example.com,Philadelphia,68.0,Noise Cancelling Headphones,252.47,5,2025-11-15,Online,1262.35,False
+813,Elena Costa,elena.costa@example.com,Phoenix,22.0,Mechanical Keyboard,47.09,5,2024-11-06,Online,235.45,False
+186,Lucas Nguyen,lucas.nguyen@example.com,San Antonio,43.0,Mechanical Keyboard,106.73,2,2024-03-13,Phone,213.46,False
+210,Sofia Smith,sofia.smith@example.com,Chicago,39.0,Desk Lamp,114.91,5,2024-10-22,,574.55,False
+617,Yusuf Müller,yusuf.müller@example.com,New York,59.0,Monitor Arm,81.12,2,2025-09-20,In-Store,162.24,False
+520,Ava Nguyen,ava.nguyen@example.com,Los Angeles,37.0,Desk Lamp,237.36,5,2024-09-27,Online,1186.8,False
+387,Elena Rossi,elena.rossi@example.com,Phoenix,37.0,Usb-C Hub,167.34,3,2025-09-13,In-Store,502.02,False
+336,Lucas Kowalski,lucas.kowalski@example.com,Chicago,44.0,Desk Lamp,147.07,3,2025-12-09,Phone,441.21,False
+547,Mateo Ivanov,mateo.ivanov@example.com,Chicago,37.0,Monitor Arm,23.87,2,2024-02-21,In-Store,47.74,False
+466,Maria Rossi,maria.rossi@example.com,Houston,45.0,Wireless Mouse,272.0,2,2024-10-26,Online,544.0,False
+161,Liam Dubois,liam.dubois@example.com,San Diego,50.0,Laptop Stand,54.76,4,2024-08-02,In-Store,219.04,False
+142,Priya Dubois,priya.dubois@example.com,Los Angeles,45.0,Laptop Stand,212.65,2,2024-03-18,In-Store,425.3,False
+372,Chloe Silva,chloe.silva@example.com,Houston,47.0,Webcam Hd,76.93,1,2025-05-20,Phone,76.93,False
+722,Priya Khan,priya.khan@example.com,San Diego,58.0,Laptop Stand,89.48,2,2025-05-17,In-Store,178.96,False
+557,Kenji Ivanov,kenji.ivanov@example.com,Chicago,39.0,Noise Cancelling Headphones,164.95,5,2024-01-18,Online,824.75,False
+627,Priya Smith,,San Antonio,45.0,Mechanical Keyboard,22.84,2,2025-04-13,,45.68,True
+159,James Costa,james.costa@example.com,Chicago,39.0,Mechanical Keyboard,19.66,1,2024-11-14,In-Store,19.66,False
+553,Mateo Rossi,,Phoenix,38.0,Mechanical Keyboard,282.62,5,2025-11-02,Online,1413.1,True
+717,Ava Smith,ava.smith@example.com,New York,47.0,Laptop Stand,215.17,5,2024-08-10,In-Store,1075.85,False
+754,Diego Dubois,,Chicago,26.0,Desk Lamp,80.64,3,2024-01-01,In-Store,241.92,True
+843,Lucas Schmidt,lucas.schmidt@example.com,Houston,22.0,Webcam Hd,239.8,1,2024-06-26,In-Store,239.8,False
+848,Priya Müller,priya.müller@example.com,Philadelphia,45.0,Desk Lamp,58.47,4,2025-08-13,Online,233.88,False
+463,Lucas Chen,lucas.chen@example.com,Philadelphia,51.0,Desk Lamp,157.96,4,2024-03-23,Online,631.84,False
+71,James Hayes,james.hayes@example.com,San Diego,29.0,Wireless Mouse,197.79,4,2025-07-23,Online,791.16,False
+712,Kenji Schmidt,kenji.schmidt@example.com,Chicago,63.0,Monitor Arm,75.39,5,2025-08-24,In-Store,376.95,False
+420,Chloe Park,chloe.park@example.com,Los Angeles,58.0,Laptop Stand,120.75,5,2024-03-11,Phone,603.75,False
+770,Olivia Khan,olivia.khan@example.com,Phoenix,18.0,Mechanical Keyboard,22.52,1,2025-02-10,,22.52,False
+824,Noah Silva,noah.silva@example.com,Houston,56.0,Monitor Arm,53.74,5,2024-07-30,In-Store,268.7,False
+383,Liam Khan,liam.khan@example.com,Chicago,49.0,Webcam Hd,133.78,3,2024-04-28,In-Store,401.34,False
+836,Lucas Müller,lucas.müller@example.com,Los Angeles,55.0,Webcam Hd,181.23,5,2024-01-22,,906.15,False
+341,Yusuf Chen,yusuf.chen@example.com,San Antonio,29.0,Mechanical Keyboard,108.55,1,2025-03-11,,108.55,False
+672,Chloe Ivanov,chloe.ivanov@example.com,Houston,27.0,Webcam Hd,209.06,2,2024-04-08,,418.12,False
+251,Yusuf Smith,yusuf.smith@example.com,New York,69.0,Desk Lamp,201.16,2,2025-07-07,Online,402.32,False
+206,James Silva,james.silva@example.com,Los Angeles,48.0,Noise Cancelling Headphones,211.87,4,2024-05-31,In-Store,847.48,False
+647,Mia Ivanov,mia.ivanov@example.com,San Antonio,45.0,Usb-C Hub,78.85,4,2025-11-16,Phone,315.4,False
+820,Maria Smith,maria.smith@example.com,Houston,47.0,Mechanical Keyboard,33.93,5,2025-01-08,Phone,169.65,False
+493,Olivia Chen,olivia.chen@example.com,San Diego,42.0,Monitor Arm,217.62,2,2024-06-03,Online,435.24,False
+165,Olivia Rossi,olivia.rossi@example.com,San Diego,57.0,Monitor Arm,161.11,1,2024-09-18,In-Store,161.11,False
+807,Yusuf Silva,YUSUF.SILVA@EXAMPLE.COM,San Antonio,67.0,Monitor Arm,295.04,4,2025-03-30,Phone,1180.16,False
+143,Sofia Khan,,Chicago,21.0,Usb-C Hub,56.13,4,2025-01-21,Online,224.52,True
+110,Chloe Hayes,chloe.hayes@example.com,San Antonio,55.0,Mechanical Keyboard,33.37,4,2025-09-06,Online,133.48,False
+756,Noah Dubois,noah.dubois@example.com,Chicago,59.0,Desk Lamp,204.55,5,2025-07-25,In-Store,1022.75,False
+316,Liam Ivanov,liam.ivanov@example.com,San Diego,33.0,Wireless Mouse,61.44,2,2025-03-05,Phone,122.88,False
+184,Chloe Rossi,chloe.rossi@example.com,San Diego,25.0,Laptop Stand,149.47,3,2025-07-22,,448.41,False
+205,Lucas Khan,lucas.khan@example.com,Houston,42.0,Usb-C Hub,238.98,2,2025-01-18,Online,477.96,False
+194,Olivia Garcia,olivia.garcia@example.com,San Diego,23.0,Webcam Hd,166.81,3,2024-10-09,Phone,500.43,False
+816,Diego Dubois,diego.dubois@example.com,Chicago,56.0,Laptop Stand,98.35,4,2025-08-10,In-Store,393.4,False
+75,Mateo Schmidt,mateo.schmidt@example.com,San Diego,45.0,Desk Lamp,42.96,4,2024-01-09,Online,171.84,False
+292,Priya Nguyen,priya.nguyen@example.com,New York,58.0,Laptop Stand,72.97,3,2024-11-29,Online,218.91,False
+602,Diego Rossi,,Phoenix,25.0,Mechanical Keyboard,127.47,1,2024-04-18,Online,127.47,True
+613,Lucas Park,lucas.park@example.com,Houston,41.0,Noise Cancelling Headphones,180.23,3,2025-02-07,In-Store,540.69,False
+100,Ava Silva,,San Antonio,25.0,Usb-C Hub,164.08,4,2025-08-10,Online,656.32,True
+581,Chloe Ivanov,chloe.ivanov@example.com,Chicago,42.0,Laptop Stand,20.45,3,2025-08-09,,61.35,False
+85,Mia Chen,mia.chen@example.com,Houston,66.0,Monitor Arm,80.89,3,2024-03-05,Online,242.67,False
+472,Sofia Costa,sofia.costa@example.com,Houston,48.0,Laptop Stand,97.79,5,2025-01-25,,488.95,False
+385,Olivia Silva,OLIVIA.SILVA@EXAMPLE.COM,Los Angeles,58.0,Monitor Arm,184.96,5,2024-10-28,Online,924.8000000000001,False
+619,Ava Rossi,ava.rossi@example.com,Phoenix,30.0,Wireless Mouse,122.78,1,2025-07-20,Online,122.78,False
+343,Priya Schmidt,,Chicago,59.0,Webcam Hd,209.13,3,2024-09-25,Online,627.39,True
+469,Priya Khan,priya.khan@example.com,Los Angeles,47.0,Noise Cancelling Headphones,267.17,3,2025-01-28,Online,801.51,False
+68,Diego Chen,diego.chen@example.com,Philadelphia,28.0,Laptop Stand,138.38,3,2025-07-16,Online,415.14,False
+511,Kenji Nguyen,kenji.nguyen@example.com,Houston,35.0,Desk Lamp,262.63,1,2024-05-24,In-Store,262.63,False
+668,Sofia Müller,sofia.müller@example.com,San Diego,19.0,Mechanical Keyboard,67.12,4,2024-08-12,In-Store,268.48,False
+415,Yusuf Costa,yusuf.costa@example.com,San Diego,40.0,Mechanical Keyboard,257.77,2,2024-11-08,Phone,515.54,False
+738,Priya Kowalski,PRIYA.KOWALSKI@EXAMPLE.COM,New York,29.0,Desk Lamp,47.85,1,2025-02-22,Online,47.85,False
+437,Priya Khan,priya.khan@example.com,San Diego,65.0,Webcam Hd,256.74,5,2024-06-22,Online,1283.7,False
+273,Yusuf Costa,yusuf.costa@example.com,Philadelphia,30.0,Noise Cancelling Headphones,262.17,2,2024-10-19,,524.34,False
+522,Sofia Khan,sofia.khan@example.com,Los Angeles,57.0,Laptop Stand,296.63,4,2024-01-08,,1186.52,False
+371,Kenji Park,kenji.park@example.com,Philadelphia,18.0,Mechanical Keyboard,32.41,5,2024-04-14,In-Store,162.05,False
+306,Kenji Park,kenji.park@example.com,Los Angeles,47.0,Monitor Arm,114.1,1,2025-07-05,In-Store,114.1,False
+237,Maria Schmidt,maria.schmidt@example.com,San Diego,25.0,Usb-C Hub,136.77,4,2025-06-22,In-Store,547.08,False
+428,Noah Hayes,noah.hayes@example.com,Philadelphia,69.0,Laptop Stand,15.86,4,2025-06-15,In-Store,63.44,False
+310,Sofia Park,sofia.park@example.com,Phoenix,58.0,Wireless Mouse,163.74,5,2024-09-08,Online,818.7,False
+442,James Silva,james.silva@example.com,New York,65.0,Noise Cancelling Headphones,257.77,3,2025-02-20,In-Store,773.31,False
+777,Diego Smith,diego.smith@example.com,Philadelphia,31.0,Usb-C Hub,88.11,5,2024-04-05,Online,440.55,False
+618,Mateo Ivanov,mateo.ivanov@example.com,Houston,38.0,Mechanical Keyboard,35.52,2,2024-05-15,Phone,71.04,False
+432,Liam Rossi,liam.rossi@example.com,Chicago,60.0,Mechanical Keyboard,165.0,2,2025-01-29,Online,330.0,False
+822,Sofia Ivanov,sofia.ivanov@example.com,Phoenix,48.0,Usb-C Hub,29.31,3,2025-04-25,In-Store,87.93,False
+509,Mateo Dubois,mateo.dubois@example.com,San Diego,53.0,Mechanical Keyboard,247.95,3,2024-12-13,Online,743.85,False
+740,Maria Chen,maria.chen@example.com,San Diego,59.0,Noise Cancelling Headphones,210.81,3,2025-03-08,Online,632.43,False
+232,Liam Hayes,liam.hayes@example.com,New York,59.0,Usb-C Hub,161.9,5,2024-01-30,In-Store,809.5,False
+454,Sofia Chen,sofia.chen@example.com,Houston,35.0,Usb-C Hub,150.25,5,2024-11-10,Online,751.25,False
+762,Yusuf Nguyen,,San Diego,30.0,Wireless Mouse,86.94,4,2025-06-20,In-Store,347.76,True
+312,Mateo Müller,mateo.müller@example.com,Los Angeles,68.0,Usb-C Hub,191.9,4,2024-03-17,Online,767.6,False
+815,Sofia Nguyen,sofia.nguyen@example.com,Philadelphia,18.0,Wireless Mouse,209.53,5,2024-10-10,Phone,1047.65,False
+147,Priya Costa,priya.costa@example.com,San Antonio,49.0,Mechanical Keyboard,138.99,3,2024-11-18,In-Store,416.97,False
+821,Maria Smith,maria.smith@example.com,Philadelphia,18.0,Mechanical Keyboard,17.8,3,2024-04-24,In-Store,53.4,False
+669,Lucas Rossi,lucas.rossi@example.com,Chicago,69.0,Wireless Mouse,142.22,4,2024-10-01,,568.88,False
+8,Chloe Smith,chloe.smith@example.com,Houston,37.0,Desk Lamp,151.87,5,2024-01-09,Phone,759.35,False
+276,Noah Nguyen,noah.nguyen@example.com,New York,45.0,Monitor Arm,197.67,4,2024-07-24,In-Store,790.68,False
+749,Lucas Garcia,,Houston,45.0,Mechanical Keyboard,193.56,2,2024-03-25,Phone,387.12,True
+732,Kenji Smith,kenji.smith@example.com,Houston,64.0,Usb-C Hub,250.59,4,2025-01-08,Online,1002.36,False
+344,Elena Rossi,elena.rossi@example.com,San Diego,24.0,Desk Lamp,25.88,4,2025-04-13,In-Store,103.52,False
+228,Mia Schmidt,mia.schmidt@example.com,Los Angeles,64.0,Mechanical Keyboard,281.69,3,2024-06-03,,845.07,False
+102,Liam Rossi,liam.rossi@example.com,Houston,36.0,Desk Lamp,213.44,4,2024-06-25,Online,853.76,False
+439,Ava Hayes,ava.hayes@example.com,Chicago,61.0,Monitor Arm,156.21,3,2025-01-08,Online,468.63,False
+646,Mia Silva,mia.silva@example.com,Houston,64.0,Webcam Hd,21.68,5,2025-01-12,In-Store,108.4,False
+482,Priya Khan,priya.khan@example.com,San Diego,61.0,Wireless Mouse,138.13,5,2025-11-14,Online,690.65,False
+531,Noah Kowalski,noah.kowalski@example.com,Chicago,28.0,Monitor Arm,221.46,2,2024-02-22,In-Store,442.92,False
+841,Liam Rossi,liam.rossi@example.com,Los Angeles,52.0,Desk Lamp,197.37,1,2024-05-09,Online,197.37,False
+830,James Dubois,james.dubois@example.com,Chicago,44.0,Noise Cancelling Headphones,274.87,4,2025-05-24,Online,1099.48,False
+357,Mia Khan,mia.khan@example.com,Los Angeles,55.0,Monitor Arm,79.48,3,2024-08-23,Online,238.44,False
+723,Kenji Rossi,kenji.rossi@example.com,Phoenix,67.0,Mechanical Keyboard,79.64,5,2024-01-12,Online,398.2,False
+424,Diego Kowalski,diego.kowalski@example.com,San Antonio,52.0,Laptop Stand,126.9,5,2024-06-19,,634.5,False
+795,Noah Dubois,noah.dubois@example.com,Phoenix,53.0,Noise Cancelling Headphones,241.96,2,2025-11-06,In-Store,483.92,False
+305,Kenji Nguyen,kenji.nguyen@example.com,Philadelphia,37.0,Mechanical Keyboard,169.89,1,2025-09-07,Online,169.89,False
+401,Mateo Silva,mateo.silva@example.com,Philadelphia,58.0,Mechanical Keyboard,140.69,1,2025-08-27,Online,140.69,False
+743,Mateo Chen,mateo.chen@example.com,Phoenix,45.0,Usb-C Hub,106.0,5,2025-09-10,,530.0,False
+533,Diego Khan,diego.khan@example.com,San Antonio,68.0,Monitor Arm,157.95,2,2025-02-15,Online,315.9,False
+781,Priya Chen,priya.chen@example.com,New York,61.0,Usb-C Hub,229.24,4,2025-09-19,Online,916.96,False
+708,Mateo Garcia,mateo.garcia@example.com,Chicago,52.0,Mechanical Keyboard,290.92,2,2024-10-22,In-Store,581.84,False
+474,Mia Hayes,mia.hayes@example.com,Houston,44.0,Laptop Stand,158.68,5,2025-08-11,In-Store,793.4,False
+711,Olivia Nguyen,olivia.nguyen@example.com,New York,50.0,Laptop Stand,30.85,4,2025-04-20,In-Store,123.4,False
+741,Sofia Smith,sofia.smith@example.com,Phoenix,56.0,Webcam Hd,286.14,1,2025-01-03,Phone,286.14,False
+676,Olivia Kowalski,olivia.kowalski@example.com,San Antonio,50.0,Mechanical Keyboard,132.15,3,2025-07-27,In-Store,396.45,False
+153,Noah Khan,noah.khan@example.com,San Diego,23.0,Wireless Mouse,73.74,5,2025-12-04,In-Store,368.7,False
+688,Liam Garcia,liam.garcia@example.com,Phoenix,40.0,Monitor Arm,172.29,2,2024-01-07,Online,344.58,False
+418,James Hayes,james.hayes@example.com,Los Angeles,30.0,Desk Lamp,289.59,2,2024-10-08,,579.18,False
+63,Maria Kowalski,maria.kowalski@example.com,San Antonio,45.0,Noise Cancelling Headphones,247.13,1,2024-08-09,Online,247.13,False
+19,Noah Nguyen,noah.nguyen@example.com,Chicago,36.0,Mechanical Keyboard,226.99,5,2025-06-27,Online,1134.95,False
+538,Maria Smith,maria.smith@example.com,Houston,45.0,Webcam Hd,251.53,3,2025-09-06,,754.59,False
+198,Noah Smith,noah.smith@example.com,Chicago,58.0,Wireless Mouse,68.18,5,2024-07-25,In-Store,340.9,False
+199,Diego Silva,diego.silva@example.com,San Diego,44.0,Usb-C Hub,178.1,3,2024-06-04,In-Store,534.3,False
+663,Diego Khan,diego.khan@example.com,Philadelphia,19.0,Monitor Arm,68.24,5,2025-11-18,,341.2,False
+448,Elena Smith,ELENA.SMITH@EXAMPLE.COM,Phoenix,22.0,Laptop Stand,74.33,1,2025-04-19,In-Store,74.33,False
+497,Ava Hayes,ava.hayes@example.com,Phoenix,53.0,Usb-C Hub,253.72,3,2024-08-18,In-Store,761.16,False
+23,Noah Silva,noah.silva@example.com,San Antonio,39.0,Webcam Hd,275.6,4,2025-09-22,In-Store,1102.4,False
+268,Elena Rossi,elena.rossi@example.com,Houston,51.0,Usb-C Hub,211.62,5,2025-05-03,In-Store,1058.1,False
+527,Mia Schmidt,mia.schmidt@example.com,Los Angeles,18.0,Webcam Hd,96.85,2,2024-09-21,In-Store,193.7,False
+445,Chloe Rossi,chloe.rossi@example.com,Philadelphia,29.0,Usb-C Hub,101.23,3,2025-03-20,Online,303.69,False
+373,Noah Khan,noah.khan@example.com,Chicago,38.0,Webcam Hd,136.4,3,2025-06-22,Online,409.2,False
+456,Mia Schmidt,mia.schmidt@example.com,San Diego,58.0,Webcam Hd,215.72,1,2024-05-10,Online,215.72,False
+661,Maria Chen,maria.chen@example.com,Philadelphia,49.0,Laptop Stand,237.15,5,2025-04-27,Online,1185.75,False
+413,Lucas Chen,lucas.chen@example.com,New York,18.0,Monitor Arm,18.38,1,2024-08-01,,18.38,False
+621,Priya Khan,priya.khan@example.com,Phoenix,35.0,Laptop Stand,287.55,4,2025-03-23,Online,1150.2,False
+108,Elena Hayes,elena.hayes@example.com,Phoenix,64.0,Desk Lamp,206.05,5,2025-03-21,Online,1030.25,False
+259,Mateo Hayes,mateo.hayes@example.com,Chicago,40.0,Wireless Mouse,258.98,4,2024-12-28,In-Store,1035.92,False
+213,Sofia Park,sofia.park@example.com,Phoenix,37.0,Desk Lamp,27.24,4,2025-11-23,Online,108.96,False
+639,Priya Schmidt,priya.schmidt@example.com,San Diego,53.0,Noise Cancelling Headphones,270.66,3,2025-01-07,Online,811.98,False
+786,Maria Kowalski,maria.kowalski@example.com,Houston,64.0,Monitor Arm,59.39,5,2025-03-10,In-Store,296.95,False
+427,Mateo Costa,,San Diego,61.0,Laptop Stand,298.98,2,2024-07-14,,597.96,True
+377,Liam Dubois,liam.dubois@example.com,Houston,45.0,Usb-C Hub,115.14,5,2024-08-14,In-Store,575.7,False
+90,Ava Müller,ava.müller@example.com,Philadelphia,64.0,Mechanical Keyboard,210.61,3,2024-02-16,Phone,631.83,False
+81,Yusuf Silva,yusuf.silva@example.com,San Antonio,52.0,Webcam Hd,52.82,1,2024-08-27,,52.82,False
+592,Chloe Garcia,chloe.garcia@example.com,Phoenix,51.0,Wireless Mouse,198.94,4,2025-04-23,Online,795.76,False
+252,Sofia Silva,sofia.silva@example.com,Chicago,45.0,Laptop Stand,292.07,1,2025-08-18,Online,292.07,False
+31,Priya Chen,priya.chen@example.com,Phoenix,45.0,Mechanical Keyboard,250.67,1,2024-04-16,In-Store,250.67,False
+11,Lucas Rossi,lucas.rossi@example.com,Phoenix,30.0,Noise Cancelling Headphones,31.45,3,2025-08-25,Phone,94.35,False
+674,Olivia Silva,olivia.silva@example.com,Houston,69.0,Desk Lamp,239.27,4,2025-12-09,Online,957.08,False
+183,Noah Costa,noah.costa@example.com,San Antonio,56.0,Noise Cancelling Headphones,260.42,2,2024-08-26,In-Store,520.84,False
+725,Kenji Müller,kenji.müller@example.com,New York,45.0,Usb-C Hub,180.59,1,2024-03-25,Online,180.59,False
+214,Diego Nguyen,,New York,41.0,Laptop Stand,85.23,5,2025-01-29,In-Store,426.15,True
+158,Kenji Smith,kenji.smith@example.com,New York,22.0,Laptop Stand,145.52,5,2024-03-13,Online,727.6,False
+780,Lucas Khan,lucas.khan@example.com,New York,47.0,Monitor Arm,222.84,3,2024-02-13,Phone,668.52,False
+572,Lucas Dubois,lucas.dubois@example.com,San Antonio,28.0,Desk Lamp,70.48,3,2024-08-18,Phone,211.44,False
+78,James Chen,james.chen@example.com,Houston,41.0,Wireless Mouse,151.75,5,2024-08-09,In-Store,758.75,False
+440,James Ivanov,james.ivanov@example.com,Houston,41.0,Usb-C Hub,55.48,3,2025-11-03,In-Store,166.44,False
+2,Kenji Schmidt,kenji.schmidt@example.com,Chicago,47.0,Noise Cancelling Headphones,21.83,4,2025-11-12,In-Store,87.32,False
+176,Mateo Park,mateo.park@example.com,New York,45.0,Desk Lamp,215.84,5,2025-10-25,Online,1079.2,False
+634,Ava Chen,,New York,32.0,Noise Cancelling Headphones,243.02,3,2024-04-28,,729.0600000000001,True
+485,Kenji Park,kenji.park@example.com,San Antonio,55.0,Laptop Stand,180.66,4,2025-07-06,Online,722.64,False
+249,Liam Kowalski,liam.kowalski@example.com,San Antonio,26.0,Webcam Hd,97.84,5,2024-01-14,In-Store,489.2,False
+625,Liam Park,liam.park@example.com,New York,42.0,Laptop Stand,108.77,2,2025-07-01,Online,217.54,False
+5,Elena Dubois,elena.dubois@example.com,Phoenix,62.0,Usb-C Hub,212.4,3,2024-10-09,Online,637.2,False
+398,Mateo Ivanov,mateo.ivanov@example.com,Los Angeles,66.0,Desk Lamp,280.81,1,2025-03-05,Online,280.81,False
+117,Diego Costa,diego.costa@example.com,Phoenix,41.0,Webcam Hd,144.54,1,2024-09-20,,144.54,False
+603,Mia Park,mia.park@example.com,Los Angeles,22.0,Webcam Hd,275.01,2,2024-04-22,In-Store,550.02,False
+464,James Nguyen,james.nguyen@example.com,Houston,57.0,Desk Lamp,96.01,5,2025-08-14,Phone,480.05,False
+600,Sofia Schmidt,sofia.schmidt@example.com,Los Angeles,36.0,Desk Lamp,155.38,3,2024-07-03,Online,466.14,False
+175,Maria Rossi,maria.rossi@example.com,Phoenix,23.0,Noise Cancelling Headphones,293.12,3,2025-07-11,Online,879.36,False
+554,Mia Ivanov,mia.ivanov@example.com,Los Angeles,69.0,Desk Lamp,100.29,3,2025-08-23,In-Store,300.87,False
+335,Liam Silva,liam.silva@example.com,Phoenix,44.0,Noise Cancelling Headphones,258.66,4,2025-05-18,,1034.64,False
+72,Mia Ivanov,mia.ivanov@example.com,Los Angeles,36.0,Laptop Stand,26.73,1,2024-07-02,In-Store,26.73,False
+203,Chloe Chen,chloe.chen@example.com,New York,61.0,Desk Lamp,207.1,4,2025-05-22,,828.4,False
+296,Maria Nguyen,maria.nguyen@example.com,Philadelphia,18.0,Mechanical Keyboard,292.79,3,2024-01-22,In-Store,878.37,False
+818,Kenji Smith,kenji.smith@example.com,New York,50.0,Laptop Stand,21.94,3,2025-02-10,,65.82,False
+120,Mateo Costa,mateo.costa@example.com,Phoenix,42.0,Mechanical Keyboard,86.81,1,2024-02-23,In-Store,86.81,False
+178,Elena Costa,elena.costa@example.com,Philadelphia,67.0,Wireless Mouse,53.05,5,2024-10-27,In-Store,265.25,False
+694,Chloe Rossi,chloe.rossi@example.com,San Diego,24.0,Laptop Stand,190.59,3,2025-10-19,Online,571.77,False
+545,James Khan,james.khan@example.com,Chicago,58.0,Webcam Hd,46.02,2,2024-05-03,Online,92.04,False
+375,Priya Khan,priya.khan@example.com,San Diego,48.0,Mechanical Keyboard,53.49,5,2024-07-30,Phone,267.45,False
+14,Sofia Kowalski,sofia.kowalski@example.com,Houston,18.0,Wireless Mouse,279.62,4,2025-05-08,Online,1118.48,False
+837,Sofia Hayes,sofia.hayes@example.com,Chicago,68.0,Laptop Stand,76.42,5,2024-08-31,Online,382.1,False
+792,Olivia Chen,olivia.chen@example.com,San Diego,28.0,Monitor Arm,18.61,4,2025-09-28,Phone,74.44,False
+331,Noah Chen,noah.chen@example.com,San Diego,22.0,Usb-C Hub,107.62,5,2024-08-20,In-Store,538.1,False
+274,Kenji Dubois,kenji.dubois@example.com,San Diego,57.0,Noise Cancelling Headphones,87.36,2,2024-03-01,Online,174.72,False
+699,Liam Costa,liam.costa@example.com,Los Angeles,53.0,Monitor Arm,204.31,1,2024-07-18,,204.31,False
+631,Mateo Dubois,mateo.dubois@example.com,Chicago,24.0,Webcam Hd,104.44,2,2024-05-03,In-Store,208.88,False
+609,Diego Ivanov,diego.ivanov@example.com,San Diego,50.0,Desk Lamp,136.54,4,2025-11-28,In-Store,546.16,False
+573,Diego Chen,diego.chen@example.com,San Diego,27.0,Noise Cancelling Headphones,267.45,4,2024-12-22,Online,1069.8,False
+200,Mia Rossi,mia.rossi@example.com,Philadelphia,42.0,Laptop Stand,107.13,5,2025-10-23,In-Store,535.65,False
+130,Kenji Hayes,,Philadelphia,45.0,Laptop Stand,120.38,1,2025-09-25,Online,120.38,True
+91,James Ivanov,james.ivanov@example.com,Los Angeles,38.0,Desk Lamp,121.52,2,2025-01-03,Online,243.04,False
+231,Mateo Schmidt,mateo.schmidt@example.com,Los Angeles,50.0,Wireless Mouse,253.88,4,2024-01-31,Online,1015.52,False
+127,Liam Garcia,,Los Angeles,45.0,Wireless Mouse,100.95,4,2025-05-30,,403.8,True
+258,Diego Dubois,diego.dubois@example.com,New York,45.0,Wireless Mouse,188.04,2,2024-09-24,Online,376.08,False
+164,Lucas Dubois,,New York,50.0,Mechanical Keyboard,250.47,1,2025-08-11,Online,250.47,True
+112,Noah Kowalski,noah.kowalski@example.com,New York,20.0,Webcam Hd,108.63,5,2024-07-11,In-Store,543.15,False
+724,Ava Rossi,ava.rossi@example.com,San Antonio,26.0,Noise Cancelling Headphones,156.06,4,2025-05-24,,624.24,False
+677,Mia Rossi,mia.rossi@example.com,Chicago,57.0,Desk Lamp,173.96,1,2025-06-09,In-Store,173.96,False
+289,Priya Hayes,priya.hayes@example.com,Chicago,37.0,Usb-C Hub,90.82,4,2024-09-12,Online,363.28,False
+227,Liam Chen,liam.chen@example.com,New York,36.0,Usb-C Hub,284.89,3,2025-05-18,Phone,854.67,False
+679,Kenji Smith,kenji.smith@example.com,San Diego,21.0,Webcam Hd,88.2,2,2024-01-22,In-Store,176.4,False
+798,Elena Dubois,elena.dubois@example.com,New York,57.0,Mechanical Keyboard,109.27,5,2024-07-04,In-Store,546.35,False
+323,Diego Nguyen,diego.nguyen@example.com,Phoenix,28.0,Webcam Hd,177.68,4,2025-03-24,Online,710.72,False
+233,Kenji Schmidt,kenji.schmidt@example.com,San Antonio,69.0,Desk Lamp,296.33,2,2024-10-16,,592.66,False
+641,Sofia Khan,SOFIA.KHAN@EXAMPLE.COM,San Diego,25.0,Usb-C Hub,26.68,5,2024-10-23,Online,133.4,False
+713,Yusuf Ivanov,yusuf.ivanov@example.com,San Antonio,22.0,Noise Cancelling Headphones,206.36,5,2024-01-04,Online,1031.8,False
+797,Olivia Kowalski,olivia.kowalski@example.com,Houston,41.0,Noise Cancelling Headphones,149.15,5,2025-02-26,In-Store,745.75,False
+785,Priya Park,priya.park@example.com,Houston,56.0,Wireless Mouse,83.17,3,2025-07-08,,249.51,False
+399,Ava Garcia,ava.garcia@example.com,Houston,19.0,Webcam Hd,19.06,2,2025-03-22,,38.12,False
+73,Yusuf Kowalski,yusuf.kowalski@example.com,San Antonio,39.0,Desk Lamp,108.28,4,2024-03-02,In-Store,433.12,False
+3,Chloe Smith,chloe.smith@example.com,Philadelphia,59.0,Noise Cancelling Headphones,281.87,5,2024-04-09,Online,1409.35,False
+294,Diego Costa,diego.costa@example.com,San Antonio,39.0,Desk Lamp,35.12,3,2025-07-08,Online,105.35999999999999,False
+345,Mia Nguyen,,Philadelphia,45.0,Monitor Arm,233.97,5,2025-11-19,Online,1169.85,True
+319,Yusuf Dubois,yusuf.dubois@example.com,New York,45.0,Monitor Arm,36.22,4,2024-08-23,In-Store,144.88,False
+714,Lucas Ivanov,lucas.ivanov@example.com,San Antonio,25.0,Wireless Mouse,130.5,5,2025-02-09,,652.5,False
+13,Lucas Ivanov,lucas.ivanov@example.com,Los Angeles,52.0,Desk Lamp,242.7,5,2025-03-12,Phone,1213.5,False
+705,Ava Garcia,ava.garcia@example.com,Los Angeles,29.0,Webcam Hd,290.94,5,2025-04-11,In-Store,1454.7,False
+309,James Silva,james.silva@example.com,San Antonio,25.0,Usb-C Hub,142.0,4,2025-08-02,Online,568.0,False
+287,Lucas Ivanov,lucas.ivanov@example.com,Los Angeles,50.0,Desk Lamp,197.02,2,2025-11-16,Phone,394.04,False
+667,Sofia Hayes,sofia.hayes@example.com,Los Angeles,65.0,Noise Cancelling Headphones,128.3,5,2025-01-29,Phone,641.5,False
+655,Chloe Silva,chloe.silva@example.com,Chicago,55.0,Wireless Mouse,182.25,2,2024-05-21,In-Store,364.5,False
+339,Noah Silva,noah.silva@example.com,Chicago,60.0,Webcam Hd,114.28,3,2025-07-05,Online,342.84,False
+109,Liam Smith,liam.smith@example.com,Houston,46.0,Usb-C Hub,177.15,5,2024-03-29,In-Store,885.75,False
+395,Mateo Garcia,mateo.garcia@example.com,San Antonio,37.0,Monitor Arm,235.5,1,2024-05-21,Online,235.5,False
+285,Kenji Chen,kenji.chen@example.com,Phoenix,65.0,Usb-C Hub,175.23,4,2024-12-31,Online,700.92,False
+182,Priya Khan,priya.khan@example.com,Phoenix,34.0,Noise Cancelling Headphones,36.22,5,2024-07-25,Online,181.1,False
+566,Priya Costa,priya.costa@example.com,Philadelphia,68.0,Mechanical Keyboard,49.05,1,2025-09-05,Phone,49.05,False
+842,Olivia Chen,olivia.chen@example.com,San Diego,53.0,Webcam Hd,132.45,3,2025-06-28,,397.35,False
+776,Priya Silva,priya.silva@example.com,Los Angeles,62.0,Monitor Arm,174.76,4,2025-05-11,Online,699.04,False
+696,Priya Hayes,priya.hayes@example.com,San Diego,27.0,Desk Lamp,109.32,2,2025-04-27,Online,218.64,False
+43,Chloe Dubois,chloe.dubois@example.com,Los Angeles,43.0,Mechanical Keyboard,79.62,2,2024-11-26,,159.24,False
+397,Maria Dubois,maria.dubois@example.com,Philadelphia,23.0,Laptop Stand,23.54,5,2025-04-26,Phone,117.7,False
+452,Liam Hayes,liam.hayes@example.com,San Diego,57.0,Mechanical Keyboard,29.62,5,2025-08-12,In-Store,148.1,False
+346,Diego Silva,diego.silva@example.com,Philadelphia,22.0,Laptop Stand,126.74,2,2025-03-01,Phone,253.48,False
+687,Mateo Park,,Philadelphia,26.0,Wireless Mouse,216.12,4,2025-02-18,,864.48,True
+280,Elena Nguyen,elena.nguyen@example.com,Houston,31.0,Mechanical Keyboard,93.45,5,2025-04-03,In-Store,467.25,False
+788,Maria Silva,maria.silva@example.com,New York,68.0,Mechanical Keyboard,175.19,3,2024-11-09,In-Store,525.57,False
+771,Mateo Chen,mateo.chen@example.com,Phoenix,54.0,Laptop Stand,206.78,4,2024-05-24,,827.12,False
+491,Olivia Hayes,olivia.hayes@example.com,San Diego,53.0,Monitor Arm,208.5,3,2025-07-24,Online,625.5,False
+638,Mateo Silva,mateo.silva@example.com,Houston,32.0,Mechanical Keyboard,225.44,2,2024-07-17,Phone,450.88,False
+376,Chloe Smith,chloe.smith@example.com,Phoenix,20.0,Laptop Stand,88.31,2,2024-03-29,Online,176.62,False
+313,Kenji Müller,kenji.müller@example.com,Houston,21.0,Monitor Arm,263.28,3,2024-01-27,In-Store,789.84,False
+458,Kenji Costa,kenji.costa@example.com,Houston,63.0,Webcam Hd,275.4,4,2025-04-23,In-Store,1101.6,False
+56,Olivia Silva,olivia.silva@example.com,New York,60.0,Mechanical Keyboard,102.96,5,2025-04-06,,514.8,False
+700,Maria Müller,maria.müller@example.com,Houston,20.0,Noise Cancelling Headphones,190.92,1,2025-01-17,Phone,190.92,False
+477,Sofia Nguyen,sofia.nguyen@example.com,Phoenix,27.0,Webcam Hd,94.79,2,2024-08-10,In-Store,189.58,False
+366,Priya Dubois,priya.dubois@example.com,New York,64.0,Laptop Stand,88.21,2,2024-01-15,In-Store,176.42,False
+41,Olivia Smith,olivia.smith@example.com,Los Angeles,53.0,Desk Lamp,93.8,3,2025-03-07,,281.4,False
+392,Mia Smith,mia.smith@example.com,Los Angeles,59.0,Monitor Arm,225.44,4,2025-06-28,Online,901.76,False
+601,Olivia Müller,olivia.müller@example.com,Houston,49.0,Monitor Arm,105.27,1,2024-09-03,Phone,105.27,False
+537,Kenji Smith,kenji.smith@example.com,New York,38.0,Laptop Stand,90.16,5,2025-09-27,Online,450.8,False
+645,Elena Müller,elena.müller@example.com,New York,57.0,Monitor Arm,147.55,3,2025-08-18,,442.65,False
+179,Olivia Schmidt,olivia.schmidt@example.com,Chicago,35.0,Wireless Mouse,152.53,1,2025-06-18,In-Store,152.53,False
+177,Mateo Smith,,Los Angeles,57.0,Usb-C Hub,226.7,4,2024-04-16,Phone,906.8,True
+59,Yusuf Schmidt,yusuf.schmidt@example.com,Philadelphia,45.0,Wireless Mouse,291.97,4,2025-03-24,In-Store,1167.88,False
+364,Liam Dubois,liam.dubois@example.com,New York,54.0,Desk Lamp,245.26,4,2025-05-01,In-Store,981.04,False
+17,Chloe Costa,chloe.costa@example.com,New York,40.0,Webcam Hd,67.38,2,2024-10-30,,134.76,False
+311,Olivia Ivanov,olivia.ivanov@example.com,Los Angeles,45.0,Wireless Mouse,125.52,3,2025-05-17,In-Store,376.56,False
+643,Yusuf Dubois,,Los Angeles,21.0,Desk Lamp,171.22,5,2025-09-23,,856.1,True
+612,Priya Ivanov,priya.ivanov@example.com,San Diego,43.0,Mechanical Keyboard,131.55,4,2025-07-15,Online,526.2,False
+521,Chloe Smith,chloe.smith@example.com,Houston,22.0,Noise Cancelling Headphones,118.01,4,2025-07-19,,472.04,False
+744,Maria Nguyen,maria.nguyen@example.com,Los Angeles,61.0,Wireless Mouse,194.37,5,2025-05-22,Online,971.85,False
+446,Elena Chen,elena.chen@example.com,Philadelphia,45.0,Noise Cancelling Headphones,281.69,1,2025-04-20,In-Store,281.69,False
+380,Mia Dubois,mia.dubois@example.com,Houston,45.0,Usb-C Hub,58.06,1,2024-03-12,Online,58.06,False
+568,Liam Schmidt,liam.schmidt@example.com,Chicago,20.0,Mechanical Keyboard,47.06,1,2025-07-05,Phone,47.06,False
+835,Noah Khan,noah.khan@example.com,Chicago,24.0,Monitor Arm,133.45,1,2025-01-10,In-Store,133.45,False
+30,Elena Silva,elena.silva@example.com,New York,45.0,Wireless Mouse,79.75,1,2024-08-29,In-Store,79.75,False
+849,Mateo Kowalski,mateo.kowalski@example.com,Houston,45.0,Desk Lamp,141.3,2,2024-06-21,In-Store,282.6,False
+596,Liam Rossi,liam.rossi@example.com,Houston,45.0,Noise Cancelling Headphones,89.82,1,2024-01-02,,89.82,False
+707,Kenji Costa,kenji.costa@example.com,Philadelphia,68.0,Noise Cancelling Headphones,164.4,5,2024-11-27,Phone,822.0,False
+388,Chloe Dubois,chloe.dubois@example.com,New York,29.0,Desk Lamp,281.97,2,2025-09-05,Online,563.94,False
+204,Chloe Chen,chloe.chen@example.com,Chicago,65.0,Webcam Hd,81.57,2,2025-05-31,In-Store,163.14,False
+33,Mateo Smith,mateo.smith@example.com,Phoenix,62.0,Wireless Mouse,87.88,1,2024-10-23,Phone,87.88,False
+653,Lucas Silva,lucas.silva@example.com,San Antonio,27.0,Desk Lamp,45.37,1,2025-02-16,In-Store,45.37,False
+400,Diego Garcia,diego.garcia@example.com,Houston,58.0,Usb-C Hub,269.73,4,2025-07-02,,1078.92,False
+157,Elena Costa,,Phoenix,29.0,Laptop Stand,77.17,1,2025-07-10,Phone,77.17,True
+433,Kenji Dubois,kenji.dubois@example.com,Philadelphia,20.0,Laptop Stand,79.09,3,2025-05-21,,237.27,False
+544,Priya Schmidt,,Philadelphia,23.0,Desk Lamp,73.87,1,2024-09-06,,73.87,True
+519,Priya Nguyen,,Phoenix,42.0,Noise Cancelling Headphones,34.93,1,2024-10-04,Online,34.93,True
+328,Mateo Smith,mateo.smith@example.com,New York,41.0,Laptop Stand,146.75,4,2025-05-22,Phone,587.0,False
+4,Elena Hayes,elena.hayes@example.com,Philadelphia,34.0,Noise Cancelling Headphones,148.65,5,2025-03-02,Online,743.25,False
+764,Sofia Nguyen,sofia.nguyen@example.com,Chicago,43.0,Webcam Hd,138.28,3,2025-11-25,Online,414.84,False
+131,Elena Rossi,elena.rossi@example.com,Phoenix,39.0,Webcam Hd,85.09,2,2024-09-04,Phone,170.18,False
+559,Yusuf Costa,yusuf.costa@example.com,Houston,56.0,Mechanical Keyboard,41.28,4,2024-06-29,Online,165.12,False
+745,Maria Smith,maria.smith@example.com,Chicago,57.0,Wireless Mouse,260.97,5,2025-03-02,In-Store,1304.85,False
+457,Ava Nguyen,ava.nguyen@example.com,Philadelphia,49.0,Usb-C Hub,51.17,4,2024-09-17,Online,204.68,False
+322,Mia Dubois,mia.dubois@example.com,Houston,35.0,Webcam Hd,203.14,3,2024-07-30,,609.42,False
+516,Priya Chen,,San Antonio,47.0,Mechanical Keyboard,258.14,1,2025-06-22,In-Store,258.14,True
+329,Olivia Ivanov,olivia.ivanov@example.com,San Diego,48.0,Wireless Mouse,78.27,1,2024-08-22,,78.27,False
+579,Liam Smith,liam.smith@example.com,New York,45.0,Laptop Stand,156.52,3,2024-03-25,Online,469.56,False
+419,Diego Dubois,diego.dubois@example.com,Chicago,54.0,Noise Cancelling Headphones,28.21,5,2024-01-19,,141.05,False
+114,Liam Park,liam.park@example.com,Chicago,44.0,Monitor Arm,143.35,1,2025-09-10,In-Store,143.35,False
+49,Olivia Nguyen,olivia.nguyen@example.com,Houston,35.0,Desk Lamp,67.85,3,2025-08-07,In-Store,203.55,False
+290,Yusuf Ivanov,yusuf.ivanov@example.com,San Antonio,68.0,Webcam Hd,103.55,1,2024-08-26,,103.55,False
+826,Kenji Dubois,kenji.dubois@example.com,Phoenix,29.0,Usb-C Hub,81.54,3,2025-03-17,Online,244.62,False
+207,Mateo Smith,mateo.smith@example.com,New York,51.0,Mechanical Keyboard,24.35,2,2025-10-27,Online,48.7,False
+735,Lucas Khan,lucas.khan@example.com,Philadelphia,45.0,Noise Cancelling Headphones,296.44,1,2025-07-29,In-Store,296.44,False
+286,Sofia Park,sofia.park@example.com,Chicago,40.0,Webcam Hd,292.62,2,2025-07-17,Phone,585.24,False
+664,James Kowalski,,San Antonio,43.0,Mechanical Keyboard,197.58,4,2025-09-24,Online,790.32,True
+226,Mateo Chen,mateo.chen@example.com,Phoenix,45.0,Noise Cancelling Headphones,160.36,5,2024-03-31,,801.8,False
+525,Liam Khan,liam.khan@example.com,Houston,65.0,Wireless Mouse,157.3,4,2025-06-22,Online,629.2,False
+121,Chloe Rossi,chloe.rossi@example.com,Los Angeles,53.0,Monitor Arm,32.71,2,2025-02-09,Online,65.42,False
+438,Olivia Smith,olivia.smith@example.com,Philadelphia,45.0,Laptop Stand,36.84,5,2025-11-27,Online,184.2,False
+408,Mateo Dubois,mateo.dubois@example.com,Chicago,45.0,Usb-C Hub,142.02,2,2025-08-21,In-Store,284.04,False
+582,Diego Müller,diego.müller@example.com,Houston,31.0,Monitor Arm,63.92,4,2025-02-18,Online,255.68,False
+222,Yusuf Nguyen,yusuf.nguyen@example.com,Phoenix,29.0,Monitor Arm,290.91,2,2024-02-20,In-Store,581.82,False
+465,James Ivanov,james.ivanov@example.com,Houston,27.0,Monitor Arm,149.73,5,2025-11-16,Phone,748.65,False
+172,Mia Hayes,mia.hayes@example.com,Los Angeles,49.0,Monitor Arm,167.11,2,2025-10-15,In-Store,334.22,False
+689,Mia Rossi,MIA.ROSSI@EXAMPLE.COM,Los Angeles,51.0,Webcam Hd,285.97,5,2025-03-23,In-Store,1429.85,False
+684,Noah Garcia,noah.garcia@example.com,San Diego,56.0,Desk Lamp,142.92,2,2025-04-24,In-Store,285.84,False
+791,James Kowalski,james.kowalski@example.com,Chicago,60.0,Wireless Mouse,114.22,1,2025-08-31,Phone,114.22,False
+659,Priya Chen,priya.chen@example.com,Phoenix,27.0,Monitor Arm,76.8,4,2024-07-08,Online,307.2,False
+513,Kenji Kowalski,kenji.kowalski@example.com,Philadelphia,30.0,Desk Lamp,208.86,1,2024-11-20,Phone,208.86,False
+441,Chloe Rossi,chloe.rossi@example.com,Los Angeles,45.0,Laptop Stand,134.94,5,2024-08-23,In-Store,674.7,False
+124,Maria Smith,maria.smith@example.com,San Antonio,57.0,Usb-C Hub,156.26,4,2024-09-21,In-Store,625.04,False
+682,Liam Rossi,liam.rossi@example.com,New York,53.0,Usb-C Hub,143.7,5,2025-01-19,Online,718.5,False
+181,Diego Silva,DIEGO.SILVA@EXAMPLE.COM,Philadelphia,45.0,Usb-C Hub,72.56,2,2024-10-07,,145.12,False
+162,Liam Rossi,liam.rossi@example.com,Chicago,48.0,Wireless Mouse,197.76,2,2025-03-13,Phone,395.52,False
+628,Diego Park,diego.park@example.com,San Antonio,69.0,Webcam Hd,112.06,5,2025-11-17,In-Store,560.3,False
+784,Diego Schmidt,diego.schmidt@example.com,San Antonio,45.0,Laptop Stand,223.52,2,2024-03-12,,447.04,False
+118,Noah Khan,noah.khan@example.com,Philadelphia,67.0,Mechanical Keyboard,126.98,4,2025-04-08,In-Store,507.92,False
+576,Diego Smith,diego.smith@example.com,Phoenix,63.0,Laptop Stand,198.86,4,2024-10-13,Online,795.44,False
+299,Lucas Rossi,lucas.rossi@example.com,Los Angeles,50.0,Noise Cancelling Headphones,95.4,1,2024-06-18,Phone,95.4,False
+599,Priya Müller,priya.müller@example.com,Phoenix,45.0,Mechanical Keyboard,243.38,4,2025-06-08,Phone,973.52,False
+550,Yusuf Hayes,yusuf.hayes@example.com,Houston,41.0,Noise Cancelling Headphones,126.03,4,2025-08-07,In-Store,504.12,False
+82,Chloe Nguyen,chloe.nguyen@example.com,New York,23.0,Mechanical Keyboard,113.6,2,2025-11-26,Online,227.2,False
+241,Noah Garcia,noah.garcia@example.com,Phoenix,45.0,Desk Lamp,191.07,5,2025-06-04,,955.35,False
+135,Olivia Rossi,olivia.rossi@example.com,Houston,44.0,Monitor Arm,42.35,5,2025-04-17,Online,211.75,False
+156,James Park,james.park@example.com,San Diego,51.0,Desk Lamp,261.49,4,2024-05-16,Online,1045.96,False
+823,Kenji Kowalski,KENJI.KOWALSKI@EXAMPLE.COM,Philadelphia,62.0,Wireless Mouse,265.56,4,2025-06-14,In-Store,1062.24,False
+140,Priya Kowalski,priya.kowalski@example.com,Houston,45.0,Webcam Hd,91.76,4,2025-06-18,Online,367.04,False
+799,James Schmidt,james.schmidt@example.com,New York,51.0,Mechanical Keyboard,207.65,5,2024-12-29,,1038.25,False
+61,Kenji Khan,kenji.khan@example.com,Chicago,57.0,Noise Cancelling Headphones,173.01,2,2025-08-24,In-Store,346.02,False
+558,Noah Rossi,noah.rossi@example.com,Phoenix,26.0,Usb-C Hub,174.16,4,2024-10-12,In-Store,696.64,False
+536,Mia Kowalski,mia.kowalski@example.com,Philadelphia,50.0,Webcam Hd,285.1,5,2025-03-02,Online,1425.5,False
+166,Maria Khan,maria.khan@example.com,Phoenix,64.0,Mechanical Keyboard,61.67,2,2024-11-26,Phone,123.34,False
+632,Olivia Nguyen,olivia.nguyen@example.com,San Antonio,48.0,Usb-C Hub,104.64,3,2024-06-28,In-Store,313.92,False
+301,Olivia Smith,olivia.smith@example.com,Philadelphia,25.0,Laptop Stand,162.32,2,2024-10-25,,324.64,False
+523,Kenji Hayes,kenji.hayes@example.com,Phoenix,64.0,Laptop Stand,229.64,2,2025-02-18,,459.28,False
+430,Mateo Park,mateo.park@example.com,Houston,20.0,Mechanical Keyboard,222.5,4,2024-11-24,In-Store,890.0,False
+298,Ava Khan,ava.khan@example.com,Los Angeles,58.0,Webcam Hd,244.72,5,2024-10-21,Online,1223.6,False
+132,Yusuf Smith,yusuf.smith@example.com,Phoenix,66.0,Noise Cancelling Headphones,185.45,5,2024-02-21,In-Store,927.25,False
+315,Priya Dubois,priya.dubois@example.com,Houston,45.0,Desk Lamp,299.87,5,2025-03-25,In-Store,1499.35,False
+810,Yusuf Nguyen,yusuf.nguyen@example.com,Philadelphia,56.0,Monitor Arm,69.6,1,2025-02-20,,69.6,False
+657,Priya Smith,priya.smith@example.com,San Diego,62.0,Noise Cancelling Headphones,26.46,4,2025-09-28,In-Store,105.84,False
+651,Maria Costa,,Houston,42.0,Laptop Stand,67.19,1,2025-10-04,Phone,67.19,True
+505,Elena Dubois,elena.dubois@example.com,Phoenix,47.0,Monitor Arm,105.02,5,2025-02-03,In-Store,525.1,False
+39,Ava Garcia,ava.garcia@example.com,Los Angeles,45.0,Monitor Arm,160.48,4,2025-09-09,Phone,641.92,False
+250,Elena Park,elena.park@example.com,Los Angeles,54.0,Noise Cancelling Headphones,238.97,1,2025-11-08,Phone,238.97,False
+827,Sofia Nguyen,sofia.nguyen@example.com,Philadelphia,29.0,Wireless Mouse,291.57,2,2024-09-21,Phone,583.14,False
+54,Olivia Costa,olivia.costa@example.com,New York,62.0,Noise Cancelling Headphones,113.58,5,2024-06-29,In-Store,567.9,False
+195,Liam Garcia,liam.garcia@example.com,Philadelphia,59.0,Noise Cancelling Headphones,77.66,4,2025-11-22,Online,310.64,False
+137,Noah Rossi,noah.rossi@example.com,San Diego,45.0,Mechanical Keyboard,95.09,4,2024-11-04,Online,380.36,False
+410,Priya Schmidt,priya.schmidt@example.com,Phoenix,45.0,Wireless Mouse,144.26,3,2025-06-24,Phone,432.78,False
+598,Ava Smith,ava.smith@example.com,New York,61.0,Monitor Arm,187.4,1,2024-01-19,Online,187.4,False
+282,Liam Garcia,liam.garcia@example.com,New York,60.0,Desk Lamp,95.94,3,2025-09-14,,287.82,False
+36,Mia Khan,mia.khan@example.com,San Antonio,35.0,Laptop Stand,286.93,2,2024-04-29,In-Store,573.86,False
+622,Chloe Park,chloe.park@example.com,Phoenix,45.0,Wireless Mouse,154.45,3,2024-01-26,In-Store,463.35,False
+552,Mia Smith,mia.smith@example.com,Phoenix,28.0,Webcam Hd,196.84,4,2024-03-23,In-Store,787.36,False
+782,Ava Müller,ava.müller@example.com,San Diego,62.0,Webcam Hd,148.69,3,2025-08-04,,446.07,False
+379,James Park,james.park@example.com,Houston,56.0,Webcam Hd,162.5,5,2025-05-25,In-Store,812.5,False
+67,Chloe Khan,chloe.khan@example.com,New York,20.0,Mechanical Keyboard,299.02,4,2024-07-24,Online,1196.08,False
+512,Noah Schmidt,noah.schmidt@example.com,Phoenix,25.0,Wireless Mouse,165.83,5,2024-04-18,Online,829.15,False
+577,Sofia Costa,sofia.costa@example.com,Los Angeles,68.0,Webcam Hd,225.74,2,2025-05-02,Phone,451.48,False
+453,Elena Chen,elena.chen@example.com,Philadelphia,64.0,Monitor Arm,122.68,2,2025-04-13,In-Store,245.36,False
+53,Mateo Smith,mateo.smith@example.com,San Diego,20.0,Laptop Stand,286.43,1,2024-09-17,In-Store,286.43,False
+378,Olivia Nguyen,olivia.nguyen@example.com,San Antonio,67.0,Webcam Hd,173.12,5,2025-10-19,,865.6,False
+783,Mateo Silva,mateo.silva@example.com,San Diego,43.0,Wireless Mouse,234.22,4,2025-04-15,Phone,936.88,False
+814,Olivia Schmidt,olivia.schmidt@example.com,Houston,42.0,Desk Lamp,75.01,2,2025-10-22,In-Store,150.02,False
+240,Sofia Schmidt,sofia.schmidt@example.com,Los Angeles,54.0,Mechanical Keyboard,110.2,3,2024-08-05,Online,330.6,False
+247,Diego Silva,diego.silva@example.com,New York,29.0,Monitor Arm,246.07,3,2024-05-11,Online,738.21,False
+530,Yusuf Schmidt,,San Diego,43.0,Desk Lamp,197.43,1,2024-08-06,In-Store,197.43,True
+29,Sofia Schmidt,sofia.schmidt@example.com,San Antonio,38.0,Noise Cancelling Headphones,170.03,4,2024-02-05,,680.12,False
+734,Maria Khan,maria.khan@example.com,New York,37.0,Monitor Arm,178.87,3,2024-09-02,In-Store,536.61,False
+266,James Hayes,james.hayes@example.com,Philadelphia,21.0,Wireless Mouse,230.99,1,2025-05-06,In-Store,230.99,False
+578,Maria Rossi,,Houston,45.0,Mechanical Keyboard,194.25,1,2025-09-01,Online,194.25,True
+768,Lucas Khan,lucas.khan@example.com,Philadelphia,37.0,Noise Cancelling Headphones,82.73,1,2024-05-28,Online,82.73,False
+245,Liam Rossi,liam.rossi@example.com,Phoenix,53.0,Monitor Arm,193.63,1,2025-10-12,In-Store,193.63,False
+104,Yusuf Park,yusuf.park@example.com,San Diego,43.0,Webcam Hd,87.11,3,2024-06-28,,261.33,False
+277,Yusuf Chen,yusuf.chen@example.com,Chicago,27.0,Desk Lamp,277.74,5,2024-05-21,,1388.7,False
+394,Kenji Nguyen,kenji.nguyen@example.com,Chicago,32.0,Monitor Arm,209.33,4,2025-09-20,Online,837.32,False
+111,Diego Kowalski,diego.kowalski@example.com,San Diego,34.0,Usb-C Hub,93.21,5,2025-04-26,Phone,466.05,False
+489,Mateo Smith,mateo.smith@example.com,Los Angeles,61.0,Usb-C Hub,43.62,4,2024-06-10,In-Store,174.48,False
+160,Sofia Park,sofia.park@example.com,Houston,57.0,Monitor Arm,153.15,5,2025-08-25,Online,765.75,False
+236,Priya Ivanov,priya.ivanov@example.com,New York,69.0,Wireless Mouse,271.17,3,2024-12-09,Online,813.51,False
+412,Noah Park,NOAH.PARK@EXAMPLE.COM,Philadelphia,60.0,Monitor Arm,37.94,5,2024-12-14,In-Store,189.7,False
+460,Sofia Silva,sofia.silva@example.com,Houston,61.0,Monitor Arm,58.6,1,2024-04-14,In-Store,58.6,False
+113,Maria Ivanov,maria.ivanov@example.com,Phoenix,28.0,Monitor Arm,224.22,1,2024-11-07,Online,224.22,False
+503,Mia Chen,mia.chen@example.com,Houston,28.0,Noise Cancelling Headphones,55.36,1,2024-02-15,Online,55.36,False
+769,James Hayes,james.hayes@example.com,Chicago,51.0,Laptop Stand,52.02,4,2025-11-14,In-Store,208.08,False
+644,Noah Costa,noah.costa@example.com,San Antonio,50.0,Usb-C Hub,223.26,1,2025-11-25,In-Store,223.26,False
+790,Elena Dubois,elena.dubois@example.com,Los Angeles,40.0,Noise Cancelling Headphones,211.45,1,2024-09-15,In-Store,211.45,False
+330,Mateo Kowalski,mateo.kowalski@example.com,Chicago,27.0,Desk Lamp,20.54,1,2025-01-02,Phone,20.54,False
+263,James Rossi,james.rossi@example.com,Los Angeles,53.0,Wireless Mouse,31.84,2,2024-12-10,,63.68,False
+224,Diego Dubois,diego.dubois@example.com,New York,65.0,Mechanical Keyboard,160.46,3,2024-10-01,Phone,481.38,False
+772,Olivia Costa,olivia.costa@example.com,Phoenix,41.0,Desk Lamp,265.65,5,2025-10-01,In-Store,1328.25,False
+670,Ava Smith,ava.smith@example.com,Los Angeles,30.0,Mechanical Keyboard,87.51,2,2024-04-26,,175.02,False
+471,Noah Silva,noah.silva@example.com,Philadelphia,57.0,Wireless Mouse,34.1,1,2024-10-08,Phone,34.1,False
+583,Liam Costa,,Houston,45.0,Desk Lamp,88.39,5,2024-01-03,Phone,441.95,True
+168,Yusuf Khan,yusuf.khan@example.com,San Antonio,56.0,Monitor Arm,231.89,2,2025-08-25,In-Store,463.78,False
+794,Elena Nguyen,,Houston,21.0,Laptop Stand,110.2,5,2024-09-28,In-Store,551.0,True
+242,Noah Rossi,noah.rossi@example.com,Phoenix,30.0,Wireless Mouse,120.48,3,2025-05-10,Phone,361.44,False
+812,Yusuf Costa,yusuf.costa@example.com,Chicago,29.0,Usb-C Hub,172.01,4,2025-09-10,,688.04,False
+716,Kenji Kowalski,kenji.kowalski@example.com,Houston,45.0,Wireless Mouse,167.66,4,2024-06-18,,670.64,False
+155,Maria Schmidt,maria.schmidt@example.com,New York,33.0,Webcam Hd,123.07,4,2025-02-10,Phone,492.28,False
+25,Liam Ivanov,liam.ivanov@example.com,Los Angeles,38.0,Desk Lamp,200.43,3,2024-08-13,In-Store,601.29,False
+295,Sofia Müller,sofia.müller@example.com,Philadelphia,45.0,Desk Lamp,147.0,2,2025-07-30,In-Store,294.0,False
+845,Noah Schmidt,noah.schmidt@example.com,Philadelphia,53.0,Wireless Mouse,64.21,5,2024-07-19,Online,321.05,False
+444,Priya Müller,,Los Angeles,33.0,Mechanical Keyboard,123.33,3,2025-11-19,Online,369.99,True
+633,Diego Garcia,diego.garcia@example.com,Philadelphia,18.0,Mechanical Keyboard,249.43,4,2024-11-10,,997.72,False
+748,James Nguyen,,Chicago,45.0,Mechanical Keyboard,140.75,5,2024-09-10,,703.75,True
+151,Liam Dubois,liam.dubois@example.com,Chicago,18.0,Noise Cancelling Headphones,74.14,3,2025-01-09,Online,222.42,False
+42,Lucas Garcia,lucas.garcia@example.com,New York,30.0,Noise Cancelling Headphones,217.23,3,2024-11-02,In-Store,651.69,False
+347,Chloe Schmidt,chloe.schmidt@example.com,San Antonio,31.0,Webcam Hd,299.77,3,2024-02-18,Online,899.31,False
+95,Elena Dubois,elena.dubois@example.com,Los Angeles,60.0,Noise Cancelling Headphones,262.97,3,2025-10-11,Phone,788.91,False
+490,Priya Rossi,priya.rossi@example.com,San Diego,61.0,Laptop Stand,39.2,3,2025-06-19,Online,117.6,False
+218,Yusuf Smith,yusuf.smith@example.com,Philadelphia,45.0,Mechanical Keyboard,262.32,2,2025-01-14,Online,524.64,False
+683,Ava Garcia,AVA.GARCIA@EXAMPLE.COM,San Diego,45.0,Usb-C Hub,272.66,1,2024-12-27,Online,272.66,False
+382,Yusuf Rossi,yusuf.rossi@example.com,Chicago,33.0,Wireless Mouse,61.21,4,2025-06-23,In-Store,244.84,False
+24,Kenji Park,kenji.park@example.com,Philadelphia,40.0,Desk Lamp,183.86,3,2025-01-08,In-Store,551.58,False
+269,Mia Kowalski,mia.kowalski@example.com,Chicago,27.0,Webcam Hd,33.26,5,2025-09-30,In-Store,166.3,False
+389,Sofia Dubois,sofia.dubois@example.com,Phoenix,61.0,Desk Lamp,244.4,2,2024-03-15,In-Store,488.8,False
+353,James Müller,james.müller@example.com,San Antonio,50.0,Noise Cancelling Headphones,184.11,4,2024-11-11,Online,736.44,False
+417,Elena Chen,elena.chen@example.com,Chicago,35.0,Usb-C Hub,30.48,2,2025-06-07,In-Store,60.96,False
+293,Ava Rossi,ava.rossi@example.com,Philadelphia,46.0,Desk Lamp,156.04,2,2025-10-28,Online,312.08,False
+201,Elena Müller,elena.müller@example.com,Philadelphia,20.0,Noise Cancelling Headphones,82.81,4,2025-06-01,Online,331.24,False
+174,Mia Smith,mia.smith@example.com,New York,54.0,Noise Cancelling Headphones,138.81,3,2025-04-18,Phone,416.43,False
+101,Diego Khan,DIEGO.KHAN@EXAMPLE.COM,San Antonio,19.0,Wireless Mouse,24.82,1,2024-10-19,Phone,24.82,False
+26,Kenji Khan,kenji.khan@example.com,San Antonio,50.0,Wireless Mouse,74.77,5,2024-12-27,Phone,373.85,False
+92,Olivia Park,olivia.park@example.com,Chicago,54.0,Noise Cancelling Headphones,98.11,4,2024-08-22,Online,392.44,False
+673,Mia Garcia,mia.garcia@example.com,Phoenix,53.0,Webcam Hd,119.35,4,2025-05-21,Online,477.4,False
+484,Maria Chen,maria.chen@example.com,San Diego,57.0,Webcam Hd,132.14,2,2025-09-25,,264.28,False
+217,Lucas Nguyen,lucas.nguyen@example.com,New York,20.0,Wireless Mouse,269.58,3,2024-05-30,,808.74,False
+567,Yusuf Khan,yusuf.khan@example.com,Philadelphia,34.0,Noise Cancelling Headphones,84.22,1,2025-11-08,,84.22,False
+223,Lucas Smith,lucas.smith@example.com,Los Angeles,23.0,Usb-C Hub,184.89,5,2024-03-11,Online,924.45,False
+215,Lucas Kowalski,lucas.kowalski@example.com,New York,24.0,Desk Lamp,202.62,4,2024-05-10,,810.48,False
+189,Liam Nguyen,liam.nguyen@example.com,San Diego,43.0,Monitor Arm,179.59,4,2025-11-25,Online,718.36,False
+355,Liam Ivanov,liam.ivanov@example.com,San Antonio,66.0,Usb-C Hub,85.49,3,2024-06-05,,256.47,False
+825,Kenji Smith,kenji.smith@example.com,San Diego,64.0,Monitor Arm,54.92,3,2024-02-13,Online,164.76,False
+736,Ava Müller,ava.müller@example.com,Phoenix,53.0,Usb-C Hub,84.47,1,2025-04-28,Online,84.47,False
+590,Olivia Khan,olivia.khan@example.com,San Diego,61.0,Noise Cancelling Headphones,259.66,3,2024-10-01,Phone,778.98,False
+574,Sofia Costa,sofia.costa@example.com,Chicago,28.0,Monitor Arm,153.26,2,2024-05-26,Online,306.52,False
+354,Yusuf Hayes,yusuf.hayes@example.com,Chicago,68.0,Wireless Mouse,296.22,2,2025-04-05,In-Store,592.44,False
+77,Sofia Garcia,sofia.garcia@example.com,Houston,42.0,Noise Cancelling Headphones,223.68,3,2024-04-06,In-Store,671.04,False
+243,Mateo Park,mateo.park@example.com,San Antonio,46.0,Wireless Mouse,100.55,5,2025-05-09,Online,502.75,False
+74,Mateo Smith,mateo.smith@example.com,Houston,33.0,Mechanical Keyboard,133.9,4,2025-03-04,Online,535.6,False
+580,Liam Chen,liam.chen@example.com,Chicago,58.0,Webcam Hd,125.7,1,2024-12-21,In-Store,125.7,False
+426,Yusuf Dubois,yusuf.dubois@example.com,Chicago,61.0,Webcam Hd,284.03,4,2025-05-04,Online,1136.12,False
+348,Sofia Rossi,sofia.rossi@example.com,San Antonio,58.0,Mechanical Keyboard,253.8,1,2024-04-03,Online,253.8,False
+461,Ava Schmidt,ava.schmidt@example.com,San Antonio,26.0,Laptop Stand,234.5,1,2024-11-20,,234.5,False
+119,Maria Park,maria.park@example.com,New York,29.0,Usb-C Hub,230.25,5,2024-12-28,In-Store,1151.25,False
+665,Olivia Silva,olivia.silva@example.com,New York,27.0,Noise Cancelling Headphones,60.41,4,2025-06-30,Online,241.64,False
+115,Chloe Chen,chloe.chen@example.com,San Diego,23.0,Mechanical Keyboard,277.32,4,2024-10-02,Online,1109.28,False
+758,Mia Müller,mia.müller@example.com,Chicago,61.0,Usb-C Hub,129.71,5,2024-04-25,Online,648.55,False
+607,Kenji Dubois,kenji.dubois@example.com,New York,25.0,Usb-C Hub,48.2,5,2025-09-22,Online,241.0,False
+481,Mia Nguyen,mia.nguyen@example.com,Phoenix,45.0,Webcam Hd,140.11,5,2025-08-27,Phone,700.55,False
+6,Ava Garcia,ava.garcia@example.com,New York,45.0,Wireless Mouse,55.64,5,2025-11-11,Phone,278.2,False
+476,Kenji Ivanov,,San Antonio,40.0,Laptop Stand,218.5,4,2024-09-29,Online,874.0,True
+18,Lucas Kowalski,lucas.kowalski@example.com,San Diego,36.0,Noise Cancelling Headphones,81.15,3,2024-01-01,In-Store,243.45,False
+526,Mateo Garcia,MATEO.GARCIA@EXAMPLE.COM,Los Angeles,45.0,Wireless Mouse,66.94,2,2025-01-17,,133.88,False
+514,Mateo Schmidt,mateo.schmidt@example.com,Phoenix,48.0,Desk Lamp,68.28,5,2025-08-17,Phone,341.4,False
+70,Elena Schmidt,elena.schmidt@example.com,Los Angeles,45.0,Mechanical Keyboard,144.82,3,2024-05-27,In-Store,434.46,False
+15,Sofia Dubois,sofia.dubois@example.com,San Diego,31.0,Desk Lamp,45.11,3,2025-09-06,In-Store,135.32999999999998,False
+246,Noah Park,noah.park@example.com,Philadelphia,30.0,Mechanical Keyboard,225.66,3,2025-02-18,,676.98,False
+9,Mia Rossi,mia.rossi@example.com,Philadelphia,44.0,Monitor Arm,292.05,5,2024-11-05,Online,1460.25,False
+370,Lucas Dubois,,San Diego,63.0,Monitor Arm,74.94,3,2024-04-21,Phone,224.82,True
+79,Diego Ivanov,diego.ivanov@example.com,San Antonio,54.0,Laptop Stand,286.4,5,2025-06-05,In-Store,1432.0,False
+480,Kenji Smith,kenji.smith@example.com,San Antonio,67.0,Noise Cancelling Headphones,121.5,1,2024-08-29,Online,121.5,False
+55,Elena Schmidt,elena.schmidt@example.com,New York,25.0,Wireless Mouse,29.17,5,2025-09-28,Online,145.85,False
+468,Yusuf Garcia,yusuf.garcia@example.com,Philadelphia,47.0,Wireless Mouse,84.1,3,2025-03-24,Phone,252.3,False
+267,Chloe Smith,chloe.smith@example.com,Philadelphia,24.0,Laptop Stand,44.36,4,2024-03-29,In-Store,177.44,False
+701,Priya Park,PRIYA.PARK@EXAMPLE.COM,Chicago,40.0,Usb-C Hub,240.26,2,2025-02-16,In-Store,480.52,False
+515,Sofia Khan,sofia.khan@example.com,Los Angeles,20.0,Laptop Stand,193.47,2,2024-03-02,Phone,386.94,False
+775,James Costa,james.costa@example.com,Phoenix,56.0,Wireless Mouse,28.1,5,2025-01-04,Online,140.5,False
+504,Noah Silva,noah.silva@example.com,Philadelphia,43.0,Monitor Arm,104.23,3,2024-03-11,,312.69,False
+541,Lucas Hayes,lucas.hayes@example.com,Chicago,45.0,Webcam Hd,154.65,1,2024-12-12,In-Store,154.65,False
+167,Mia Hayes,mia.hayes@example.com,Philadelphia,28.0,Desk Lamp,276.13,1,2024-11-21,Online,276.13,False
+616,Chloe Nguyen,chloe.nguyen@example.com,Los Angeles,63.0,Noise Cancelling Headphones,169.5,2,2025-03-11,In-Store,339.0,False
+332,James Dubois,james.dubois@example.com,San Antonio,66.0,Noise Cancelling Headphones,55.05,3,2024-10-25,,165.15,False
+642,Chloe Rossi,chloe.rossi@example.com,Chicago,29.0,Mechanical Keyboard,242.17,3,2025-11-05,Phone,726.51,False
+248,Mia Kowalski,mia.kowalski@example.com,Chicago,64.0,Usb-C Hub,56.19,1,2024-09-01,In-Store,56.19,False
+374,Noah Park,noah.park@example.com,New York,20.0,Noise Cancelling Headphones,82.24,2,2025-06-08,Online,164.48,False
+564,Mia Hayes,,Philadelphia,45.0,Noise Cancelling Headphones,53.99,1,2024-05-08,In-Store,53.99,True
+473,Kenji Garcia,kenji.garcia@example.com,San Diego,25.0,Noise Cancelling Headphones,27.28,5,2024-08-06,In-Store,136.4,False
+500,Yusuf Hayes,yusuf.hayes@example.com,San Antonio,61.0,Usb-C Hub,224.05,5,2025-05-26,,1120.25,False
+569,Kenji Chen,kenji.chen@example.com,San Diego,64.0,Mechanical Keyboard,116.91,1,2025-06-15,Online,116.91,False
+543,Mia Hayes,mia.hayes@example.com,Philadelphia,60.0,Laptop Stand,87.89,3,2025-10-20,Online,263.67,False
+719,Yusuf Ivanov,yusuf.ivanov@example.com,Philadelphia,49.0,Noise Cancelling Headphones,215.22,5,2025-02-28,In-Store,1076.1,False
+308,Elena Chen,elena.chen@example.com,Phoenix,62.0,Usb-C Hub,45.06,2,2024-08-29,In-Store,90.12,False
+502,Yusuf Nguyen,,San Antonio,49.0,Usb-C Hub,15.69,3,2024-05-24,In-Store,47.07,True
+235,Kenji Khan,kenji.khan@example.com,New York,63.0,Desk Lamp,260.85,3,2025-02-18,,782.55,False
+640,Liam Dubois,liam.dubois@example.com,San Diego,34.0,Desk Lamp,56.25,5,2025-07-04,In-Store,281.25,False
+431,Maria Garcia,maria.garcia@example.com,Los Angeles,64.0,Mechanical Keyboard,110.25,2,2024-01-03,Online,220.5,False
+838,Chloe Kowalski,chloe.kowalski@example.com,Chicago,55.0,Desk Lamp,94.75,2,2024-03-03,Online,189.5,False
+192,Ava Dubois,ava.dubois@example.com,San Antonio,23.0,Wireless Mouse,187.31,2,2024-06-16,Online,374.62,False
+152,James Park,james.park@example.com,San Diego,22.0,Mechanical Keyboard,160.15,2,2025-06-23,In-Store,320.3,False
+436,Liam Hayes,liam.hayes@example.com,Phoenix,46.0,Mechanical Keyboard,17.94,4,2024-09-02,,71.76,False
+257,Olivia Hayes,olivia.hayes@example.com,New York,44.0,Mechanical Keyboard,96.57,1,2025-06-06,In-Store,96.57,False
+685,Chloe Hayes,chloe.hayes@example.com,Los Angeles,45.0,Desk Lamp,208.92,1,2025-01-18,,208.92,False
+594,Mateo Dubois,mateo.dubois@example.com,San Diego,45.0,Usb-C Hub,133.29,4,2024-01-04,Online,533.16,False
+693,Sofia Rossi,sofia.rossi@example.com,Chicago,54.0,Mechanical Keyboard,114.85,2,2024-03-11,Online,229.7,False
+542,James Costa,james.costa@example.com,Houston,29.0,Monitor Arm,225.32,4,2025-03-09,Online,901.28,False
+384,Priya Kowalski,priya.kowalski@example.com,Los Angeles,46.0,Desk Lamp,43.66,3,2025-08-18,Phone,130.98,False
+146,Mia Schmidt,,Chicago,40.0,Usb-C Hub,132.6,3,2025-03-23,Phone,397.8,True
+718,Chloe Park,chloe.park@example.com,Phoenix,49.0,Mechanical Keyboard,108.96,3,2025-01-18,Phone,326.88,False
+787,Mia Schmidt,mia.schmidt@example.com,Houston,42.0,Monitor Arm,195.55,5,2025-07-22,In-Store,977.75,False
+534,James Park,james.park@example.com,Phoenix,28.0,Wireless Mouse,73.04,1,2024-03-23,Online,73.04,False
+216,Olivia Rossi,olivia.rossi@example.com,Los Angeles,43.0,Noise Cancelling Headphones,169.39,4,2024-11-05,Online,677.56,False
+678,Mateo Smith,mateo.smith@example.com,San Diego,62.0,Webcam Hd,20.94,3,2025-03-02,Online,62.82000000000001,False
+800,Mateo Schmidt,mateo.schmidt@example.com,San Diego,60.0,Noise Cancelling Headphones,113.7,4,2024-11-28,Phone,454.8,False
+846,Priya Costa,priya.costa@example.com,San Antonio,46.0,Desk Lamp,128.33,2,2025-11-20,In-Store,256.66,False
+197,Diego Smith,diego.smith@example.com,Philadelphia,43.0,Noise Cancelling Headphones,62.83,4,2024-01-01,Phone,251.32,False
+751,Noah Hayes,,Chicago,69.0,Laptop Stand,213.9,3,2025-10-04,In-Store,641.7,True
+496,Elena Ivanov,elena.ivanov@example.com,Los Angeles,45.0,Wireless Mouse,235.66,3,2024-11-21,In-Store,706.98,False
+691,Mateo Costa,mateo.costa@example.com,Chicago,32.0,Wireless Mouse,110.66,2,2025-02-20,Online,221.32,False
+28,Elena Hayes,elena.hayes@example.com,San Antonio,39.0,Monitor Arm,166.87,2,2025-02-06,,333.74,False
+278,Liam Smith,liam.smith@example.com,Phoenix,45.0,Desk Lamp,119.25,3,2024-09-22,In-Store,357.75,False
+396,Mateo Schmidt,mateo.schmidt@example.com,Philadelphia,21.0,Usb-C Hub,105.37,4,2024-10-02,Phone,421.48,False
+229,James Chen,james.chen@example.com,Phoenix,67.0,Monitor Arm,103.63,4,2024-09-08,In-Store,414.52,False
+321,Noah Nguyen,NOAH.NGUYEN@EXAMPLE.COM,Los Angeles,39.0,Laptop Stand,74.68,5,2025-04-09,Online,373.4,False
+148,Noah Silva,noah.silva@example.com,Philadelphia,48.0,Noise Cancelling Headphones,250.7,4,2024-05-30,Online,1002.8,False
+844,James Schmidt,,Chicago,45.0,Usb-C Hub,138.56,3,2025-08-17,Online,415.68,True
+495,Sofia Chen,sofia.chen@example.com,Chicago,57.0,Laptop Stand,282.56,4,2025-02-23,Online,1130.24,False
+450,Maria Schmidt,maria.schmidt@example.com,Houston,45.0,Monitor Arm,207.89,4,2025-01-11,In-Store,831.56,False
+637,Mateo Rossi,mateo.rossi@example.com,San Diego,27.0,Usb-C Hub,263.66,4,2024-05-26,In-Store,1054.64,False
+107,Chloe Chen,chloe.chen@example.com,Houston,26.0,Mechanical Keyboard,162.4,5,2024-05-12,Online,812.0,False
+351,Olivia Müller,olivia.müller@example.com,Los Angeles,65.0,Noise Cancelling Headphones,35.56,3,2024-03-23,Online,106.68,False
+524,Kenji Khan,kenji.khan@example.com,Philadelphia,47.0,Usb-C Hub,112.73,3,2024-08-01,Phone,338.19,False
+390,Liam Schmidt,liam.schmidt@example.com,Los Angeles,51.0,Wireless Mouse,157.24,4,2024-09-05,In-Store,628.96,False
+449,Mateo Schmidt,mateo.schmidt@example.com,Los Angeles,31.0,Laptop Stand,84.16,3,2024-10-29,Online,252.48,False
+94,Ava Costa,ava.costa@example.com,Houston,53.0,Noise Cancelling Headphones,180.48,1,2024-03-14,In-Store,180.48,False
+260,Ava Chen,ava.chen@example.com,Chicago,59.0,Mechanical Keyboard,87.89,3,2024-10-09,Phone,263.67,False
+555,Diego Nguyen,diego.nguyen@example.com,Chicago,43.0,Wireless Mouse,290.6,4,2025-09-03,,1162.4,False
+789,Sofia Rossi,sofia.rossi@example.com,San Antonio,24.0,Noise Cancelling Headphones,63.39,1,2024-12-01,Online,63.39,False
+171,James Hayes,james.hayes@example.com,San Antonio,32.0,Desk Lamp,293.12,4,2024-06-19,,1172.48,False
+255,Kenji Nguyen,kenji.nguyen@example.com,Los Angeles,33.0,Monitor Arm,77.79,1,2025-01-16,Phone,77.79,False
+253,Elena Khan,elena.khan@example.com,Philadelphia,39.0,Usb-C Hub,180.55,3,2025-05-14,Online,541.65,False
+307,Liam Dubois,liam.dubois@example.com,Houston,26.0,Wireless Mouse,292.4,5,2025-10-08,In-Store,1462.0,False
+548,Maria Park,maria.park@example.com,New York,38.0,Monitor Arm,210.03,5,2025-01-29,In-Store,1050.15,False
+779,Diego Nguyen,DIEGO.NGUYEN@EXAMPLE.COM,New York,66.0,Laptop Stand,236.52,2,2025-06-15,Online,473.04,False
+847,Olivia Costa,olivia.costa@example.com,Houston,48.0,Usb-C Hub,116.95,5,2024-07-08,Online,584.75,False
+429,James Smith,james.smith@example.com,Los Angeles,69.0,Webcam Hd,138.74,3,2024-12-19,,416.22,False
+187,Priya Rossi,priya.rossi@example.com,New York,57.0,Laptop Stand,53.84,2,2024-11-17,In-Store,107.68,False
+270,Olivia Smith,,Chicago,24.0,Desk Lamp,205.67,2,2025-08-12,Phone,411.34,True
+163,Kenji Ivanov,KENJI.IVANOV@EXAMPLE.COM,Houston,43.0,Wireless Mouse,211.11,4,2025-07-09,In-Store,844.44,False
+414,James Chen,james.chen@example.com,Los Angeles,65.0,Noise Cancelling Headphones,39.61,2,2025-11-18,Online,79.22,False
+766,Mia Kowalski,mia.kowalski@example.com,Phoenix,26.0,Desk Lamp,256.58,4,2024-12-23,In-Store,1026.32,False
+703,Elena Silva,elena.silva@example.com,San Diego,61.0,Noise Cancelling Headphones,195.63,5,2024-08-04,Online,978.15,False
+99,Chloe Silva,chloe.silva@example.com,San Antonio,54.0,Desk Lamp,281.34,1,2024-07-10,,281.34,False
+7,James Kowalski,james.kowalski@example.com,Houston,38.0,Desk Lamp,297.24,2,2024-03-31,In-Store,594.48,False
+805,Yusuf Müller,yusuf.müller@example.com,Phoenix,53.0,Noise Cancelling Headphones,122.28,2,2025-04-03,Online,244.56,False
+230,Chloe Chen,chloe.chen@example.com,Phoenix,39.0,Laptop Stand,22.69,3,2025-06-13,In-Store,68.07,False
+265,Maria Müller,maria.müller@example.com,San Antonio,45.0,Monitor Arm,216.97,4,2024-11-07,,867.88,False
+369,Chloe Chen,chloe.chen@example.com,Chicago,36.0,Webcam Hd,106.27,1,2024-05-17,Online,106.27,False
+811,Yusuf Chen,yusuf.chen@example.com,Houston,45.0,Usb-C Hub,27.81,4,2025-08-16,Phone,111.24,False
+753,James Hayes,james.hayes@example.com,San Antonio,51.0,Desk Lamp,75.58,5,2024-01-19,In-Store,377.9,False
+796,Sofia Kowalski,sofia.kowalski@example.com,Phoenix,52.0,Webcam Hd,141.93,1,2025-03-18,In-Store,141.93,False
+404,Ava Nguyen,ava.nguyen@example.com,San Antonio,37.0,Monitor Arm,125.72,5,2024-02-10,Online,628.6,False
+611,Sofia Dubois,SOFIA.DUBOIS@EXAMPLE.COM,San Diego,38.0,Usb-C Hub,15.24,1,2024-02-20,,15.24,False
+190,Maria Chen,maria.chen@example.com,New York,41.0,Mechanical Keyboard,61.91,4,2025-05-21,In-Store,247.64,False
+333,Kenji Schmidt,,Houston,43.0,Noise Cancelling Headphones,269.54,1,2024-06-12,In-Store,269.54,True
+304,Noah Hayes,noah.hayes@example.com,Philadelphia,38.0,Noise Cancelling Headphones,56.2,1,2024-10-25,In-Store,56.2,False
+261,James Silva,james.silva@example.com,Philadelphia,33.0,Noise Cancelling Headphones,117.64,1,2024-02-16,Online,117.64,False
+145,Ava Schmidt,ava.schmidt@example.com,Houston,63.0,Laptop Stand,74.06,1,2024-11-24,Online,74.06,False
+284,Lucas Silva,,Philadelphia,22.0,Desk Lamp,249.5,1,2025-04-02,In-Store,249.5,True
+828,Mateo Hayes,,Philadelphia,69.0,Noise Cancelling Headphones,236.5,4,2024-07-17,,946.0,True
+12,Maria Kowalski,maria.kowalski@example.com,New York,52.0,Usb-C Hub,247.86,1,2025-05-01,In-Store,247.86,False
+727,Noah Hayes,NOAH.HAYES@EXAMPLE.COM,Chicago,47.0,Desk Lamp,155.47,5,2025-04-28,,777.35,False
+595,Olivia Silva,olivia.silva@example.com,New York,40.0,Desk Lamp,185.1,4,2024-09-30,In-Store,740.4,False
+532,Yusuf Rossi,yusuf.rossi@example.com,Phoenix,45.0,Usb-C Hub,20.89,4,2025-10-25,In-Store,83.56,False
+470,Ava Smith,ava.smith@example.com,San Diego,36.0,Laptop Stand,145.43,4,2024-10-22,Phone,581.72,False
+128,Mia Rossi,mia.rossi@example.com,Los Angeles,47.0,Desk Lamp,147.86,1,2024-03-18,Phone,147.86,False
+654,Mia Ivanov,mia.ivanov@example.com,San Antonio,58.0,Wireless Mouse,109.74,4,2024-06-17,Online,438.96,False
+58,James Silva,james.silva@example.com,San Diego,65.0,Desk Lamp,80.24,4,2025-07-27,Phone,320.96,False
+34,Noah Ivanov,noah.ivanov@example.com,Los Angeles,20.0,Laptop Stand,165.18,4,2025-01-22,Online,660.72,False
+238,Lucas Costa,lucas.costa@example.com,San Diego,54.0,Usb-C Hub,138.96,4,2025-10-31,In-Store,555.84,False
+819,Noah Hayes,noah.hayes@example.com,Houston,23.0,Wireless Mouse,141.5,1,2025-02-01,Online,141.5,False
+283,Mateo Schmidt,mateo.schmidt@example.com,New York,37.0,Usb-C Hub,145.67,1,2024-05-28,Online,145.67,False
+587,Noah Smith,noah.smith@example.com,San Diego,31.0,Monitor Arm,248.85,4,2024-05-14,,995.4,False
+363,James Rossi,james.rossi@example.com,Phoenix,45.0,Usb-C Hub,274.69,5,2025-11-21,Online,1373.45,False
+244,Elena Schmidt,elena.schmidt@example.com,Los Angeles,45.0,Desk Lamp,44.13,1,2024-12-26,In-Store,44.13,False
+604,Ava Nguyen,ava.nguyen@example.com,Los Angeles,29.0,Monitor Arm,154.53,3,2024-09-11,Online,463.59,False
+93,Mia Rossi,mia.rossi@example.com,San Diego,45.0,Webcam Hd,182.28,5,2024-03-22,Online,911.4,False
+211,Priya Nguyen,priya.nguyen@example.com,Los Angeles,51.0,Noise Cancelling Headphones,58.11,1,2024-12-24,In-Store,58.11,False
+338,Yusuf Costa,yusuf.costa@example.com,San Diego,25.0,Laptop Stand,284.29,3,2024-03-24,Online,852.8700000000001,False
+302,Priya Kowalski,priya.kowalski@example.com,San Diego,23.0,Usb-C Hub,171.99,1,2025-10-07,Online,171.99,False
+86,Elena Park,elena.park@example.com,San Antonio,27.0,Noise Cancelling Headphones,217.02,2,2025-09-07,In-Store,434.04,False
+191,Diego Rossi,diego.rossi@example.com,Chicago,45.0,Webcam Hd,191.74,5,2024-10-01,,958.7,False
+40,Liam Silva,liam.silva@example.com,New York,56.0,Wireless Mouse,153.9,4,2024-12-10,Online,615.6,False
+501,Chloe Garcia,,Houston,51.0,Desk Lamp,264.94,4,2025-07-28,Online,1059.76,True
+624,Mateo Silva,mateo.silva@example.com,San Antonio,61.0,Webcam Hd,171.67,3,2024-01-09,Phone,515.01,False
+508,Priya Hayes,priya.hayes@example.com,San Diego,58.0,Desk Lamp,246.06,3,2024-04-06,Phone,738.18,False
+635,Sofia Nguyen,,Phoenix,45.0,Noise Cancelling Headphones,29.09,2,2024-05-16,Online,58.18,True
+517,James Garcia,james.garcia@example.com,San Antonio,63.0,Desk Lamp,121.95,1,2025-02-13,,121.95,False
+105,James Schmidt,james.schmidt@example.com,Phoenix,53.0,Mechanical Keyboard,234.76,4,2025-05-01,Phone,939.04,False
+720,Maria Garcia,maria.garcia@example.com,Phoenix,21.0,Monitor Arm,173.36,1,2024-02-22,In-Store,173.36,False
+234,Sofia Khan,,Los Angeles,56.0,Desk Lamp,203.73,5,2024-05-27,Online,1018.65,True
+106,James Dubois,JAMES.DUBOIS@EXAMPLE.COM,Phoenix,36.0,Desk Lamp,208.16,4,2024-09-29,Online,832.64,False
+342,Olivia Rossi,olivia.rossi@example.com,San Diego,38.0,Monitor Arm,218.26,4,2025-03-08,In-Store,873.04,False
+254,Ava Schmidt,ava.schmidt@example.com,Houston,18.0,Usb-C Hub,64.45,5,2025-01-02,In-Store,322.25,False
+409,Priya Schmidt,priya.schmidt@example.com,Philadelphia,57.0,Mechanical Keyboard,103.9,5,2025-03-03,Online,519.5,False
+423,Olivia Schmidt,olivia.schmidt@example.com,San Diego,57.0,Noise Cancelling Headphones,51.82,2,2024-08-10,,103.64,False
+209,Diego Nguyen,diego.nguyen@example.com,Chicago,64.0,Desk Lamp,227.83,2,2025-06-06,,455.66,False
+686,James Hayes,james.hayes@example.com,New York,68.0,Wireless Mouse,160.32,5,2025-06-14,In-Store,801.6,False
+83,Ava Chen,ava.chen@example.com,San Antonio,48.0,Laptop Stand,102.87,1,2024-07-08,Phone,102.87,False
+498,Sofia Silva,sofia.silva@example.com,San Diego,50.0,Wireless Mouse,48.93,5,2024-01-14,Online,244.65,False
+817,Liam Dubois,liam.dubois@example.com,New York,39.0,Desk Lamp,158.95,4,2024-04-10,In-Store,635.8,False
+584,Kenji Smith,kenji.smith@example.com,San Diego,46.0,Usb-C Hub,114.78,1,2024-03-08,,114.78,False
+695,Olivia Park,olivia.park@example.com,San Diego,56.0,Usb-C Hub,262.95,2,2025-09-03,In-Store,525.9,False
+88,Yusuf Müller,yusuf.müller@example.com,Houston,35.0,Monitor Arm,234.25,2,2025-07-20,Online,468.5,False
+65,Sofia Hayes,sofia.hayes@example.com,Chicago,44.0,Mechanical Keyboard,158.52,5,2025-11-09,In-Store,792.6,False
+271,Liam Khan,liam.khan@example.com,Philadelphia,21.0,Laptop Stand,197.85,2,2024-04-22,Online,395.7,False
+606,Diego Ivanov,diego.ivanov@example.com,New York,33.0,Laptop Stand,47.75,1,2024-04-12,,47.75,False
+275,James Garcia,james.garcia@example.com,Phoenix,55.0,Usb-C Hub,134.19,1,2024-07-13,Online,134.19,False
+774,Elena Costa,elena.costa@example.com,New York,43.0,Laptop Stand,226.44,2,2025-10-03,Phone,452.88,False
+706,Sofia Costa,sofia.costa@example.com,Philadelphia,39.0,Mechanical Keyboard,199.34,1,2024-08-13,,199.34,False
+793,Sofia Dubois,SOFIA.DUBOIS@EXAMPLE.COM,Chicago,25.0,Laptop Stand,225.71,1,2025-04-10,Online,225.71,False
+154,James Kowalski,james.kowalski@example.com,Philadelphia,19.0,Mechanical Keyboard,133.65,4,2024-03-26,Online,534.6,False
+614,Liam Garcia,liam.garcia@example.com,New York,61.0,Webcam Hd,233.64,1,2024-07-23,Phone,233.64,False
+697,James Müller,james.müller@example.com,Houston,61.0,Desk Lamp,265.54,1,2025-02-23,Online,265.54,False
+411,Olivia Ivanov,olivia.ivanov@example.com,Los Angeles,40.0,Usb-C Hub,286.04,2,2025-02-14,In-Store,572.08,False
+518,Elena Hayes,elena.hayes@example.com,Chicago,59.0,Noise Cancelling Headphones,87.71,1,2024-05-25,Online,87.71,False
+45,Mateo Silva,mateo.silva@example.com,Chicago,59.0,Usb-C Hub,141.83,1,2025-04-14,,141.83,False
+626,James Hayes,james.hayes@example.com,Chicago,54.0,Noise Cancelling Headphones,96.5,2,2025-02-05,Phone,193.0,False
+391,Diego Kowalski,diego.kowalski@example.com,Philadelphia,18.0,Desk Lamp,24.09,3,2025-07-07,Phone,72.27,False
+221,Mia Chen,mia.chen@example.com,San Antonio,63.0,Laptop Stand,205.98,4,2025-10-03,Phone,823.92,False
+141,Sofia Costa,sofia.costa@example.com,Philadelphia,63.0,Noise Cancelling Headphones,147.16,1,2024-11-27,Online,147.16,False
+350,Diego Chen,diego.chen@example.com,Houston,35.0,Monitor Arm,245.36,2,2024-10-08,Online,490.72,False
+358,Mateo Dubois,MATEO.DUBOIS@EXAMPLE.COM,Los Angeles,33.0,Noise Cancelling Headphones,111.49,4,2025-01-31,Online,445.96,False
+134,Ava Nguyen,ava.nguyen@example.com,Philadelphia,40.0,Noise Cancelling Headphones,109.86,1,2025-08-05,,109.86,False
+262,Elena Kowalski,elena.kowalski@example.com,San Diego,31.0,Desk Lamp,68.57,3,2025-09-07,Phone,205.71,False
+279,Olivia Müller,olivia.müller@example.com,San Antonio,27.0,Usb-C Hub,118.51,1,2025-07-08,Phone,118.51,False
+80,Lucas Silva,lucas.silva@example.com,San Antonio,60.0,Webcam Hd,217.69,2,2024-08-10,In-Store,435.38,False
+116,Ava Costa,ava.costa@example.com,Philadelphia,49.0,Noise Cancelling Headphones,176.84,3,2024-08-06,Online,530.52,False
+729,Liam Smith,liam.smith@example.com,Philadelphia,29.0,Usb-C Hub,145.49,2,2025-07-14,Phone,290.98,False
+831,Kenji Silva,kenji.silva@example.com,San Antonio,52.0,Desk Lamp,45.71,4,2024-04-26,In-Store,182.84,False
+381,Liam Hayes,liam.hayes@example.com,Phoenix,33.0,Monitor Arm,206.2,2,2025-10-24,Phone,412.4,False
+829,Sofia Park,sofia.park@example.com,Philadelphia,63.0,Wireless Mouse,268.8,1,2024-12-26,Phone,268.8,False
+185,Priya Khan,priya.khan@example.com,New York,55.0,Laptop Stand,49.5,4,2025-08-10,Online,198.0,False
+733,Olivia Schmidt,olivia.schmidt@example.com,San Antonio,34.0,Laptop Stand,164.86,4,2024-06-25,In-Store,659.44,False
+359,Yusuf Silva,yusuf.silva@example.com,San Antonio,32.0,Noise Cancelling Headphones,236.35,3,2024-09-09,In-Store,709.05,False
+37,Sofia Chen,sofia.chen@example.com,Los Angeles,62.0,Webcam Hd,78.2,2,2024-03-28,In-Store,156.4,False
+340,Ava Costa,ava.costa@example.com,New York,24.0,Laptop Stand,38.69,4,2025-07-19,,154.76,False
+747,Noah Dubois,,Chicago,48.0,Wireless Mouse,257.27,4,2025-07-31,Phone,1029.08,True
+421,Mia Hayes,mia.hayes@example.com,San Diego,54.0,Laptop Stand,151.46,2,2024-05-05,In-Store,302.92,False
+150,Kenji Müller,kenji.müller@example.com,San Antonio,54.0,Mechanical Keyboard,23.9,2,2025-11-09,In-Store,47.8,False
+10,Ava Silva,ava.silva@example.com,San Diego,59.0,Wireless Mouse,49.38,4,2025-11-30,In-Store,197.52,False
+46,Olivia Chen,olivia.chen@example.com,New York,34.0,Noise Cancelling Headphones,82.51,2,2024-11-25,Online,165.02,False
+96,Ava Rossi,,Phoenix,47.0,Monitor Arm,238.56,2,2024-08-11,Online,477.12,True
+802,Liam Smith,liam.smith@example.com,Philadelphia,19.0,Laptop Stand,236.74,5,2025-11-14,Phone,1183.7,False
+658,Mia Nguyen,mia.nguyen@example.com,San Antonio,44.0,Laptop Stand,242.01,3,2025-06-18,In-Store,726.03,False
+549,Sofia Chen,sofia.chen@example.com,Philadelphia,30.0,Mechanical Keyboard,107.8,5,2024-03-17,Online,539.0,False
+561,Liam Park,liam.park@example.com,Los Angeles,19.0,Usb-C Hub,184.08,2,2025-09-22,,368.16,False
+291,Priya Schmidt,priya.schmidt@example.com,Chicago,32.0,Desk Lamp,271.55,5,2025-02-11,,1357.75,False
+416,Priya Rossi,priya.rossi@example.com,Philadelphia,58.0,Monitor Arm,227.13,4,2025-02-14,In-Store,908.52,False
+314,Chloe Silva,chloe.silva@example.com,Houston,29.0,Mechanical Keyboard,48.24,5,2025-04-26,,241.2,False
+422,Chloe Garcia,chloe.garcia@example.com,Chicago,53.0,Laptop Stand,268.32,5,2024-02-19,In-Store,1341.6,False
+123,Maria Schmidt,maria.schmidt@example.com,Los Angeles,61.0,Desk Lamp,209.77,2,2024-06-29,,419.54,False
+750,Elena Dubois,elena.dubois@example.com,Houston,44.0,Monitor Arm,239.07,4,2024-03-21,,956.28,False
+730,Lucas Smith,lucas.smith@example.com,San Diego,22.0,Mechanical Keyboard,158.39,3,2025-09-18,Phone,475.17,False
+362,Elena Schmidt,elena.schmidt@example.com,Houston,44.0,Noise Cancelling Headphones,257.18,5,2024-09-07,Online,1285.9,False
+337,Elena Ivanov,elena.ivanov@example.com,Chicago,45.0,Laptop Stand,298.87,4,2025-04-01,Online,1195.48,False
+136,Maria Schmidt,maria.schmidt@example.com,New York,19.0,Noise Cancelling Headphones,279.5,1,2025-07-29,In-Store,279.5,False
+757,Olivia Rossi,olivia.rossi@example.com,New York,45.0,Laptop Stand,74.07,5,2025-02-26,In-Store,370.35,False
+710,Ava Khan,ava.khan@example.com,Chicago,42.0,Wireless Mouse,47.71,2,2025-07-10,,95.42,False
+652,Lucas Nguyen,lucas.nguyen@example.com,Phoenix,35.0,Usb-C Hub,84.37,2,2025-09-13,In-Store,168.74,False
+368,Kenji Khan,kenji.khan@example.com,Chicago,69.0,Wireless Mouse,29.42,4,2025-08-30,Online,117.68,False
+494,Diego Nguyen,diego.nguyen@example.com,New York,38.0,Webcam Hd,88.97,4,2024-03-05,,355.88,False
+804,Noah Kowalski,noah.kowalski@example.com,San Antonio,35.0,Desk Lamp,168.96,1,2025-01-16,In-Store,168.96,False
+620,Sofia Chen,sofia.chen@example.com,Chicago,20.0,Monitor Arm,169.92,2,2024-03-09,Online,339.84,False
+98,Sofia Ivanov,sofia.ivanov@example.com,Los Angeles,40.0,Laptop Stand,98.8,1,2025-11-19,,98.8,False
+349,Noah Schmidt,noah.schmidt@example.com,Chicago,22.0,Laptop Stand,99.66,3,2025-08-10,Online,298.98,False
+510,Sofia Costa,sofia.costa@example.com,San Diego,62.0,Usb-C Hub,54.8,4,2024-08-12,Phone,219.2,False
+850,Mia Smith,mia.smith@example.com,San Antonio,25.0,Mechanical Keyboard,160.14,3,2024-06-06,Online,480.41999999999996,False
+704,Mia Nguyen,mia.nguyen@example.com,San Diego,41.0,Usb-C Hub,159.06,3,2024-04-23,Online,477.18,False
+22,Yusuf Kowalski,yusuf.kowalski@example.com,Philadelphia,45.0,Mechanical Keyboard,263.37,5,2024-02-07,Phone,1316.85,False
+483,Maria Garcia,maria.garcia@example.com,New York,34.0,Mechanical Keyboard,205.64,2,2024-06-27,In-Store,411.28,False
+406,Olivia Smith,olivia.smith@example.com,Philadelphia,37.0,Desk Lamp,133.63,4,2025-11-25,Online,534.52,False
+239,Diego Ivanov,diego.ivanov@example.com,Chicago,34.0,Noise Cancelling Headphones,189.6,2,2024-08-10,Online,379.2,False
+755,Liam Khan,liam.khan@example.com,New York,67.0,Desk Lamp,77.86,3,2024-06-27,Phone,233.58,False
+479,Olivia Kowalski,olivia.kowalski@example.com,Philadelphia,51.0,Mechanical Keyboard,96.55,2,2025-06-08,Phone,193.1,False
+591,Noah Ivanov,noah.ivanov@example.com,Houston,27.0,Webcam Hd,142.44,3,2024-11-27,Online,427.32,False
+492,Lucas Dubois,lucas.dubois@example.com,Phoenix,31.0,Desk Lamp,30.54,2,2025-06-17,Online,61.08,False
+47,Priya Smith,priya.smith@example.com,Phoenix,27.0,Desk Lamp,169.75,2,2024-06-20,Phone,339.5,False
+365,Yusuf Costa,,Philadelphia,29.0,Wireless Mouse,143.36,3,2025-08-07,Phone,430.08,True
+297,Diego Schmidt,diego.schmidt@example.com,Chicago,60.0,Noise Cancelling Headphones,22.98,1,2025-09-06,In-Store,22.98,False
+50,Mateo Khan,mateo.khan@example.com,New York,62.0,Wireless Mouse,213.02,5,2025-05-17,,1065.1,False
+488,Priya Nguyen,priya.nguyen@example.com,Phoenix,36.0,Laptop Stand,105.12,1,2025-05-02,,105.12,False
+225,Maria Dubois,maria.dubois@example.com,Chicago,44.0,Usb-C Hub,166.62,3,2024-02-19,In-Store,499.86,False
+220,Kenji Nguyen,,New York,50.0,Noise Cancelling Headphones,150.09,4,2025-07-20,In-Store,600.36,True
+839,Ava Smith,ava.smith@example.com,Houston,63.0,Monitor Arm,214.12,4,2025-05-21,Phone,856.48,False
+648,Maria Dubois,,Phoenix,23.0,Wireless Mouse,221.33,5,2025-07-09,,1106.65,True
+202,Priya Kowalski,priya.kowalski@example.com,Houston,69.0,Mechanical Keyboard,252.09,3,2025-11-13,Phone,756.27,False
+563,Maria Kowalski,maria.kowalski@example.com,San Diego,68.0,Webcam Hd,202.64,1,2024-03-03,,202.64,False
+623,Lucas Rossi,lucas.rossi@example.com,Phoenix,52.0,Webcam Hd,70.49,2,2024-04-06,In-Store,140.98,False
+64,Noah Schmidt,noah.schmidt@example.com,Phoenix,63.0,Usb-C Hub,101.34,3,2025-12-09,In-Store,304.02,False
+605,Olivia Park,olivia.park@example.com,Philadelphia,30.0,Wireless Mouse,236.77,2,2024-09-29,Phone,473.54,False
+443,Priya Dubois,,Philadelphia,58.0,Wireless Mouse,185.43,3,2025-01-18,,556.29,True
+778,Lucas Costa,lucas.costa@example.com,New York,69.0,Wireless Mouse,119.29,5,2024-07-19,Online,596.45,False
+575,Elena Hayes,elena.hayes@example.com,San Diego,36.0,Mechanical Keyboard,230.43,4,2024-11-18,In-Store,921.72,False
+1,Diego Kowalski,diego.kowalski@example.com,New York,39.0,Desk Lamp,269.49,3,2024-01-14,Online,808.47,False
+540,Maria Silva,maria.silva@example.com,Philadelphia,38.0,Wireless Mouse,156.24,2,2025-03-05,Online,312.48,False
+763,Olivia Park,olivia.park@example.com,Los Angeles,43.0,Laptop Stand,134.86,4,2024-05-06,Online,539.44,False
+690,Liam Müller,liam.müller@example.com,Phoenix,58.0,Usb-C Hub,267.57,1,2025-01-01,In-Store,267.57,False
+188,Maria Hayes,maria.hayes@example.com,Chicago,63.0,Webcam Hd,266.07,5,2024-06-02,Online,1330.35,False
+407,Mateo Hayes,mateo.hayes@example.com,New York,38.0,Desk Lamp,299.06,5,2025-06-18,Online,1495.3,False
+149,Kenji Smith,kenji.smith@example.com,Chicago,58.0,Usb-C Hub,236.38,1,2024-06-25,In-Store,236.38,False
+752,Mateo Garcia,mateo.garcia@example.com,Houston,44.0,Noise Cancelling Headphones,181.98,1,2025-10-16,,181.98,False
+27,Sofia Smith,sofia.smith@example.com,New York,51.0,Desk Lamp,228.7,3,2024-11-04,Online,686.1,False
+462,Elena Ivanov,,Philadelphia,68.0,Mechanical Keyboard,226.68,5,2024-05-21,Online,1133.4,True
+671,Kenji Müller,,New York,55.0,Laptop Stand,258.41,2,2024-04-09,Phone,516.82,True
+656,Mateo Garcia,mateo.garcia@example.com,Houston,48.0,Desk Lamp,141.27,3,2025-08-26,,423.81,False
+60,Diego Park,diego.park@example.com,Chicago,45.0,Monitor Arm,114.35,2,2025-05-12,Phone,228.7,False
+715,Sofia Khan,sofia.khan@example.com,San Antonio,45.0,Webcam Hd,20.63,1,2024-03-25,Phone,20.63,False
+327,Liam Silva,,New York,27.0,Mechanical Keyboard,153.18,3,2024-03-20,In-Store,459.54,True
+425,Mateo Rossi,mateo.rossi@example.com,Phoenix,45.0,Wireless Mouse,90.84,3,2025-05-13,Online,272.52,False
+721,Elena Schmidt,,Chicago,45.0,Usb-C Hub,38.5,5,2025-06-23,Online,192.5,True
+478,Liam Hayes,liam.hayes@example.com,San Antonio,31.0,Webcam Hd,50.52,1,2024-01-23,In-Store,50.52,False
+44,Priya Costa,priya.costa@example.com,San Antonio,33.0,Noise Cancelling Headphones,221.1,2,2025-04-19,Online,442.2,False
+662,Liam Dubois,liam.dubois@example.com,Philadelphia,57.0,Usb-C Hub,297.3,4,2025-10-18,In-Store,1189.2,False
+636,Priya Ivanov,priya.ivanov@example.com,Chicago,41.0,Noise Cancelling Headphones,247.79,1,2025-11-30,Phone,247.79,False
+529,Lucas Müller,lucas.müller@example.com,Phoenix,35.0,Desk Lamp,186.61,3,2024-10-19,Online,559.83,False
+737,Lucas Hayes,lucas.hayes@example.com,Houston,28.0,Wireless Mouse,224.51,5,2024-09-22,Online,1122.55,False
+219,James Ivanov,james.ivanov@example.com,Phoenix,41.0,Noise Cancelling Headphones,191.59,4,2025-05-18,Phone,766.36,False
+742,Olivia Dubois,olivia.dubois@example.com,San Antonio,18.0,Laptop Stand,17.53,5,2024-08-13,In-Store,87.65,False
+610,Sofia Smith,sofia.smith@example.com,Los Angeles,18.0,Desk Lamp,256.99,4,2025-07-04,Phone,1027.96,False
+486,Chloe Chen,,Los Angeles,31.0,Mechanical Keyboard,42.51,4,2024-05-22,Online,170.04,True
+126,Lucas Kowalski,lucas.kowalski@example.com,Los Angeles,49.0,Laptop Stand,92.45,3,2025-11-27,Online,277.35,False
+803,Elena Kowalski,ELENA.KOWALSKI@EXAMPLE.COM,San Diego,55.0,Laptop Stand,192.33,1,2024-01-22,Online,192.33,False
+62,Priya Rossi,priya.rossi@example.com,Los Angeles,45.0,Laptop Stand,47.5,3,2025-03-02,Online,142.5,False
+681,Noah Costa,noah.costa@example.com,San Diego,61.0,Noise Cancelling Headphones,165.34,2,2024-02-02,In-Store,330.68,False
+325,Priya Smith,priya.smith@example.com,Los Angeles,62.0,Webcam Hd,290.41,4,2024-02-12,Online,1161.64,False
+386,Yusuf Garcia,yusuf.garcia@example.com,New York,31.0,Webcam Hd,142.32,2,2024-12-02,,284.64,False
+57,Priya Park,PRIYA.PARK@EXAMPLE.COM,San Diego,68.0,Noise Cancelling Headphones,160.17,4,2024-12-09,,640.68,False
+20,Diego Ivanov,diego.ivanov@example.com,Los Angeles,28.0,Mechanical Keyboard,189.3,2,2024-10-19,In-Store,378.6,False
+87,Priya Ivanov,priya.ivanov@example.com,Chicago,41.0,Mechanical Keyboard,95.38,2,2024-03-08,Phone,190.76,False
+759,Kenji Chen,kenji.chen@example.com,Philadelphia,18.0,Wireless Mouse,63.8,5,2025-08-08,In-Store,319.0,False
+650,Noah Smith,,Chicago,19.0,Mechanical Keyboard,199.09,2,2024-08-14,In-Store,398.18,True
+317,Diego Nguyen,diego.nguyen@example.com,Los Angeles,69.0,Usb-C Hub,292.38,5,2024-05-05,In-Store,1461.9,False
+35,James Schmidt,james.schmidt@example.com,San Antonio,60.0,Noise Cancelling Headphones,32.4,4,2024-07-07,Online,129.6,False
+809,Diego Park,diego.park@example.com,Philadelphia,65.0,Mechanical Keyboard,257.15,1,2024-09-04,,257.15,False
+139,Mateo Schmidt,mateo.schmidt@example.com,Los Angeles,49.0,Webcam Hd,134.33,3,2024-02-11,Online,402.99,False
+767,Maria Müller,maria.müller@example.com,Philadelphia,65.0,Webcam Hd,31.8,3,2024-04-19,Online,95.4,False
+589,Sofia Khan,sofia.khan@example.com,San Diego,59.0,Usb-C Hub,223.23,3,2024-10-15,In-Store,669.69,False
+499,Ava Kowalski,ava.kowalski@example.com,Chicago,27.0,Monitor Arm,204.57,5,2025-07-12,In-Store,1022.85,False
+539,Mateo Chen,mateo.chen@example.com,Philadelphia,23.0,Mechanical Keyboard,57.22,5,2024-06-28,Phone,286.1,False
+801,Kenji Garcia,kenji.garcia@example.com,Los Angeles,47.0,Wireless Mouse,16.7,5,2024-10-05,In-Store,83.5,False
+556,Maria Smith,maria.smith@example.com,Philadelphia,50.0,Desk Lamp,101.72,4,2024-04-05,,406.88,False
+97,Mia Chen,mia.chen@example.com,Los Angeles,27.0,Monitor Arm,105.37,4,2024-09-15,In-Store,421.48,False
+84,Mia Silva,MIA.SILVA@EXAMPLE.COM,San Antonio,41.0,Webcam Hd,117.9,1,2025-04-22,In-Store,117.9,False
+447,Mia Smith,,San Diego,45.0,Mechanical Keyboard,173.52,3,2024-03-12,Online,520.56,True
+475,Mia Dubois,mia.dubois@example.com,New York,51.0,Desk Lamp,31.19,5,2024-04-05,In-Store,155.95,False
+765,Maria Silva,maria.silva@example.com,Phoenix,51.0,Mechanical Keyboard,131.7,5,2025-04-24,Online,658.5,False
+367,Sofia Schmidt,sofia.schmidt@example.com,Los Angeles,51.0,Wireless Mouse,289.23,1,2024-04-25,Online,289.23,False
+698,Liam Kowalski,liam.kowalski@example.com,San Diego,63.0,Monitor Arm,295.46,5,2025-04-24,Online,1477.3,False
+586,Ava Müller,ava.müller@example.com,Philadelphia,31.0,Monitor Arm,87.74,4,2024-08-20,In-Store,350.96,False
+833,Noah Kowalski,noah.kowalski@example.com,New York,42.0,Monitor Arm,54.22,4,2025-03-09,,216.88,False
+761,Elena Silva,elena.silva@example.com,San Diego,26.0,Usb-C Hub,133.1,1,2024-08-07,Online,133.1,False
+402,Noah Ivanov,noah.ivanov@example.com,Chicago,62.0,Desk Lamp,298.32,5,2025-05-22,,1491.6,False
+760,Liam Smith,liam.smith@example.com,San Diego,49.0,Noise Cancelling Headphones,144.14,4,2025-09-28,Online,576.56,False
+393,Mia Dubois,mia.dubois@example.com,New York,18.0,Laptop Stand,24.57,3,2025-07-01,In-Store,73.71,False
+834,Maria Smith,maria.smith@example.com,Los Angeles,36.0,Laptop Stand,198.02,1,2025-07-02,,198.02,False
+746,Maria Ivanov,maria.ivanov@example.com,San Antonio,47.0,Monitor Arm,141.53,2,2024-03-10,Online,283.06,False
+272,Priya Müller,priya.müller@example.com,Phoenix,54.0,Usb-C Hub,25.52,5,2024-01-14,In-Store,127.6,False
+507,Yusuf Silva,yusuf.silva@example.com,Chicago,35.0,Usb-C Hub,126.36,2,2025-08-15,Online,252.72,False
+435,Chloe Nguyen,chloe.nguyen@example.com,San Diego,54.0,Usb-C Hub,109.75,5,2025-04-23,Online,548.75,False
+649,Diego Hayes,diego.hayes@example.com,Chicago,69.0,Mechanical Keyboard,167.83,1,2025-09-26,,167.83,False
+808,Yusuf Smith,yusuf.smith@example.com,Los Angeles,67.0,Monitor Arm,271.38,2,2024-09-08,,542.76,False
+562,Noah Silva,noah.silva@example.com,San Diego,40.0,Mechanical Keyboard,160.66,3,2024-06-23,Online,481.98,False
+208,Lucas Costa,lucas.costa@example.com,Los Angeles,64.0,Wireless Mouse,256.4,5,2025-11-26,Online,1282.0,False
+320,Mia Hayes,mia.hayes@example.com,Phoenix,41.0,Mechanical Keyboard,253.67,1,2025-10-30,In-Store,253.67,False
+133,Ava Costa,ava.costa@example.com,Chicago,45.0,Wireless Mouse,288.42,5,2024-03-28,In-Store,1442.1,False
+51,Priya Ivanov,priya.ivanov@example.com,Houston,33.0,Monitor Arm,139.08,1,2025-06-26,,139.08,False
+565,Diego Chen,diego.chen@example.com,Phoenix,31.0,Webcam Hd,23.48,4,2025-01-17,In-Store,93.92,False
+593,Kenji Hayes,kenji.hayes@example.com,New York,67.0,Webcam Hd,211.2,2,2025-08-10,Online,422.4,False
+451,Mia Hayes,mia.hayes@example.com,Phoenix,26.0,Usb-C Hub,24.53,3,2024-10-07,In-Store,73.59,False
+32,Chloe Kowalski,chloe.kowalski@example.com,Houston,60.0,Laptop Stand,59.46,3,2024-12-02,In-Store,178.38,False
+122,Lucas Costa,lucas.costa@example.com,Los Angeles,34.0,Noise Cancelling Headphones,58.11,5,2025-06-01,Online,290.55,False
+212,Maria Rossi,maria.rossi@example.com,Chicago,57.0,Webcam Hd,107.62,2,2024-10-12,In-Store,215.24,False
+352,Diego Garcia,diego.garcia@example.com,Houston,44.0,Usb-C Hub,271.68,4,2024-12-01,In-Store,1086.72,False
+455,Chloe Garcia,chloe.garcia@example.com,Chicago,45.0,Wireless Mouse,55.39,4,2024-08-24,Online,221.56,False
+303,Noah Nguyen,noah.nguyen@example.com,San Antonio,51.0,Wireless Mouse,228.86,4,2024-10-09,In-Store,915.44,False
+709,Priya Rossi,priya.rossi@example.com,New York,68.0,Wireless Mouse,59.77,5,2025-04-03,In-Store,298.85,False
+89,Mia Garcia,mia.garcia@example.com,Philadelphia,68.0,Wireless Mouse,187.14,4,2025-11-22,Online,748.56,False
+326,Olivia Kowalski,,Phoenix,22.0,Usb-C Hub,117.02,4,2024-10-02,In-Store,468.08,True
+324,Sofia Khan,sofia.khan@example.com,New York,62.0,Usb-C Hub,278.14,4,2024-07-20,,1112.56,False
+256,Lucas Rossi,lucas.rossi@example.com,San Antonio,41.0,Mechanical Keyboard,177.96,5,2025-04-18,Online,889.8,False
+571,Sofia Ivanov,sofia.ivanov@example.com,San Diego,60.0,Noise Cancelling Headphones,262.77,1,2024-11-04,In-Store,262.77,False
+546,Mia Silva,mia.silva@example.com,Chicago,47.0,Noise Cancelling Headphones,112.59,1,2024-05-01,In-Store,112.59,False
+551,Sofia Chen,,Los Angeles,18.0,Noise Cancelling Headphones,233.1,5,2025-11-22,Online,1165.5,True
+360,Ava Hayes,ava.hayes@example.com,San Diego,33.0,Laptop Stand,214.89,2,2025-02-17,,429.78,False
+52,Ava Garcia,AVA.GARCIA@EXAMPLE.COM,San Diego,18.0,Noise Cancelling Headphones,45.52,4,2024-11-13,In-Store,182.08,False
+773,Ava Schmidt,ava.schmidt@example.com,San Diego,42.0,Desk Lamp,171.78,2,2024-12-03,,343.56,False
+103,James Garcia,,San Diego,68.0,Desk Lamp,28.98,2,2024-01-07,Phone,57.96,True
+196,Lucas Schmidt,lucas.schmidt@example.com,Los Angeles,20.0,Monitor Arm,135.43,3,2024-12-01,Phone,406.29,False
+680,Liam Nguyen,liam.nguyen@example.com,Los Angeles,24.0,Laptop Stand,201.93,3,2024-04-09,Phone,605.79,False
+806,Noah Rossi,noah.rossi@example.com,San Diego,56.0,Desk Lamp,121.27,4,2024-10-12,In-Store,485.08,False
+629,Chloe Chen,,New York,63.0,Wireless Mouse,209.48,4,2024-10-26,In-Store,837.92,True
+125,Ava Costa,ava.costa@example.com,New York,48.0,Noise Cancelling Headphones,48.09,2,2024-01-16,Phone,96.18,False
+405,Noah Silva,noah.silva@example.com,Houston,53.0,Mechanical Keyboard,139.75,3,2024-05-07,Online,419.25,False
+731,Diego Müller,diego.müller@example.com,Los Angeles,45.0,Laptop Stand,150.61,1,2025-01-10,In-Store,150.61,False
+288,Elena Müller,elena.müller@example.com,Philadelphia,61.0,Webcam Hd,218.76,4,2024-02-24,Online,875.04,False
+832,Noah Hayes,,San Diego,61.0,Wireless Mouse,206.95,1,2024-02-16,In-Store,206.95,True
+48,Sofia Nguyen,sofia.nguyen@example.com,Phoenix,23.0,Laptop Stand,282.0,1,2024-06-24,Phone,282.0,False
+726,Liam Schmidt,liam.schmidt@example.com,New York,27.0,Desk Lamp,146.64,1,2024-12-24,Online,146.64,False
+588,Mia Smith,mia.smith@example.com,Houston,45.0,Laptop Stand,37.36,1,2024-08-30,Phone,37.36,False
+608,Mateo Park,,Chicago,55.0,Desk Lamp,77.31,5,2024-08-04,Online,386.55,True
+434,Olivia Silva,olivia.silva@example.com,San Antonio,50.0,Monitor Arm,47.93,4,2025-11-16,Online,191.72,False
+675,Liam Hayes,liam.hayes@example.com,San Diego,46.0,Webcam Hd,78.9,3,2025-03-07,In-Store,236.7,False
+264,Priya Kowalski,PRIYA.KOWALSKI@EXAMPLE.COM,Chicago,45.0,Usb-C Hub,92.68,1,2024-02-20,Online,92.68,False
+361,Priya Garcia,priya.garcia@example.com,Houston,45.0,Noise Cancelling Headphones,264.39,3,2024-12-28,,793.17,False
+76,Noah Khan,noah.khan@example.com,Houston,48.0,Wireless Mouse,228.75,1,2024-06-13,In-Store,228.75,False
+467,Liam Kowalski,liam.kowalski@example.com,Chicago,65.0,Webcam Hd,269.07,1,2024-10-11,Online,269.07,False
+300,Liam Schmidt,liam.schmidt@example.com,New York,57.0,Wireless Mouse,21.63,1,2024-09-05,In-Store,21.63,False
+535,Ava Costa,ava.costa@example.com,San Diego,32.0,Noise Cancelling Headphones,22.13,1,2025-11-17,Phone,22.13,False
+585,Ava Schmidt,ava.schmidt@example.com,Los Angeles,20.0,Wireless Mouse,58.73,4,2024-10-09,,234.92,False
+528,Elena Khan,ELENA.KHAN@EXAMPLE.COM,Phoenix,65.0,Desk Lamp,207.77,4,2024-03-16,,831.08,False
+169,Liam Ivanov,liam.ivanov@example.com,New York,33.0,Wireless Mouse,78.86,1,2024-12-03,,78.86,False

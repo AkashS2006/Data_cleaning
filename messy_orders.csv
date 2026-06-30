@@ -1,0 +1,891 @@
+OrderID,CustomerName,Email,City,Age,Product,UnitPrice,Quantity,OrderDate,Channel,Revenue
+560,Mia Dubois,mia.dubois@example.com, Houston,31.0,Webcam HD,145.03,5,"March 21, 2025",online,725.15
+38,Sofia Ivanov,sofia.ivanov@example.com,New York,41.0,Desk Lamp,139.09,1,12/09/2024,Phone,139.09
+615,Noah Nguyen,noah.nguyen@example.com,PHILADELPHIA,27.0,Webcam HD,$47.92,5,"May 04, 2024",In-Store,239.6
+170,Mateo Smith,mateo.smith@example.com, Houston,-5.0,Monitor Arm,253.92,5,"April 22, 2025",In-Store,1269.6
+69,Ava Müller,ava.müller@example.com,los angeles,65.0,Wireless Mouse,$108.35,3,"October 07, 2025",In-Store,325.05
+666,Ava Kowalski,ava.kowalski@example.com,Chicago ,53.0,Wireless Mouse,$267.27,2,"December 06, 2024",nan,534.54
+630,Maria Rossi,maria.rossi@example.com,Chicago ,69.0,Monitor Arm,129.49,2,21-09-2024,Online,258.98
+570,Sofia Silva,,Chicago ,57.0,Noise Cancelling Headphones,$130.16,2,01/15/2024,Online,260.32
+660,Mateo Ivanov,mateo.ivanov@example.com,los angeles,-5.0,Wireless Mouse,$271.59,1,03/25/2024,nan,271.59
+728,Liam Nguyen,liam.nguyen@example.com,Chicago ,57.0,Monitor Arm,57.61,5,10/29/2025,online,288.05
+21,Lucas Hayes,lucas.hayes@example.com,los angeles,50.0,Wireless Mouse,190.94,3,"August 13, 2025",nan,572.82
+487,Elena Chen,,san antonio,68.0,Mechanical Keyboard,119.26,4,06/08/2025,Phone,477.04
+16,Kenji Rossi,kenji.rossi@example.com,PHILADELPHIA,22.0,Mechanical Keyboard,293.72,5,09/14/2024,nan,1468.6
+692,Elena Park,elena.park@example.com,Chicago ,43.0,Mechanical Keyboard,205.21,3,"May 18, 2025",nan,615.63
+739,Chloe Hayes,chloe.hayes@example.com, Houston,22.0,Noise Cancelling Headphones,80.91,1,2024-01-19,online,80.91
+193,Ava Khan,ava.khan@example.com, Houston,38.0,Noise Cancelling Headphones,$163.19,3,20-11-2025,online,489.57
+66,Lucas Hayes,lucas.hayes@example.com, Houston,28.0,Mechanical Keyboard,$97.16,5,12-09-2025,Online,485.8
+597,Yusuf Dubois,yusuf.dubois@example.com, Houston,35.0,Wireless Mouse,32.33,3,2024-07-03,online,96.99
+702,Maria Garcia,maria.garcia@example.com,San Diego,53.0,Mechanical Keyboard,32.07,3,"September 09, 2024",Online,96.21
+281,Sofia Hayes,sofia.hayes@example.com,san antonio,-5.0,Wireless Mouse,153.81,5,08/06/2025,Phone,769.05
+506,Diego Hayes,diego.hayes@example.com, Houston,60.0,Laptop Stand,$118.66,1,2025-04-05,nan,118.66
+129,James Nguyen,james.nguyen@example.com,Phoenix,57.0,Laptop Stand,$127.2,5,04/22/2025,nan,636.0
+334,James Chen,james.chen@example.com,PHILADELPHIA,49.0,Webcam HD,259.93,3,"July 21, 2025",In-Store,779.79
+403,Olivia Nguyen,olivia.nguyen@example.com,los angeles,19.0,Wireless Mouse,186.58,1,01/08/2024,In-Store,186.58
+144,James Kowalski,james.kowalski@example.com,los angeles,26.0,Noise Cancelling Headphones,155.0,1,"April 21, 2025",Phone,155.0
+173,Mia Khan,mia.khan@example.com, Houston,58.0,Desk Lamp,187.3,4,"February 23, 2025",IN-STORE,749.2
+459,Sofia Dubois,sofia.dubois@example.com,New York,20.0,Wireless Mouse,289.04,2,16-04-2024,Phone,578.08
+138,Priya Smith,priya.smith@example.com,san antonio,54.0,Webcam HD,182.59,1,20-01-2025,nan,182.59
+356,James Schmidt,james.schmidt@example.com,San Diego,45.0,Mechanical Keyboard,$80.15,1,"July 15, 2025",In-Store,80.15
+318,Kenji Ivanov,kenji.ivanov@example.com,PHILADELPHIA,28.0,Monitor Arm,$134.04,1,"January 14, 2025",online,134.04
+840,Maria Khan,,los angeles,42.0,Monitor Arm,50.24,3,31-10-2024,online,150.72
+180,Liam Park,liam.park@example.com,PHILADELPHIA,68.0,Noise Cancelling Headphones,252.47,5,15-11-2025,online,1262.35
+813,Elena Costa,elena.costa@example.com,Phoenix,22.0,Mechanical Keyboard,$47.09,5,"November 06, 2024",online,235.45
+186,Lucas Nguyen,lucas.nguyen@example.com,san antonio,43.0,Mechanical Keyboard,$106.73,2,13-03-2024,Phone,213.46
+210,Sofia Smith,sofia.smith@example.com,Chicago ,39.0,Desk Lamp,$114.91,5,2024-10-22,nan,574.55
+617,Yusuf Müller,yusuf.müller@example.com,New York,59.0,Monitor Arm,81.12,2,2025-09-20,IN-STORE,162.24
+520,Ava Nguyen,ava.nguyen@example.com,los angeles,37.0,Desk Lamp,237.36,5,2024-09-27,online,1186.8
+387,Elena Rossi,elena.rossi@example.com,Phoenix,37.0,USB-C Hub,167.34,3,"September 13, 2025",IN-STORE,502.02
+336,Lucas Kowalski,lucas.kowalski@example.com,Chicago ,44.0,Desk Lamp,147.07,3,12-09-2025,Phone,441.21
+547,Mateo Ivanov,mateo.ivanov@example.com,Chicago ,37.0,Monitor Arm,$23.87,2,21-02-2024,In-Store,47.74
+466,Maria Rossi,maria.rossi@example.com, Houston,-5.0,Wireless Mouse,272.0,2,"October 26, 2024",Online,544.0
+161,Liam Dubois,liam.dubois@example.com,San Diego,50.0,Laptop Stand,$54.76,4,2024-08-02,In-Store,219.04
+142,Priya Dubois,priya.dubois@example.com,los angeles,-5.0,Laptop Stand,212.65,2,2024-03-18,IN-STORE,425.3
+372,Chloe Silva,chloe.silva@example.com, Houston,47.0,Webcam HD,76.93,1,20-05-2025,Phone,76.93
+722,Priya Khan,priya.khan@example.com,San Diego,58.0,Laptop Stand,89.48,2,2025-05-17,IN-STORE,178.96
+557,Kenji Ivanov,kenji.ivanov@example.com,Chicago ,39.0,Noise Cancelling Headphones,$164.95,5,"January 18, 2024",Online,824.75
+627,Priya Smith,,san antonio,,Mechanical Keyboard,$22.84,2,13-04-2025,nan,45.68
+159,James Costa,james.costa@example.com,Chicago ,39.0,Mechanical Keyboard,19.66,1,14-11-2024,IN-STORE,19.66
+553,Mateo Rossi,,Phoenix,38.0,Mechanical Keyboard,282.62,5,11-02-2025,Online,1413.1
+717,Ava Smith,ava.smith@example.com,New York,47.0,Laptop Stand,215.17,5,08-10-2024,IN-STORE,1075.85
+754,Diego Dubois,,Chicago ,26.0,Desk Lamp,$80.64,3,01-01-2024,In-Store,241.92
+843,Lucas Schmidt,lucas.schmidt@example.com, Houston,22.0,Webcam HD,239.8,1,26-06-2024,In-Store,239.8
+848,Priya Müller,priya.müller@example.com,PHILADELPHIA,,Desk Lamp,58.47,4,13-08-2025,Online,233.88
+463,Lucas Chen,lucas.chen@example.com,PHILADELPHIA,51.0,Desk Lamp,157.96,4,2024-03-23,online,631.84
+71,James Hayes,james.hayes@example.com,San Diego,29.0,Wireless Mouse,197.79,4,23-07-2025,Online,791.16
+712,Kenji Schmidt,kenji.schmidt@example.com,Chicago ,63.0,Monitor Arm,$75.39,5,08/24/2025,In-Store,376.95
+420,Chloe Park,chloe.park@example.com,los angeles,58.0,Laptop Stand,$120.75,5,03-11-2024,Phone,603.75
+770,Olivia Khan,olivia.khan@example.com,Phoenix,18.0,Mechanical Keyboard,22.52,1,"February 10, 2025",nan,22.52
+824,Noah Silva,noah.silva@example.com, Houston,56.0,Monitor Arm,53.74,5,07/30/2024,In-Store,268.7
+383,Liam Khan,liam.khan@example.com,Chicago ,49.0,Webcam HD,$133.78,3,04/28/2024,In-Store,401.34
+836,Lucas Müller,lucas.müller@example.com,los angeles,55.0,Webcam HD,181.23,5,22-01-2024,nan,906.15
+341,Yusuf Chen,yusuf.chen@example.com,san antonio,29.0,Mechanical Keyboard,108.55,1,03-11-2025,nan,108.55
+672,Chloe Ivanov,chloe.ivanov@example.com, Houston,27.0,Webcam HD,209.06,2,"April 08, 2024",nan,418.12
+251,Yusuf Smith,yusuf.smith@example.com,New York,69.0,Desk Lamp,$201.16,2,07-07-2025,Online,402.32
+206,James Silva,james.silva@example.com,los angeles,48.0,Noise Cancelling Headphones,211.87,4,"May 31, 2024",In-Store,847.48
+647,Mia Ivanov,mia.ivanov@example.com,san antonio,,USB-C Hub,78.85,4,"November 16, 2025",Phone,315.4
+820,Maria Smith,maria.smith@example.com, Houston,47.0,Mechanical Keyboard,33.93,5,2025-01-08,Phone,169.65
+493,Olivia Chen,olivia.chen@example.com,San Diego,42.0,Monitor Arm,217.62,2,06-03-2024,online,435.24
+165,Olivia Rossi,olivia.rossi@example.com,San Diego,57.0,Monitor Arm,$161.11,1,09/18/2024,IN-STORE,161.11
+807,Yusuf Silva,YUSUF.SILVA@EXAMPLE.COM,san antonio,67.0,Monitor Arm,$295.04,4,30-03-2025,Phone,1180.16
+143,Sofia Khan,,Chicago ,21.0,USB-C Hub,56.13,4,21-01-2025,online,224.52
+487,Elena Chen,,san antonio,68.0,Mechanical Keyboard,119.26,4,06/08/2025,Phone,477.04
+110,Chloe Hayes,chloe.hayes@example.com,san antonio,55.0,Mechanical Keyboard,33.37,4,09/06/2025,online,133.48
+756,Noah Dubois,noah.dubois@example.com,Chicago ,59.0,Desk Lamp,$204.55,5,2025-07-25,In-Store,1022.75
+316,Liam Ivanov,liam.ivanov@example.com,San Diego,33.0,Wireless Mouse,$61.44,2,03/05/2025,Phone,122.88
+184,Chloe Rossi,chloe.rossi@example.com,San Diego,25.0,Laptop Stand,149.47,3,22-07-2025,nan,448.41
+205,Lucas Khan,lucas.khan@example.com, Houston,42.0,USB-C Hub,238.98,2,"January 18, 2025",online,477.96
+194,Olivia Garcia,olivia.garcia@example.com,San Diego,23.0,Webcam HD,$166.81,3,"October 09, 2024",Phone,500.43
+816,Diego Dubois,diego.dubois@example.com,Chicago ,56.0,Laptop Stand,$98.35,4,08/10/2025,IN-STORE,393.4
+75,Mateo Schmidt,mateo.schmidt@example.com,San Diego,,Desk Lamp,42.96,4,"January 09, 2024",Online,171.84
+292,Priya Nguyen,priya.nguyen@example.com,New York,58.0,Laptop Stand,$72.97,3,29-11-2024,online,218.91
+602,Diego Rossi,,Phoenix,25.0,Mechanical Keyboard,$127.47,1,18-04-2024,online,127.47
+613,Lucas Park,lucas.park@example.com, Houston,41.0,Noise Cancelling Headphones,$180.23,3,"February 07, 2025",IN-STORE,540.69
+100,Ava Silva,,san antonio,25.0,USB-C Hub,164.08,4,08/10/2025,Online,656.32
+581,Chloe Ivanov,chloe.ivanov@example.com,Chicago ,42.0,Laptop Stand,20.45,3,08/09/2025,nan,61.35
+85,Mia Chen,mia.chen@example.com, Houston,66.0,Monitor Arm,80.89,3,"March 05, 2024",Online,242.67
+472,Sofia Costa,sofia.costa@example.com, Houston,48.0,Laptop Stand,$97.79,5,"January 25, 2025",nan,488.95
+385,Olivia Silva,OLIVIA.SILVA@EXAMPLE.COM,los angeles,58.0,Monitor Arm,184.96,5,"October 28, 2024",online,
+619,Ava Rossi,ava.rossi@example.com,Phoenix,30.0,Wireless Mouse,$122.78,1,"July 20, 2025",Online,122.78
+343,Priya Schmidt,,Chicago ,59.0,Webcam HD,209.13,3,"September 25, 2024",Online,627.39
+469,Priya Khan,priya.khan@example.com,los angeles,47.0,Noise Cancelling Headphones,267.17,3,01/28/2025,online,801.51
+68,Diego Chen,diego.chen@example.com,PHILADELPHIA,28.0,Laptop Stand,$138.38,3,07/16/2025,Online,415.14
+511,Kenji Nguyen,kenji.nguyen@example.com, Houston,35.0,Desk Lamp,$262.63,1,2024-05-24,In-Store,262.63
+668,Sofia Müller,sofia.müller@example.com,San Diego,19.0,Mechanical Keyboard,67.12,4,08/12/2024,IN-STORE,268.48
+415,Yusuf Costa,yusuf.costa@example.com,San Diego,40.0,Mechanical Keyboard,257.77,2,11/08/2024,Phone,515.54
+738,Priya Kowalski,PRIYA.KOWALSKI@EXAMPLE.COM,New York,29.0,Desk Lamp,47.85,1,"February 22, 2025",online,47.85
+437,Priya Khan,priya.khan@example.com,San Diego,65.0,Webcam HD,256.74,5,22-06-2024,online,1283.7
+273,Yusuf Costa,yusuf.costa@example.com,PHILADELPHIA,30.0,Noise Cancelling Headphones,$262.17,2,"October 19, 2024",nan,524.34
+522,Sofia Khan,sofia.khan@example.com,los angeles,57.0,Laptop Stand,296.63,4,01-08-2024,nan,1186.52
+371,Kenji Park,kenji.park@example.com,PHILADELPHIA,18.0,Mechanical Keyboard,$32.41,5,14-04-2024,IN-STORE,162.05
+306,Kenji Park,kenji.park@example.com,los angeles,47.0,Monitor Arm,$114.1,1,07-05-2025,IN-STORE,114.1
+237,Maria Schmidt,maria.schmidt@example.com,San Diego,25.0,USB-C Hub,136.77,4,2025-06-22,IN-STORE,547.08
+428,Noah Hayes,noah.hayes@example.com,PHILADELPHIA,69.0,Laptop Stand,15.86,4,06/15/2025,In-Store,63.44
+310,Sofia Park,sofia.park@example.com,Phoenix,58.0,Wireless Mouse,163.74,5,"September 08, 2024",Online,818.7
+442,James Silva,james.silva@example.com,New York,65.0,Noise Cancelling Headphones,$257.77,3,2025-02-20,In-Store,773.31
+777,Diego Smith,diego.smith@example.com,PHILADELPHIA,31.0,USB-C Hub,88.11,5,04-05-2024,Online,440.55
+618,Mateo Ivanov,mateo.ivanov@example.com, Houston,38.0,Mechanical Keyboard,35.52,2,15-05-2024,Phone,71.04
+432,Liam Rossi,liam.rossi@example.com,Chicago ,60.0,Mechanical Keyboard,$165.0,2,01/29/2025,Online,330.0
+822,Sofia Ivanov,sofia.ivanov@example.com,Phoenix,48.0,USB-C Hub,$29.31,3,04/25/2025,IN-STORE,87.93
+509,Mateo Dubois,mateo.dubois@example.com,San Diego,53.0,Mechanical Keyboard,247.95,3,13-12-2024,Online,743.85
+740,Maria Chen,maria.chen@example.com,San Diego,59.0,Noise Cancelling Headphones,$210.81,3,03/08/2025,online,632.43
+232,Liam Hayes,liam.hayes@example.com,New York,59.0,USB-C Hub,161.9,5,2024-01-30,In-Store,809.5
+454,Sofia Chen,sofia.chen@example.com, Houston,35.0,USB-C Hub,150.25,5,11/10/2024,online,751.25
+762,Yusuf Nguyen,,San Diego,30.0,Wireless Mouse,86.94,4,20-06-2025,IN-STORE,347.76
+312,Mateo Müller,mateo.müller@example.com,los angeles,68.0,USB-C Hub,191.9,4,03/17/2024,Online,767.6
+815,Sofia Nguyen,sofia.nguyen@example.com,PHILADELPHIA,18.0,Wireless Mouse,$209.53,5,2024-10-10,Phone,
+147,Priya Costa,priya.costa@example.com,san antonio,49.0,Mechanical Keyboard,138.99,3,2024-11-18,IN-STORE,416.97
+821,Maria Smith,maria.smith@example.com,PHILADELPHIA,18.0,Mechanical Keyboard,$17.8,3,2024-04-24,In-Store,53.4
+669,Lucas Rossi,lucas.rossi@example.com,Chicago ,69.0,Wireless Mouse,142.22,4,2024-10-01,nan,568.88
+8,Chloe Smith,chloe.smith@example.com, Houston,37.0,Desk Lamp,151.87,5,01-09-2024,Phone,759.35
+276,Noah Nguyen,noah.nguyen@example.com,New York,,Monitor Arm,197.67,4,2024-07-24,In-Store,790.68
+749,Lucas Garcia,, Houston,,Mechanical Keyboard,193.56,2,03/25/2024,Phone,387.12
+732,Kenji Smith,kenji.smith@example.com, Houston,64.0,USB-C Hub,250.59,4,01/08/2025,online,1002.36
+344,Elena Rossi,elena.rossi@example.com,San Diego,24.0,Desk Lamp,25.88,4,13-04-2025,In-Store,103.52
+228,Mia Schmidt,mia.schmidt@example.com,los angeles,64.0,Mechanical Keyboard,281.69,3,"June 03, 2024",nan,845.07
+102,Liam Rossi,liam.rossi@example.com, Houston,36.0,Desk Lamp,213.44,4,"June 25, 2024",Online,853.76
+439,Ava Hayes,ava.hayes@example.com,Chicago ,61.0,Monitor Arm,$156.21,3,"January 08, 2025",Online,468.63
+756,Noah Dubois,noah.dubois@example.com,Chicago ,59.0,Desk Lamp,$204.55,5,2025-07-25,In-Store,1022.75
+646,Mia Silva,mia.silva@example.com, Houston,64.0,Webcam HD,21.68,5,2025-01-12,In-Store,108.4
+482,Priya Khan,priya.khan@example.com,San Diego,61.0,Wireless Mouse,138.13,5,14-11-2025,online,690.65
+531,Noah Kowalski,noah.kowalski@example.com,Chicago ,28.0,Monitor Arm,$221.46,2,22-02-2024,In-Store,442.92
+841,Liam Rossi,liam.rossi@example.com,los angeles,52.0,Desk Lamp,$197.37,1,2024-05-09,online,197.37
+830,James Dubois,james.dubois@example.com,Chicago ,44.0,Noise Cancelling Headphones,274.87,4,05/24/2025,online,1099.48
+357,Mia Khan,mia.khan@example.com,los angeles,55.0,Monitor Arm,79.48,3,08/23/2024,online,238.44
+723,Kenji Rossi,kenji.rossi@example.com,Phoenix,67.0,Mechanical Keyboard,$79.64,5,"January 12, 2024",Online,398.2
+424,Diego Kowalski,diego.kowalski@example.com,san antonio,52.0,Laptop Stand,$126.9,5,06/19/2024,nan,634.5
+795,Noah Dubois,noah.dubois@example.com,Phoenix,53.0,Noise Cancelling Headphones,241.96,2,11/06/2025,IN-STORE,483.92
+305,Kenji Nguyen,kenji.nguyen@example.com,PHILADELPHIA,37.0,Mechanical Keyboard,169.89,1,2025-09-07,online,169.89
+401,Mateo Silva,mateo.silva@example.com,PHILADELPHIA,58.0,Mechanical Keyboard,$140.69,1,08/27/2025,Online,140.69
+743,Mateo Chen,mateo.chen@example.com,Phoenix,-5.0,USB-C Hub,106.0,5,09/10/2025,nan,530.0
+533,Diego Khan,diego.khan@example.com,san antonio,68.0,Monitor Arm,157.95,2,02/15/2025,online,315.9
+781,Priya Chen,priya.chen@example.com,New York,61.0,USB-C Hub,$229.24,4,"September 19, 2025",online,916.96
+708,Mateo Garcia,mateo.garcia@example.com,Chicago ,52.0,Mechanical Keyboard,$290.92,2,10/22/2024,IN-STORE,581.84
+474,Mia Hayes,mia.hayes@example.com, Houston,44.0,Laptop Stand,158.68,5,08/11/2025,In-Store,793.4
+711,Olivia Nguyen,olivia.nguyen@example.com,New York,50.0,Laptop Stand,$30.85,4,"April 20, 2025",IN-STORE,123.4
+741,Sofia Smith,sofia.smith@example.com,Phoenix,56.0,Webcam HD,286.14,1,01/03/2025,Phone,286.14
+676,Olivia Kowalski,olivia.kowalski@example.com,san antonio,50.0,Mechanical Keyboard,$132.15,3,27-07-2025,In-Store,396.45
+153,Noah Khan,noah.khan@example.com,San Diego,23.0,Wireless Mouse,73.74,5,12-04-2025,In-Store,368.7
+688,Liam Garcia,liam.garcia@example.com,Phoenix,40.0,Monitor Arm,172.29,2,2024-01-07,online,344.58
+418,James Hayes,james.hayes@example.com,los angeles,30.0,Desk Lamp,289.59,2,"October 08, 2024",nan,579.18
+63,Maria Kowalski,maria.kowalski@example.com,san antonio,-5.0,Noise Cancelling Headphones,247.13,1,08/09/2024,online,247.13
+19,Noah Nguyen,noah.nguyen@example.com,Chicago ,36.0,Mechanical Keyboard,226.99,5,27-06-2025,online,1134.95
+538,Maria Smith,maria.smith@example.com, Houston,,Webcam HD,$251.53,3,09-06-2025,nan,754.59
+198,Noah Smith,noah.smith@example.com,Chicago ,58.0,Wireless Mouse,$68.18,5,2024-07-25,In-Store,340.9
+199,Diego Silva,diego.silva@example.com,San Diego,44.0,USB-C Hub,$178.1,3,06-04-2024,IN-STORE,534.3
+663,Diego Khan,diego.khan@example.com,PHILADELPHIA,19.0,Monitor Arm,68.24,5,18-11-2025,nan,
+448,Elena Smith,ELENA.SMITH@EXAMPLE.COM,Phoenix,22.0,Laptop Stand,74.33,1,"April 19, 2025",In-Store,74.33
+497,Ava Hayes,ava.hayes@example.com,Phoenix,53.0,USB-C Hub,253.72,3,"August 18, 2024",IN-STORE,761.16
+23,Noah Silva,noah.silva@example.com,san antonio,39.0,Webcam HD,275.6,4,22-09-2025,In-Store,1102.4
+268,Elena Rossi,elena.rossi@example.com, Houston,51.0,USB-C Hub,211.62,5,2025-05-03,IN-STORE,1058.1
+527,Mia Schmidt,mia.schmidt@example.com,los angeles,18.0,Webcam HD,$96.85,2,21-09-2024,IN-STORE,193.7
+445,Chloe Rossi,chloe.rossi@example.com,PHILADELPHIA,29.0,USB-C Hub,101.23,3,2025-03-20,online,303.69
+373,Noah Khan,noah.khan@example.com,Chicago ,38.0,Webcam HD,136.4,3,06/22/2025,online,409.2
+456,Mia Schmidt,mia.schmidt@example.com,San Diego,58.0,Webcam HD,$215.72,1,"May 10, 2024",online,215.72
+661,Maria Chen,maria.chen@example.com,PHILADELPHIA,49.0,Laptop Stand,$237.15,5,"April 27, 2025",Online,1185.75
+413,Lucas Chen,lucas.chen@example.com,New York,18.0,Monitor Arm,18.38,1,08/01/2024,nan,
+621,Priya Khan,priya.khan@example.com,Phoenix,35.0,Laptop Stand,287.55,4,"March 23, 2025",online,1150.2
+108,Elena Hayes,elena.hayes@example.com,Phoenix,64.0,Desk Lamp,$206.05,5,21-03-2025,online,1030.25
+259,Mateo Hayes,mateo.hayes@example.com,Chicago ,40.0,Wireless Mouse,258.98,4,2024-12-28,IN-STORE,
+213,Sofia Park,sofia.park@example.com,Phoenix,37.0,Desk Lamp,$27.24,4,11/23/2025,online,108.96
+639,Priya Schmidt,priya.schmidt@example.com,San Diego,53.0,Noise Cancelling Headphones,270.66,3,2025-01-07,online,811.98
+786,Maria Kowalski,maria.kowalski@example.com, Houston,64.0,Monitor Arm,59.39,5,"March 10, 2025",In-Store,296.95
+427,Mateo Costa,,San Diego,61.0,Laptop Stand,$298.98,2,"July 14, 2024",nan,597.96
+377,Liam Dubois,liam.dubois@example.com, Houston,45.0,USB-C Hub,115.14,5,14-08-2024,In-Store,575.7
+90,Ava Müller,ava.müller@example.com,PHILADELPHIA,64.0,Mechanical Keyboard,210.61,3,16-02-2024,Phone,631.83
+81,Yusuf Silva,yusuf.silva@example.com,san antonio,52.0,Webcam HD,52.82,1,08/27/2024,nan,52.82
+592,Chloe Garcia,chloe.garcia@example.com,Phoenix,51.0,Wireless Mouse,198.94,4,04/23/2025,Online,795.76
+85,Mia Chen,mia.chen@example.com, Houston,66.0,Monitor Arm,80.89,3,"March 05, 2024",Online,242.67
+252,Sofia Silva,sofia.silva@example.com,Chicago ,45.0,Laptop Stand,292.07,1,18-08-2025,online,292.07
+31,Priya Chen,priya.chen@example.com,Phoenix,-5.0,Mechanical Keyboard,$250.67,1,2024-04-16,IN-STORE,250.67
+11,Lucas Rossi,lucas.rossi@example.com,Phoenix,30.0,Noise Cancelling Headphones,31.45,3,25-08-2025,Phone,94.35
+674,Olivia Silva,olivia.silva@example.com, Houston,69.0,Desk Lamp,239.27,4,12-09-2025,online,957.08
+183,Noah Costa,noah.costa@example.com,san antonio,56.0,Noise Cancelling Headphones,260.42,2,2024-08-26,In-Store,520.84
+725,Kenji Müller,kenji.müller@example.com,New York,-5.0,USB-C Hub,180.59,1,03/25/2024,Online,180.59
+214,Diego Nguyen,,New York,41.0,Laptop Stand,85.23,5,29-01-2025,In-Store,426.15
+158,Kenji Smith,kenji.smith@example.com,New York,22.0,Laptop Stand,$145.52,5,"March 13, 2024",online,727.6
+780,Lucas Khan,lucas.khan@example.com,New York,47.0,Monitor Arm,222.84,3,2024-02-13,Phone,668.52
+572,Lucas Dubois,lucas.dubois@example.com,san antonio,28.0,Desk Lamp,$70.48,3,"August 18, 2024",Phone,211.44
+78,James Chen,james.chen@example.com, Houston,41.0,Wireless Mouse,151.75,5,08-09-2024,IN-STORE,758.75
+440,James Ivanov,james.ivanov@example.com, Houston,41.0,USB-C Hub,$55.48,3,11/03/2025,In-Store,166.44
+2,Kenji Schmidt,kenji.schmidt@example.com,Chicago ,47.0,Noise Cancelling Headphones,21.83,4,2025-11-12,In-Store,87.32
+176,Mateo Park,mateo.park@example.com,New York,,Desk Lamp,$215.84,5,"October 25, 2025",online,1079.2
+634,Ava Chen,,New York,32.0,Noise Cancelling Headphones,243.02,3,04/28/2024,nan,
+485,Kenji Park,kenji.park@example.com,san antonio,55.0,Laptop Stand,180.66,4,07-06-2025,Online,722.64
+249,Liam Kowalski,liam.kowalski@example.com,san antonio,26.0,Webcam HD,$97.84,5,01/14/2024,In-Store,489.2
+625,Liam Park,liam.park@example.com,New York,42.0,Laptop Stand,$108.77,2,07-01-2025,online,217.54
+5,Elena Dubois,elena.dubois@example.com,Phoenix,62.0,USB-C Hub,212.4,3,10-09-2024,Online,637.2
+398,Mateo Ivanov,mateo.ivanov@example.com,los angeles,66.0,Desk Lamp,$280.81,1,03-05-2025,Online,280.81
+117,Diego Costa,diego.costa@example.com,Phoenix,41.0,Webcam HD,144.54,1,"September 20, 2024",nan,144.54
+603,Mia Park,mia.park@example.com,los angeles,22.0,Webcam HD,$275.01,2,"April 22, 2024",In-Store,550.02
+464,James Nguyen,james.nguyen@example.com, Houston,57.0,Desk Lamp,96.01,5,14-08-2025,Phone,480.05
+600,Sofia Schmidt,sofia.schmidt@example.com,los angeles,36.0,Desk Lamp,155.38,3,07-03-2024,Online,466.14
+175,Maria Rossi,maria.rossi@example.com,Phoenix,23.0,Noise Cancelling Headphones,$293.12,3,07-11-2025,Online,879.36
+554,Mia Ivanov,mia.ivanov@example.com,los angeles,69.0,Desk Lamp,100.29,3,23-08-2025,In-Store,300.87
+335,Liam Silva,liam.silva@example.com,Phoenix,44.0,Noise Cancelling Headphones,258.66,4,2025-05-18,nan,1034.64
+72,Mia Ivanov,mia.ivanov@example.com,los angeles,36.0,Laptop Stand,$26.73,1,07-02-2024,IN-STORE,26.73
+203,Chloe Chen,chloe.chen@example.com,New York,61.0,Desk Lamp,$207.1,4,05/22/2025,nan,828.4
+296,Maria Nguyen,maria.nguyen@example.com,PHILADELPHIA,18.0,Mechanical Keyboard,292.79,3,01/22/2024,IN-STORE,878.37
+818,Kenji Smith,kenji.smith@example.com,New York,50.0,Laptop Stand,$21.94,3,02-10-2025,nan,65.82
+120,Mateo Costa,mateo.costa@example.com,Phoenix,42.0,Mechanical Keyboard,86.81,1,02/23/2024,In-Store,86.81
+178,Elena Costa,elena.costa@example.com,PHILADELPHIA,67.0,Wireless Mouse,$53.05,5,"October 27, 2024",IN-STORE,265.25
+694,Chloe Rossi,chloe.rossi@example.com,San Diego,24.0,Laptop Stand,190.59,3,10/19/2025,Online,571.77
+545,James Khan,james.khan@example.com,Chicago ,58.0,Webcam HD,46.02,2,05-03-2024,Online,92.04
+375,Priya Khan,priya.khan@example.com,San Diego,48.0,Mechanical Keyboard,$53.49,5,2024-07-30,Phone,267.45
+14,Sofia Kowalski,sofia.kowalski@example.com, Houston,18.0,Wireless Mouse,279.62,4,05-08-2025,online,1118.48
+837,Sofia Hayes,sofia.hayes@example.com,Chicago ,68.0,Laptop Stand,76.42,5,31-08-2024,Online,382.1
+792,Olivia Chen,olivia.chen@example.com,San Diego,28.0,Monitor Arm,18.61,4,09/28/2025,Phone,74.44
+331,Noah Chen,noah.chen@example.com,San Diego,22.0,USB-C Hub,107.62,5,08/20/2024,IN-STORE,538.1
+274,Kenji Dubois,kenji.dubois@example.com,San Diego,57.0,Noise Cancelling Headphones,87.36,2,03-01-2024,online,174.72
+699,Liam Costa,liam.costa@example.com,los angeles,53.0,Monitor Arm,$204.31,1,07/18/2024,nan,204.31
+631,Mateo Dubois,mateo.dubois@example.com,Chicago ,24.0,Webcam HD,104.44,2,"May 03, 2024",IN-STORE,208.88
+609,Diego Ivanov,diego.ivanov@example.com,San Diego,50.0,Desk Lamp,$136.54,4,11/28/2025,In-Store,546.16
+573,Diego Chen,diego.chen@example.com,San Diego,27.0,Noise Cancelling Headphones,267.45,4,22-12-2024,online,
+200,Mia Rossi,mia.rossi@example.com,PHILADELPHIA,42.0,Laptop Stand,107.13,5,10/23/2025,IN-STORE,535.65
+130,Kenji Hayes,,PHILADELPHIA,45.0,Laptop Stand,$120.38,1,"September 25, 2025",Online,120.38
+91,James Ivanov,james.ivanov@example.com,los angeles,38.0,Desk Lamp,121.52,2,01-03-2025,online,243.04
+231,Mateo Schmidt,mateo.schmidt@example.com,los angeles,50.0,Wireless Mouse,253.88,4,2024-01-31,online,1015.52
+127,Liam Garcia,,los angeles,,Wireless Mouse,$100.95,4,30-05-2025,nan,403.8
+258,Diego Dubois,diego.dubois@example.com,New York,,Wireless Mouse,188.04,2,2024-09-24,online,376.08
+164,Lucas Dubois,,New York,50.0,Mechanical Keyboard,$250.47,1,"August 11, 2025",Online,250.47
+112,Noah Kowalski,noah.kowalski@example.com,New York,20.0,Webcam HD,108.63,5,2024-07-11,In-Store,543.15
+724,Ava Rossi,ava.rossi@example.com,san antonio,26.0,Noise Cancelling Headphones,156.06,4,24-05-2025,nan,624.24
+677,Mia Rossi,mia.rossi@example.com,Chicago ,57.0,Desk Lamp,$173.96,1,06-09-2025,In-Store,173.96
+289,Priya Hayes,priya.hayes@example.com,Chicago ,37.0,USB-C Hub,$90.82,4,09/12/2024,Online,363.28
+227,Liam Chen,liam.chen@example.com,New York,36.0,USB-C Hub,$284.89,3,2025-05-18,Phone,854.67
+679,Kenji Smith,kenji.smith@example.com,San Diego,21.0,Webcam HD,88.2,2,2024-01-22,IN-STORE,176.4
+798,Elena Dubois,elena.dubois@example.com,New York,57.0,Mechanical Keyboard,109.27,5,07-04-2024,In-Store,546.35
+323,Diego Nguyen,diego.nguyen@example.com,Phoenix,28.0,Webcam HD,177.68,4,24-03-2025,Online,710.72
+233,Kenji Schmidt,kenji.schmidt@example.com,san antonio,69.0,Desk Lamp,$296.33,2,2024-10-16,nan,592.66
+641,Sofia Khan,SOFIA.KHAN@EXAMPLE.COM,San Diego,25.0,USB-C Hub,26.68,5,2024-10-23,online,133.4
+836,Lucas Müller,lucas.müller@example.com,los angeles,55.0,Webcam HD,181.23,5,22-01-2024,nan,906.15
+713,Yusuf Ivanov,yusuf.ivanov@example.com,san antonio,22.0,Noise Cancelling Headphones,206.36,5,"January 04, 2024",online,1031.8
+797,Olivia Kowalski,olivia.kowalski@example.com, Houston,41.0,Noise Cancelling Headphones,149.15,5,02/26/2025,In-Store,745.75
+785,Priya Park,priya.park@example.com, Houston,56.0,Wireless Mouse,83.17,3,2025-07-08,nan,249.51
+399,Ava Garcia,ava.garcia@example.com, Houston,19.0,Webcam HD,$19.06,2,"March 22, 2025",nan,38.12
+73,Yusuf Kowalski,yusuf.kowalski@example.com,san antonio,39.0,Desk Lamp,108.28,4,03/02/2024,In-Store,433.12
+3,Chloe Smith,chloe.smith@example.com,PHILADELPHIA,59.0,Noise Cancelling Headphones,281.87,5,2024-04-09,Online,1409.35
+294,Diego Costa,diego.costa@example.com,san antonio,39.0,Desk Lamp,35.12,3,2025-07-08,online,
+345,Mia Nguyen,,PHILADELPHIA,,Monitor Arm,233.97,5,19-11-2025,Online,
+319,Yusuf Dubois,yusuf.dubois@example.com,New York,45.0,Monitor Arm,36.22,4,2024-08-23,IN-STORE,144.88
+714,Lucas Ivanov,lucas.ivanov@example.com,san antonio,25.0,Wireless Mouse,$130.5,5,02-09-2025,nan,652.5
+13,Lucas Ivanov,lucas.ivanov@example.com,los angeles,52.0,Desk Lamp,$242.7,5,03/12/2025,Phone,1213.5
+705,Ava Garcia,ava.garcia@example.com,los angeles,29.0,Webcam HD,290.94,5,04/11/2025,In-Store,1454.7
+309,James Silva,james.silva@example.com,san antonio,25.0,USB-C Hub,$142.0,4,2025-08-02,Online,568.0
+287,Lucas Ivanov,lucas.ivanov@example.com,los angeles,50.0,Desk Lamp,$197.02,2,2025-11-16,Phone,394.04
+667,Sofia Hayes,sofia.hayes@example.com,los angeles,65.0,Noise Cancelling Headphones,$128.3,5,01/29/2025,Phone,641.5
+655,Chloe Silva,chloe.silva@example.com,Chicago ,55.0,Wireless Mouse,$182.25,2,"May 21, 2024",In-Store,364.5
+339,Noah Silva,noah.silva@example.com,Chicago ,60.0,Webcam HD,114.28,3,07-05-2025,Online,342.84
+109,Liam Smith,liam.smith@example.com, Houston,46.0,USB-C Hub,$177.15,5,03/29/2024,IN-STORE,885.75
+395,Mateo Garcia,mateo.garcia@example.com,san antonio,37.0,Monitor Arm,235.5,1,2024-05-21,Online,235.5
+285,Kenji Chen,kenji.chen@example.com,Phoenix,65.0,USB-C Hub,175.23,4,"December 31, 2024",Online,700.92
+182,Priya Khan,priya.khan@example.com,Phoenix,34.0,Noise Cancelling Headphones,$36.22,5,2024-07-25,online,181.1
+566,Priya Costa,priya.costa@example.com,PHILADELPHIA,68.0,Mechanical Keyboard,49.05,1,09-05-2025,Phone,49.05
+842,Olivia Chen,olivia.chen@example.com,San Diego,53.0,Webcam HD,132.45,3,"June 28, 2025",nan,397.35
+776,Priya Silva,priya.silva@example.com,los angeles,62.0,Monitor Arm,174.76,4,"May 11, 2025",Online,699.04
+696,Priya Hayes,priya.hayes@example.com,San Diego,27.0,Desk Lamp,109.32,2,04/27/2025,online,218.64
+43,Chloe Dubois,chloe.dubois@example.com,los angeles,43.0,Mechanical Keyboard,79.62,2,26-11-2024,nan,159.24
+397,Maria Dubois,maria.dubois@example.com,PHILADELPHIA,23.0,Laptop Stand,23.54,5,2025-04-26,Phone,117.7
+452,Liam Hayes,liam.hayes@example.com,San Diego,57.0,Mechanical Keyboard,29.62,5,2025-08-12,In-Store,148.1
+346,Diego Silva,diego.silva@example.com,PHILADELPHIA,22.0,Laptop Stand,126.74,2,"March 01, 2025",Phone,253.48
+687,Mateo Park,,PHILADELPHIA,26.0,Wireless Mouse,216.12,4,02/18/2025,nan,864.48
+280,Elena Nguyen,elena.nguyen@example.com, Houston,31.0,Mechanical Keyboard,$93.45,5,04/03/2025,IN-STORE,467.25
+788,Maria Silva,maria.silva@example.com,New York,68.0,Mechanical Keyboard,175.19,3,11/09/2024,IN-STORE,525.57
+771,Mateo Chen,mateo.chen@example.com,Phoenix,54.0,Laptop Stand,206.78,4,05/24/2024,nan,827.12
+491,Olivia Hayes,olivia.hayes@example.com,San Diego,53.0,Monitor Arm,208.5,3,24-07-2025,online,625.5
+638,Mateo Silva,mateo.silva@example.com, Houston,32.0,Mechanical Keyboard,225.44,2,07/17/2024,Phone,
+376,Chloe Smith,chloe.smith@example.com,Phoenix,20.0,Laptop Stand,$88.31,2,29-03-2024,Online,176.62
+313,Kenji Müller,kenji.müller@example.com, Houston,21.0,Monitor Arm,263.28,3,01/27/2024,IN-STORE,789.84
+458,Kenji Costa,kenji.costa@example.com, Houston,63.0,Webcam HD,275.4,4,04/23/2025,In-Store,1101.6
+56,Olivia Silva,olivia.silva@example.com,New York,60.0,Mechanical Keyboard,$102.96,5,"April 06, 2025",nan,514.8
+700,Maria Müller,maria.müller@example.com, Houston,20.0,Noise Cancelling Headphones,190.92,1,01/17/2025,Phone,190.92
+477,Sofia Nguyen,sofia.nguyen@example.com,Phoenix,27.0,Webcam HD,$94.79,2,08-10-2024,In-Store,189.58
+366,Priya Dubois,priya.dubois@example.com,New York,64.0,Laptop Stand,88.21,2,2024-01-15,In-Store,176.42
+41,Olivia Smith,olivia.smith@example.com,los angeles,53.0,Desk Lamp,$93.8,3,2025-03-07,nan,281.4
+392,Mia Smith,mia.smith@example.com,los angeles,59.0,Monitor Arm,225.44,4,06/28/2025,online,
+601,Olivia Müller,olivia.müller@example.com, Houston,49.0,Monitor Arm,105.27,1,09-03-2024,Phone,105.27
+537,Kenji Smith,kenji.smith@example.com,New York,38.0,Laptop Stand,$90.16,5,"September 27, 2025",online,450.8
+645,Elena Müller,elena.müller@example.com,New York,57.0,Monitor Arm,147.55,3,"August 18, 2025",nan,442.65
+179,Olivia Schmidt,olivia.schmidt@example.com,Chicago ,35.0,Wireless Mouse,$152.53,1,06/18/2025,IN-STORE,152.53
+177,Mateo Smith,,los angeles,57.0,USB-C Hub,226.7,4,"April 16, 2024",Phone,906.8
+674,Olivia Silva,olivia.silva@example.com, Houston,69.0,Desk Lamp,239.27,4,12-09-2025,online,957.08
+59,Yusuf Schmidt,yusuf.schmidt@example.com,PHILADELPHIA,,Wireless Mouse,$291.97,4,03/24/2025,In-Store,1167.88
+364,Liam Dubois,liam.dubois@example.com,New York,54.0,Desk Lamp,$245.26,4,"May 01, 2025",IN-STORE,981.04
+17,Chloe Costa,chloe.costa@example.com,New York,40.0,Webcam HD,$67.38,2,30-10-2024,nan,134.76
+311,Olivia Ivanov,olivia.ivanov@example.com,los angeles,45.0,Wireless Mouse,$125.52,3,"May 17, 2025",In-Store,376.56
+643,Yusuf Dubois,,los angeles,21.0,Desk Lamp,$171.22,5,09/23/2025,nan,856.1
+427,Mateo Costa,,San Diego,61.0,Laptop Stand,$298.98,2,"July 14, 2024",nan,597.96
+612,Priya Ivanov,priya.ivanov@example.com,San Diego,43.0,Mechanical Keyboard,131.55,4,15-07-2025,Online,526.2
+521,Chloe Smith,chloe.smith@example.com, Houston,22.0,Noise Cancelling Headphones,118.01,4,"July 19, 2025",nan,472.04
+744,Maria Nguyen,maria.nguyen@example.com,los angeles,61.0,Wireless Mouse,194.37,5,05/22/2025,online,971.85
+446,Elena Chen,elena.chen@example.com,PHILADELPHIA,,Noise Cancelling Headphones,281.69,1,04/20/2025,IN-STORE,281.69
+380,Mia Dubois,mia.dubois@example.com, Houston,-5.0,USB-C Hub,$58.06,1,"March 12, 2024",online,58.06
+568,Liam Schmidt,liam.schmidt@example.com,Chicago ,20.0,Mechanical Keyboard,47.06,1,07/05/2025,Phone,47.06
+835,Noah Khan,noah.khan@example.com,Chicago ,24.0,Monitor Arm,133.45,1,01/10/2025,IN-STORE,133.45
+30,Elena Silva,elena.silva@example.com,New York,,Wireless Mouse,79.75,1,08/29/2024,IN-STORE,79.75
+849,Mateo Kowalski,mateo.kowalski@example.com, Houston,-5.0,Desk Lamp,141.3,2,2024-06-21,In-Store,282.6
+807,Yusuf Silva,YUSUF.SILVA@EXAMPLE.COM,san antonio,67.0,Monitor Arm,$295.04,4,30-03-2025,Phone,1180.16
+596,Liam Rossi,liam.rossi@example.com, Houston,,Noise Cancelling Headphones,89.82,1,01/02/2024,nan,89.82
+707,Kenji Costa,kenji.costa@example.com,PHILADELPHIA,68.0,Noise Cancelling Headphones,$164.4,5,"November 27, 2024",Phone,822.0
+388,Chloe Dubois,chloe.dubois@example.com,New York,29.0,Desk Lamp,281.97,2,2025-09-05,online,563.94
+204,Chloe Chen,chloe.chen@example.com,Chicago ,65.0,Webcam HD,$81.57,2,31-05-2025,In-Store,163.14
+33,Mateo Smith,mateo.smith@example.com,Phoenix,62.0,Wireless Mouse,87.88,1,2024-10-23,Phone,87.88
+653,Lucas Silva,lucas.silva@example.com,san antonio,27.0,Desk Lamp,$45.37,1,02/16/2025,IN-STORE,45.37
+400,Diego Garcia,diego.garcia@example.com, Houston,58.0,USB-C Hub,$269.73,4,07/02/2025,nan,1078.92
+157,Elena Costa,,Phoenix,29.0,Laptop Stand,77.17,1,07/10/2025,Phone,77.17
+372,Chloe Silva,chloe.silva@example.com, Houston,47.0,Webcam HD,76.93,1,20-05-2025,Phone,76.93
+433,Kenji Dubois,kenji.dubois@example.com,PHILADELPHIA,20.0,Laptop Stand,$79.09,3,21-05-2025,nan,237.27
+544,Priya Schmidt,,PHILADELPHIA,23.0,Desk Lamp,73.87,1,09-06-2024,nan,73.87
+519,Priya Nguyen,,Phoenix,42.0,Noise Cancelling Headphones,34.93,1,10-04-2024,online,34.93
+328,Mateo Smith,mateo.smith@example.com,New York,41.0,Laptop Stand,146.75,4,2025-05-22,Phone,587.0
+4,Elena Hayes,elena.hayes@example.com,PHILADELPHIA,34.0,Noise Cancelling Headphones,$148.65,5,"March 02, 2025",Online,743.25
+764,Sofia Nguyen,sofia.nguyen@example.com,Chicago ,43.0,Webcam HD,138.28,3,25-11-2025,Online,414.84
+131,Elena Rossi,elena.rossi@example.com,Phoenix,39.0,Webcam HD,$85.09,2,"September 04, 2024",Phone,170.18
+559,Yusuf Costa,yusuf.costa@example.com, Houston,56.0,Mechanical Keyboard,41.28,4,29-06-2024,Online,165.12
+745,Maria Smith,maria.smith@example.com,Chicago ,57.0,Wireless Mouse,260.97,5,"March 02, 2025",IN-STORE,1304.85
+457,Ava Nguyen,ava.nguyen@example.com,PHILADELPHIA,49.0,USB-C Hub,$51.17,4,2024-09-17,Online,204.68
+322,Mia Dubois,mia.dubois@example.com, Houston,35.0,Webcam HD,$203.14,3,2024-07-30,nan,609.42
+516,Priya Chen,,san antonio,47.0,Mechanical Keyboard,258.14,1,06/22/2025,In-Store,
+329,Olivia Ivanov,olivia.ivanov@example.com,San Diego,48.0,Wireless Mouse,78.27,1,"August 22, 2024",nan,78.27
+579,Liam Smith,liam.smith@example.com,New York,-5.0,Laptop Stand,156.52,3,"March 25, 2024",Online,469.56
+419,Diego Dubois,diego.dubois@example.com,Chicago ,54.0,Noise Cancelling Headphones,$28.21,5,"January 19, 2024",nan,141.05
+114,Liam Park,liam.park@example.com,Chicago ,44.0,Monitor Arm,$143.35,1,09/10/2025,In-Store,143.35
+49,Olivia Nguyen,olivia.nguyen@example.com, Houston,35.0,Desk Lamp,67.85,3,2025-08-07,In-Store,203.55
+290,Yusuf Ivanov,yusuf.ivanov@example.com,san antonio,68.0,Webcam HD,103.55,1,08/26/2024,nan,103.55
+826,Kenji Dubois,kenji.dubois@example.com,Phoenix,29.0,USB-C Hub,81.54,3,2025-03-17,online,244.62
+207,Mateo Smith,mateo.smith@example.com,New York,51.0,Mechanical Keyboard,$24.35,2,27-10-2025,Online,48.7
+735,Lucas Khan,lucas.khan@example.com,PHILADELPHIA,,Noise Cancelling Headphones,296.44,1,"July 29, 2025",IN-STORE,296.44
+286,Sofia Park,sofia.park@example.com,Chicago ,40.0,Webcam HD,292.62,2,17-07-2025,Phone,585.24
+664,James Kowalski,,san antonio,43.0,Mechanical Keyboard,$197.58,4,2025-09-24,online,790.32
+226,Mateo Chen,mateo.chen@example.com,Phoenix,,Noise Cancelling Headphones,$160.36,5,03/31/2024,nan,801.8
+525,Liam Khan,liam.khan@example.com, Houston,65.0,Wireless Mouse,$157.3,4,2025-06-22,Online,629.2
+121,Chloe Rossi,chloe.rossi@example.com,los angeles,53.0,Monitor Arm,32.71,2,02/09/2025,Online,
+438,Olivia Smith,olivia.smith@example.com,PHILADELPHIA,,Laptop Stand,$36.84,5,11/27/2025,Online,184.2
+408,Mateo Dubois,mateo.dubois@example.com,Chicago ,,USB-C Hub,142.02,2,21-08-2025,In-Store,284.04
+582,Diego Müller,diego.müller@example.com, Houston,31.0,Monitor Arm,$63.92,4,2025-02-18,Online,255.68
+222,Yusuf Nguyen,yusuf.nguyen@example.com,Phoenix,29.0,Monitor Arm,290.91,2,02/20/2024,In-Store,581.82
+465,James Ivanov,james.ivanov@example.com, Houston,27.0,Monitor Arm,149.73,5,11/16/2025,Phone,748.65
+172,Mia Hayes,mia.hayes@example.com,los angeles,49.0,Monitor Arm,$167.11,2,2025-10-15,In-Store,334.22
+689,Mia Rossi,MIA.ROSSI@EXAMPLE.COM,los angeles,51.0,Webcam HD,$285.97,5,2025-03-23,In-Store,1429.85
+684,Noah Garcia,noah.garcia@example.com,San Diego,56.0,Desk Lamp,$142.92,2,04/24/2025,IN-STORE,285.84
+791,James Kowalski,james.kowalski@example.com,Chicago ,60.0,Wireless Mouse,$114.22,1,08/31/2025,Phone,114.22
+659,Priya Chen,priya.chen@example.com,Phoenix,27.0,Monitor Arm,$76.8,4,"July 08, 2024",online,307.2
+513,Kenji Kowalski,kenji.kowalski@example.com,PHILADELPHIA,30.0,Desk Lamp,208.86,1,2024-11-20,Phone,208.86
+441,Chloe Rossi,chloe.rossi@example.com,los angeles,,Laptop Stand,$134.94,5,23-08-2024,IN-STORE,674.7
+124,Maria Smith,maria.smith@example.com,san antonio,57.0,USB-C Hub,$156.26,4,21-09-2024,In-Store,625.04
+682,Liam Rossi,liam.rossi@example.com,New York,53.0,USB-C Hub,$143.7,5,01/19/2025,Online,718.5
+181,Diego Silva,DIEGO.SILVA@EXAMPLE.COM,PHILADELPHIA,,USB-C Hub,$72.56,2,10/07/2024,nan,145.12
+162,Liam Rossi,liam.rossi@example.com,Chicago ,48.0,Wireless Mouse,197.76,2,2025-03-13,Phone,395.52
+628,Diego Park,diego.park@example.com,san antonio,69.0,Webcam HD,112.06,5,17-11-2025,IN-STORE,560.3
+784,Diego Schmidt,diego.schmidt@example.com,san antonio,-5.0,Laptop Stand,223.52,2,"March 12, 2024",nan,447.04
+118,Noah Khan,noah.khan@example.com,PHILADELPHIA,67.0,Mechanical Keyboard,$126.98,4,04-08-2025,In-Store,507.92
+576,Diego Smith,diego.smith@example.com,Phoenix,63.0,Laptop Stand,$198.86,4,"October 13, 2024",Online,795.44
+299,Lucas Rossi,lucas.rossi@example.com,los angeles,50.0,Noise Cancelling Headphones,$95.4,1,"June 18, 2024",Phone,95.4
+660,Mateo Ivanov,mateo.ivanov@example.com,los angeles,-5.0,Wireless Mouse,$271.59,1,03/25/2024,nan,271.59
+599,Priya Müller,priya.müller@example.com,Phoenix,,Mechanical Keyboard,$243.38,4,06-08-2025,Phone,973.52
+550,Yusuf Hayes,yusuf.hayes@example.com, Houston,41.0,Noise Cancelling Headphones,$126.03,4,08/07/2025,In-Store,504.12
+82,Chloe Nguyen,chloe.nguyen@example.com,New York,23.0,Mechanical Keyboard,113.6,2,"November 26, 2025",Online,227.2
+241,Noah Garcia,noah.garcia@example.com,Phoenix,,Desk Lamp,191.07,5,06/04/2025,nan,955.35
+135,Olivia Rossi,olivia.rossi@example.com, Houston,44.0,Monitor Arm,42.35,5,04/17/2025,Online,211.75
+156,James Park,james.park@example.com,San Diego,51.0,Desk Lamp,261.49,4,2024-05-16,online,1045.96
+823,Kenji Kowalski,KENJI.KOWALSKI@EXAMPLE.COM,PHILADELPHIA,62.0,Wireless Mouse,265.56,4,"June 14, 2025",IN-STORE,1062.24
+140,Priya Kowalski,priya.kowalski@example.com, Houston,,Webcam HD,91.76,4,06/18/2025,Online,367.04
+799,James Schmidt,james.schmidt@example.com,New York,51.0,Mechanical Keyboard,207.65,5,"December 29, 2024",nan,1038.25
+61,Kenji Khan,kenji.khan@example.com,Chicago ,57.0,Noise Cancelling Headphones,173.01,2,08/24/2025,IN-STORE,346.02
+558,Noah Rossi,noah.rossi@example.com,Phoenix,26.0,USB-C Hub,$174.16,4,"October 12, 2024",IN-STORE,696.64
+536,Mia Kowalski,mia.kowalski@example.com,PHILADELPHIA,50.0,Webcam HD,285.1,5,03/02/2025,Online,1425.5
+166,Maria Khan,maria.khan@example.com,Phoenix,64.0,Mechanical Keyboard,61.67,2,"November 26, 2024",Phone,123.34
+632,Olivia Nguyen,olivia.nguyen@example.com,san antonio,48.0,USB-C Hub,104.64,3,06/28/2024,In-Store,313.92
+301,Olivia Smith,olivia.smith@example.com,PHILADELPHIA,25.0,Laptop Stand,$162.32,2,"October 25, 2024",nan,324.64
+523,Kenji Hayes,kenji.hayes@example.com,Phoenix,64.0,Laptop Stand,229.64,2,02/18/2025,nan,459.28
+430,Mateo Park,mateo.park@example.com, Houston,20.0,Mechanical Keyboard,222.5,4,11/24/2024,In-Store,890.0
+298,Ava Khan,ava.khan@example.com,los angeles,58.0,Webcam HD,244.72,5,10/21/2024,online,1223.6
+132,Yusuf Smith,yusuf.smith@example.com,Phoenix,66.0,Noise Cancelling Headphones,$185.45,5,02/21/2024,In-Store,927.25
+315,Priya Dubois,priya.dubois@example.com, Houston,45.0,Desk Lamp,299.87,5,03/25/2025,In-Store,1499.35
+810,Yusuf Nguyen,yusuf.nguyen@example.com,PHILADELPHIA,56.0,Monitor Arm,$69.6,1,2025-02-20,nan,69.6
+657,Priya Smith,priya.smith@example.com,San Diego,62.0,Noise Cancelling Headphones,26.46,4,"September 28, 2025",In-Store,
+651,Maria Costa,, Houston,42.0,Laptop Stand,$67.19,1,10-04-2025,Phone,67.19
+505,Elena Dubois,elena.dubois@example.com,Phoenix,47.0,Monitor Arm,$105.02,5,2025-02-03,In-Store,
+39,Ava Garcia,ava.garcia@example.com,los angeles,45.0,Monitor Arm,$160.48,4,"September 09, 2025",Phone,641.92
+250,Elena Park,elena.park@example.com,los angeles,54.0,Noise Cancelling Headphones,238.97,1,2025-11-08,Phone,238.97
+827,Sofia Nguyen,sofia.nguyen@example.com,PHILADELPHIA,29.0,Wireless Mouse,$291.57,2,09/21/2024,Phone,583.14
+54,Olivia Costa,olivia.costa@example.com,New York,62.0,Noise Cancelling Headphones,113.58,5,29-06-2024,In-Store,567.9
+195,Liam Garcia,liam.garcia@example.com,PHILADELPHIA,59.0,Noise Cancelling Headphones,77.66,4,"November 22, 2025",online,310.64
+137,Noah Rossi,noah.rossi@example.com,San Diego,,Mechanical Keyboard,$95.09,4,"November 04, 2024",Online,380.36
+410,Priya Schmidt,priya.schmidt@example.com,Phoenix,,Wireless Mouse,$144.26,3,06/24/2025,Phone,
+598,Ava Smith,ava.smith@example.com,New York,61.0,Monitor Arm,$187.4,1,"January 19, 2024",online,187.4
+282,Liam Garcia,liam.garcia@example.com,New York,60.0,Desk Lamp,95.94,3,"September 14, 2025",nan,287.82
+36,Mia Khan,mia.khan@example.com,san antonio,35.0,Laptop Stand,286.93,2,04/29/2024,In-Store,573.86
+622,Chloe Park,chloe.park@example.com,Phoenix,,Wireless Mouse,$154.45,3,2024-01-26,IN-STORE,463.35
+552,Mia Smith,mia.smith@example.com,Phoenix,28.0,Webcam HD,$196.84,4,03/23/2024,In-Store,787.36
+782,Ava Müller,ava.müller@example.com,San Diego,62.0,Webcam HD,$148.69,3,2025-08-04,nan,446.07
+379,James Park,james.park@example.com, Houston,56.0,Webcam HD,162.5,5,"May 25, 2025",In-Store,812.5
+67,Chloe Khan,chloe.khan@example.com,New York,20.0,Mechanical Keyboard,$299.02,4,24-07-2024,online,1196.08
+512,Noah Schmidt,noah.schmidt@example.com,Phoenix,25.0,Wireless Mouse,$165.83,5,04/18/2024,online,829.15
+577,Sofia Costa,sofia.costa@example.com,los angeles,68.0,Webcam HD,225.74,2,05/02/2025,Phone,451.48
+453,Elena Chen,elena.chen@example.com,PHILADELPHIA,64.0,Monitor Arm,122.68,2,04/13/2025,IN-STORE,245.36
+53,Mateo Smith,mateo.smith@example.com,San Diego,20.0,Laptop Stand,286.43,1,2024-09-17,In-Store,286.43
+378,Olivia Nguyen,olivia.nguyen@example.com,san antonio,67.0,Webcam HD,173.12,5,19-10-2025,nan,865.6
+783,Mateo Silva,mateo.silva@example.com,San Diego,43.0,Wireless Mouse,$234.22,4,04/15/2025,Phone,936.88
+814,Olivia Schmidt,olivia.schmidt@example.com, Houston,42.0,Desk Lamp,75.01,2,"October 22, 2025",IN-STORE,150.02
+186,Lucas Nguyen,lucas.nguyen@example.com,san antonio,43.0,Mechanical Keyboard,$106.73,2,13-03-2024,Phone,213.46
+240,Sofia Schmidt,sofia.schmidt@example.com,los angeles,54.0,Mechanical Keyboard,110.2,3,08/05/2024,online,330.6
+247,Diego Silva,diego.silva@example.com,New York,29.0,Monitor Arm,246.07,3,2024-05-11,Online,738.21
+530,Yusuf Schmidt,,San Diego,43.0,Desk Lamp,197.43,1,08/06/2024,IN-STORE,197.43
+29,Sofia Schmidt,sofia.schmidt@example.com,san antonio,38.0,Noise Cancelling Headphones,$170.03,4,02/05/2024,nan,680.12
+734,Maria Khan,maria.khan@example.com,New York,37.0,Monitor Arm,178.87,3,"September 02, 2024",IN-STORE,
+266,James Hayes,james.hayes@example.com,PHILADELPHIA,21.0,Wireless Mouse,$230.99,1,05/06/2025,IN-STORE,230.99
+578,Maria Rossi,, Houston,,Mechanical Keyboard,194.25,1,2025-09-01,online,
+768,Lucas Khan,lucas.khan@example.com,PHILADELPHIA,37.0,Noise Cancelling Headphones,82.73,1,28-05-2024,online,82.73
+245,Liam Rossi,liam.rossi@example.com,Phoenix,53.0,Monitor Arm,193.63,1,"October 12, 2025",IN-STORE,193.63
+104,Yusuf Park,yusuf.park@example.com,San Diego,43.0,Webcam HD,87.11,3,28-06-2024,nan,261.33
+277,Yusuf Chen,yusuf.chen@example.com,Chicago ,27.0,Desk Lamp,277.74,5,2024-05-21,nan,1388.7
+394,Kenji Nguyen,kenji.nguyen@example.com,Chicago ,32.0,Monitor Arm,209.33,4,2025-09-20,Online,837.32
+111,Diego Kowalski,diego.kowalski@example.com,San Diego,34.0,USB-C Hub,93.21,5,26-04-2025,Phone,466.05
+489,Mateo Smith,mateo.smith@example.com,los angeles,61.0,USB-C Hub,43.62,4,"June 10, 2024",IN-STORE,174.48
+160,Sofia Park,sofia.park@example.com, Houston,57.0,Monitor Arm,$153.15,5,08/25/2025,online,765.75
+236,Priya Ivanov,priya.ivanov@example.com,New York,69.0,Wireless Mouse,271.17,3,"December 09, 2024",Online,
+412,Noah Park,NOAH.PARK@EXAMPLE.COM,PHILADELPHIA,60.0,Monitor Arm,$37.94,5,12/14/2024,IN-STORE,
+460,Sofia Silva,sofia.silva@example.com, Houston,61.0,Monitor Arm,$58.6,1,04/14/2024,IN-STORE,58.6
+113,Maria Ivanov,maria.ivanov@example.com,Phoenix,28.0,Monitor Arm,$224.22,1,11-07-2024,Online,224.22
+503,Mia Chen,mia.chen@example.com, Houston,28.0,Noise Cancelling Headphones,$55.36,1,02/15/2024,Online,55.36
+769,James Hayes,james.hayes@example.com,Chicago ,51.0,Laptop Stand,52.02,4,14-11-2025,IN-STORE,208.08
+644,Noah Costa,noah.costa@example.com,san antonio,50.0,USB-C Hub,223.26,1,"November 25, 2025",In-Store,223.26
+790,Elena Dubois,elena.dubois@example.com,los angeles,40.0,Noise Cancelling Headphones,211.45,1,2024-09-15,IN-STORE,211.45
+330,Mateo Kowalski,mateo.kowalski@example.com,Chicago ,27.0,Desk Lamp,$20.54,1,"January 02, 2025",Phone,20.54
+263,James Rossi,james.rossi@example.com,los angeles,53.0,Wireless Mouse,31.84,2,12-10-2024,nan,63.68
+224,Diego Dubois,diego.dubois@example.com,New York,65.0,Mechanical Keyboard,160.46,3,2024-10-01,Phone,481.38
+182,Priya Khan,priya.khan@example.com,Phoenix,34.0,Noise Cancelling Headphones,$36.22,5,2024-07-25,online,181.1
+772,Olivia Costa,olivia.costa@example.com,Phoenix,41.0,Desk Lamp,$265.65,5,"October 01, 2025",In-Store,1328.25
+670,Ava Smith,ava.smith@example.com,los angeles,30.0,Mechanical Keyboard,87.51,2,"April 26, 2024",nan,175.02
+471,Noah Silva,noah.silva@example.com,PHILADELPHIA,57.0,Wireless Mouse,34.1,1,"October 08, 2024",Phone,34.1
+583,Liam Costa,, Houston,,Desk Lamp,88.39,5,2024-01-03,Phone,441.95
+168,Yusuf Khan,yusuf.khan@example.com,san antonio,56.0,Monitor Arm,$231.89,2,25-08-2025,In-Store,
+794,Elena Nguyen,, Houston,21.0,Laptop Stand,110.2,5,09/28/2024,In-Store,551.0
+242,Noah Rossi,noah.rossi@example.com,Phoenix,30.0,Wireless Mouse,$120.48,3,2025-05-10,Phone,361.44
+812,Yusuf Costa,yusuf.costa@example.com,Chicago ,29.0,USB-C Hub,172.01,4,"September 10, 2025",nan,688.04
+716,Kenji Kowalski,kenji.kowalski@example.com, Houston,45.0,Wireless Mouse,167.66,4,2024-06-18,nan,670.64
+155,Maria Schmidt,maria.schmidt@example.com,New York,33.0,Webcam HD,123.07,4,"February 10, 2025",Phone,492.28
+843,Lucas Schmidt,lucas.schmidt@example.com, Houston,22.0,Webcam HD,239.8,1,26-06-2024,In-Store,239.8
+25,Liam Ivanov,liam.ivanov@example.com,los angeles,38.0,Desk Lamp,$200.43,3,13-08-2024,IN-STORE,601.29
+295,Sofia Müller,sofia.müller@example.com,PHILADELPHIA,-5.0,Desk Lamp,147.0,2,30-07-2025,IN-STORE,294.0
+845,Noah Schmidt,noah.schmidt@example.com,PHILADELPHIA,53.0,Wireless Mouse,64.21,5,19-07-2024,Online,321.05
+444,Priya Müller,,los angeles,33.0,Mechanical Keyboard,$123.33,3,11/19/2025,Online,
+633,Diego Garcia,diego.garcia@example.com,PHILADELPHIA,18.0,Mechanical Keyboard,249.43,4,11/10/2024,nan,997.72
+748,James Nguyen,,Chicago ,,Mechanical Keyboard,140.75,5,2024-09-10,nan,703.75
+151,Liam Dubois,liam.dubois@example.com,Chicago ,18.0,Noise Cancelling Headphones,74.14,3,01-09-2025,Online,222.42
+42,Lucas Garcia,lucas.garcia@example.com,New York,30.0,Noise Cancelling Headphones,217.23,3,11/02/2024,IN-STORE,651.69
+347,Chloe Schmidt,chloe.schmidt@example.com,san antonio,31.0,Webcam HD,299.77,3,02/18/2024,Online,899.31
+95,Elena Dubois,elena.dubois@example.com,los angeles,60.0,Noise Cancelling Headphones,262.97,3,10/11/2025,Phone,788.91
+490,Priya Rossi,priya.rossi@example.com,San Diego,61.0,Laptop Stand,39.2,3,06/19/2025,online,117.6
+218,Yusuf Smith,yusuf.smith@example.com,PHILADELPHIA,-5.0,Mechanical Keyboard,262.32,2,2025-01-14,Online,524.64
+683,Ava Garcia,AVA.GARCIA@EXAMPLE.COM,San Diego,-5.0,USB-C Hub,272.66,1,27-12-2024,online,272.66
+382,Yusuf Rossi,yusuf.rossi@example.com,Chicago ,33.0,Wireless Mouse,$61.21,4,2025-06-23,IN-STORE,244.84
+24,Kenji Park,kenji.park@example.com,PHILADELPHIA,40.0,Desk Lamp,183.86,3,"January 08, 2025",IN-STORE,551.58
+269,Mia Kowalski,mia.kowalski@example.com,Chicago ,27.0,Webcam HD,33.26,5,09/30/2025,In-Store,166.3
+389,Sofia Dubois,sofia.dubois@example.com,Phoenix,61.0,Desk Lamp,$244.4,2,15-03-2024,IN-STORE,488.8
+353,James Müller,james.müller@example.com,san antonio,50.0,Noise Cancelling Headphones,$184.11,4,2024-11-11,online,736.44
+417,Elena Chen,elena.chen@example.com,Chicago ,35.0,USB-C Hub,30.48,2,"June 07, 2025",IN-STORE,60.96
+293,Ava Rossi,ava.rossi@example.com,PHILADELPHIA,46.0,Desk Lamp,156.04,2,"October 28, 2025",online,312.08
+201,Elena Müller,elena.müller@example.com,PHILADELPHIA,20.0,Noise Cancelling Headphones,82.81,4,06/01/2025,Online,331.24
+174,Mia Smith,mia.smith@example.com,New York,54.0,Noise Cancelling Headphones,138.81,3,04/18/2025,Phone,416.43
+101,Diego Khan,DIEGO.KHAN@EXAMPLE.COM,san antonio,19.0,Wireless Mouse,24.82,1,"October 19, 2024",Phone,24.82
+26,Kenji Khan,kenji.khan@example.com,san antonio,50.0,Wireless Mouse,74.77,5,"December 27, 2024",Phone,373.85
+92,Olivia Park,olivia.park@example.com,Chicago ,54.0,Noise Cancelling Headphones,98.11,4,22-08-2024,Online,392.44
+673,Mia Garcia,mia.garcia@example.com,Phoenix,53.0,Webcam HD,119.35,4,05/21/2025,online,477.4
+484,Maria Chen,maria.chen@example.com,San Diego,57.0,Webcam HD,$132.14,2,09/25/2025,nan,264.28
+217,Lucas Nguyen,lucas.nguyen@example.com,New York,20.0,Wireless Mouse,$269.58,3,05/30/2024,nan,808.74
+567,Yusuf Khan,yusuf.khan@example.com,PHILADELPHIA,34.0,Noise Cancelling Headphones,84.22,1,11/08/2025,nan,
+784,Diego Schmidt,diego.schmidt@example.com,san antonio,-5.0,Laptop Stand,223.52,2,"March 12, 2024",nan,447.04
+223,Lucas Smith,lucas.smith@example.com,los angeles,23.0,USB-C Hub,184.89,5,03-11-2024,online,924.45
+215,Lucas Kowalski,lucas.kowalski@example.com,New York,24.0,Desk Lamp,202.62,4,"May 10, 2024",nan,810.48
+189,Liam Nguyen,liam.nguyen@example.com,San Diego,43.0,Monitor Arm,179.59,4,2025-11-25,online,718.36
+355,Liam Ivanov,liam.ivanov@example.com,san antonio,66.0,USB-C Hub,$85.49,3,2024-06-05,nan,256.47
+825,Kenji Smith,kenji.smith@example.com,San Diego,64.0,Monitor Arm,54.92,3,02/13/2024,online,164.76
+736,Ava Müller,ava.müller@example.com,Phoenix,53.0,USB-C Hub,$84.47,1,04/28/2025,online,84.47
+590,Olivia Khan,olivia.khan@example.com,San Diego,61.0,Noise Cancelling Headphones,259.66,3,"October 01, 2024",Phone,778.98
+574,Sofia Costa,sofia.costa@example.com,Chicago ,28.0,Monitor Arm,153.26,2,26-05-2024,Online,306.52
+354,Yusuf Hayes,yusuf.hayes@example.com,Chicago ,68.0,Wireless Mouse,$296.22,2,04-05-2025,IN-STORE,592.44
+77,Sofia Garcia,sofia.garcia@example.com, Houston,42.0,Noise Cancelling Headphones,$223.68,3,"April 06, 2024",In-Store,671.04
+243,Mateo Park,mateo.park@example.com,san antonio,46.0,Wireless Mouse,100.55,5,05-09-2025,online,502.75
+176,Mateo Park,mateo.park@example.com,New York,,Desk Lamp,$215.84,5,"October 25, 2025",online,1079.2
+74,Mateo Smith,mateo.smith@example.com, Houston,33.0,Mechanical Keyboard,133.9,4,03-04-2025,online,535.6
+842,Olivia Chen,olivia.chen@example.com,San Diego,53.0,Webcam HD,132.45,3,"June 28, 2025",nan,397.35
+580,Liam Chen,liam.chen@example.com,Chicago ,58.0,Webcam HD,$125.7,1,"December 21, 2024",In-Store,125.7
+777,Diego Smith,diego.smith@example.com,PHILADELPHIA,31.0,USB-C Hub,88.11,5,04-05-2024,Online,440.55
+426,Yusuf Dubois,yusuf.dubois@example.com,Chicago ,61.0,Webcam HD,$284.03,4,05-04-2025,Online,1136.12
+348,Sofia Rossi,sofia.rossi@example.com,san antonio,58.0,Mechanical Keyboard,$253.8,1,04-03-2024,online,253.8
+461,Ava Schmidt,ava.schmidt@example.com,san antonio,26.0,Laptop Stand,$234.5,1,11/20/2024,nan,234.5
+119,Maria Park,maria.park@example.com,New York,29.0,USB-C Hub,230.25,5,12/28/2024,IN-STORE,1151.25
+665,Olivia Silva,olivia.silva@example.com,New York,27.0,Noise Cancelling Headphones,60.41,4,30-06-2025,online,241.64
+115,Chloe Chen,chloe.chen@example.com,San Diego,23.0,Mechanical Keyboard,277.32,4,10-02-2024,online,1109.28
+758,Mia Müller,mia.müller@example.com,Chicago ,61.0,USB-C Hub,129.71,5,2024-04-25,Online,648.55
+607,Kenji Dubois,kenji.dubois@example.com,New York,25.0,USB-C Hub,$48.2,5,22-09-2025,online,241.0
+481,Mia Nguyen,mia.nguyen@example.com,Phoenix,,Webcam HD,$140.11,5,27-08-2025,Phone,700.55
+6,Ava Garcia,ava.garcia@example.com,New York,,Wireless Mouse,55.64,5,"November 11, 2025",Phone,278.2
+476,Kenji Ivanov,,san antonio,40.0,Laptop Stand,218.5,4,"September 29, 2024",Online,874.0
+18,Lucas Kowalski,lucas.kowalski@example.com,San Diego,36.0,Noise Cancelling Headphones,81.15,3,01-01-2024,IN-STORE,243.45
+526,Mateo Garcia,MATEO.GARCIA@EXAMPLE.COM,los angeles,,Wireless Mouse,66.94,2,01/17/2025,nan,133.88
+514,Mateo Schmidt,mateo.schmidt@example.com,Phoenix,48.0,Desk Lamp,68.28,5,08/17/2025,Phone,341.4
+70,Elena Schmidt,elena.schmidt@example.com,los angeles,45.0,Mechanical Keyboard,144.82,3,27-05-2024,IN-STORE,434.46
+15,Sofia Dubois,sofia.dubois@example.com,San Diego,31.0,Desk Lamp,$45.11,3,09-06-2025,IN-STORE,
+246,Noah Park,noah.park@example.com,PHILADELPHIA,30.0,Mechanical Keyboard,225.66,3,02/18/2025,nan,676.98
+9,Mia Rossi,mia.rossi@example.com,PHILADELPHIA,44.0,Monitor Arm,292.05,5,11-05-2024,Online,1460.25
+370,Lucas Dubois,,San Diego,63.0,Monitor Arm,74.94,3,2024-04-21,Phone,224.82
+79,Diego Ivanov,diego.ivanov@example.com,san antonio,54.0,Laptop Stand,286.4,5,"June 05, 2025",In-Store,
+480,Kenji Smith,kenji.smith@example.com,san antonio,67.0,Noise Cancelling Headphones,121.5,1,2024-08-29,online,121.5
+55,Elena Schmidt,elena.schmidt@example.com,New York,25.0,Wireless Mouse,$29.17,5,09/28/2025,online,145.85
+468,Yusuf Garcia,yusuf.garcia@example.com,PHILADELPHIA,47.0,Wireless Mouse,$84.1,3,03/24/2025,Phone,252.3
+267,Chloe Smith,chloe.smith@example.com,PHILADELPHIA,24.0,Laptop Stand,$44.36,4,03/29/2024,IN-STORE,177.44
+701,Priya Park,PRIYA.PARK@EXAMPLE.COM,Chicago ,40.0,USB-C Hub,240.26,2,"February 16, 2025",IN-STORE,480.52
+515,Sofia Khan,sofia.khan@example.com,los angeles,20.0,Laptop Stand,193.47,2,"March 02, 2024",Phone,386.94
+775,James Costa,james.costa@example.com,Phoenix,56.0,Wireless Mouse,$28.1,5,"January 04, 2025",Online,140.5
+504,Noah Silva,noah.silva@example.com,PHILADELPHIA,43.0,Monitor Arm,$104.23,3,03/11/2024,nan,312.69
+541,Lucas Hayes,lucas.hayes@example.com,Chicago ,-5.0,Webcam HD,154.65,1,2024-12-12,In-Store,154.65
+167,Mia Hayes,mia.hayes@example.com,PHILADELPHIA,28.0,Desk Lamp,276.13,1,21-11-2024,online,276.13
+616,Chloe Nguyen,chloe.nguyen@example.com,los angeles,63.0,Noise Cancelling Headphones,169.5,2,2025-03-11,In-Store,339.0
+332,James Dubois,james.dubois@example.com,san antonio,66.0,Noise Cancelling Headphones,55.05,3,25-10-2024,nan,165.15
+642,Chloe Rossi,chloe.rossi@example.com,Chicago ,29.0,Mechanical Keyboard,$242.17,3,"November 05, 2025",Phone,726.51
+248,Mia Kowalski,mia.kowalski@example.com,Chicago ,64.0,USB-C Hub,56.19,1,2024-09-01,IN-STORE,56.19
+374,Noah Park,noah.park@example.com,New York,20.0,Noise Cancelling Headphones,82.24,2,06-08-2025,Online,164.48
+564,Mia Hayes,,PHILADELPHIA,,Noise Cancelling Headphones,$53.99,1,2024-05-08,IN-STORE,53.99
+473,Kenji Garcia,kenji.garcia@example.com,San Diego,25.0,Noise Cancelling Headphones,27.28,5,08/06/2024,In-Store,136.4
+500,Yusuf Hayes,yusuf.hayes@example.com,san antonio,61.0,USB-C Hub,$224.05,5,2025-05-26,nan,1120.25
+569,Kenji Chen,kenji.chen@example.com,San Diego,64.0,Mechanical Keyboard,116.91,1,15-06-2025,Online,116.91
+543,Mia Hayes,mia.hayes@example.com,PHILADELPHIA,60.0,Laptop Stand,$87.89,3,"October 20, 2025",Online,263.67
+719,Yusuf Ivanov,yusuf.ivanov@example.com,PHILADELPHIA,49.0,Noise Cancelling Headphones,215.22,5,02/28/2025,In-Store,1076.1
+308,Elena Chen,elena.chen@example.com,Phoenix,62.0,USB-C Hub,$45.06,2,"August 29, 2024",In-Store,90.12
+502,Yusuf Nguyen,,san antonio,49.0,USB-C Hub,$15.69,3,05/24/2024,In-Store,47.07
+235,Kenji Khan,kenji.khan@example.com,New York,63.0,Desk Lamp,260.85,3,"February 18, 2025",nan,782.55
+640,Liam Dubois,liam.dubois@example.com,San Diego,34.0,Desk Lamp,56.25,5,07-04-2025,In-Store,281.25
+431,Maria Garcia,maria.garcia@example.com,los angeles,64.0,Mechanical Keyboard,$110.25,2,01-03-2024,online,220.5
+838,Chloe Kowalski,chloe.kowalski@example.com,Chicago ,55.0,Desk Lamp,$94.75,2,2024-03-03,Online,189.5
+192,Ava Dubois,ava.dubois@example.com,san antonio,23.0,Wireless Mouse,187.31,2,"June 16, 2024",online,374.62
+152,James Park,james.park@example.com,San Diego,22.0,Mechanical Keyboard,160.15,2,23-06-2025,IN-STORE,320.3
+436,Liam Hayes,liam.hayes@example.com,Phoenix,46.0,Mechanical Keyboard,17.94,4,09-02-2024,nan,71.76
+257,Olivia Hayes,olivia.hayes@example.com,New York,44.0,Mechanical Keyboard,$96.57,1,06/06/2025,IN-STORE,96.57
+685,Chloe Hayes,chloe.hayes@example.com,los angeles,45.0,Desk Lamp,208.92,1,"January 18, 2025",nan,208.92
+594,Mateo Dubois,mateo.dubois@example.com,San Diego,,USB-C Hub,133.29,4,01-04-2024,online,533.16
+693,Sofia Rossi,sofia.rossi@example.com,Chicago ,54.0,Mechanical Keyboard,$114.85,2,03-11-2024,online,229.7
+542,James Costa,james.costa@example.com, Houston,29.0,Monitor Arm,225.32,4,"March 09, 2025",Online,901.28
+384,Priya Kowalski,priya.kowalski@example.com,los angeles,46.0,Desk Lamp,43.66,3,08/18/2025,Phone,130.98
+146,Mia Schmidt,,Chicago ,40.0,USB-C Hub,$132.6,3,"March 23, 2025",Phone,397.8
+718,Chloe Park,chloe.park@example.com,Phoenix,49.0,Mechanical Keyboard,108.96,3,"January 18, 2025",Phone,326.88
+787,Mia Schmidt,mia.schmidt@example.com, Houston,42.0,Monitor Arm,195.55,5,07/22/2025,IN-STORE,977.75
+534,James Park,james.park@example.com,Phoenix,28.0,Wireless Mouse,$73.04,1,23-03-2024,online,73.04
+216,Olivia Rossi,olivia.rossi@example.com,los angeles,43.0,Noise Cancelling Headphones,169.39,4,11/05/2024,Online,677.56
+678,Mateo Smith,mateo.smith@example.com,San Diego,62.0,Webcam HD,20.94,3,2025-03-02,Online,
+800,Mateo Schmidt,mateo.schmidt@example.com,San Diego,60.0,Noise Cancelling Headphones,113.7,4,11/28/2024,Phone,454.8
+846,Priya Costa,priya.costa@example.com,san antonio,46.0,Desk Lamp,128.33,2,11/20/2025,In-Store,256.66
+197,Diego Smith,diego.smith@example.com,PHILADELPHIA,43.0,Noise Cancelling Headphones,62.83,4,"January 01, 2024",Phone,251.32
+751,Noah Hayes,,Chicago ,69.0,Laptop Stand,213.9,3,"October 04, 2025",IN-STORE,641.7
+496,Elena Ivanov,elena.ivanov@example.com,los angeles,,Wireless Mouse,235.66,3,2024-11-21,IN-STORE,706.98
+18,Lucas Kowalski,lucas.kowalski@example.com,San Diego,36.0,Noise Cancelling Headphones,81.15,3,01-01-2024,IN-STORE,243.45
+691,Mateo Costa,mateo.costa@example.com,Chicago ,32.0,Wireless Mouse,$110.66,2,02/20/2025,Online,221.32
+28,Elena Hayes,elena.hayes@example.com,san antonio,39.0,Monitor Arm,$166.87,2,2025-02-06,nan,333.74
+278,Liam Smith,liam.smith@example.com,Phoenix,45.0,Desk Lamp,$119.25,3,2024-09-22,IN-STORE,357.75
+396,Mateo Schmidt,mateo.schmidt@example.com,PHILADELPHIA,21.0,USB-C Hub,105.37,4,2024-10-02,Phone,421.48
+229,James Chen,james.chen@example.com,Phoenix,67.0,Monitor Arm,103.63,4,09-08-2024,IN-STORE,414.52
+321,Noah Nguyen,NOAH.NGUYEN@EXAMPLE.COM,los angeles,39.0,Laptop Stand,74.68,5,"April 09, 2025",online,373.4
+148,Noah Silva,noah.silva@example.com,PHILADELPHIA,48.0,Noise Cancelling Headphones,250.7,4,2024-05-30,online,1002.8
+844,James Schmidt,,Chicago ,,USB-C Hub,138.56,3,17-08-2025,Online,415.68
+495,Sofia Chen,sofia.chen@example.com,Chicago ,57.0,Laptop Stand,$282.56,4,02/23/2025,Online,1130.24
+450,Maria Schmidt,maria.schmidt@example.com, Houston,,Monitor Arm,207.89,4,"January 11, 2025",IN-STORE,831.56
+637,Mateo Rossi,mateo.rossi@example.com,San Diego,27.0,USB-C Hub,263.66,4,26-05-2024,IN-STORE,1054.64
+107,Chloe Chen,chloe.chen@example.com, Houston,26.0,Mechanical Keyboard,162.4,5,2024-05-12,online,812.0
+351,Olivia Müller,olivia.müller@example.com,los angeles,65.0,Noise Cancelling Headphones,35.56,3,23-03-2024,online,106.68
+524,Kenji Khan,kenji.khan@example.com,PHILADELPHIA,47.0,USB-C Hub,$112.73,3,08-01-2024,Phone,338.19
+390,Liam Schmidt,liam.schmidt@example.com,los angeles,51.0,Wireless Mouse,157.24,4,09/05/2024,IN-STORE,628.96
+449,Mateo Schmidt,mateo.schmidt@example.com,los angeles,31.0,Laptop Stand,$84.16,3,2024-10-29,online,
+94,Ava Costa,ava.costa@example.com, Houston,53.0,Noise Cancelling Headphones,$180.48,1,14-03-2024,In-Store,
+260,Ava Chen,ava.chen@example.com,Chicago ,59.0,Mechanical Keyboard,$87.89,3,"October 09, 2024",Phone,263.67
+555,Diego Nguyen,diego.nguyen@example.com,Chicago ,43.0,Wireless Mouse,290.6,4,09/03/2025,nan,1162.4
+789,Sofia Rossi,sofia.rossi@example.com,san antonio,24.0,Noise Cancelling Headphones,$63.39,1,12-01-2024,online,63.39
+171,James Hayes,james.hayes@example.com,san antonio,32.0,Desk Lamp,$293.12,4,06/19/2024,nan,1172.48
+255,Kenji Nguyen,kenji.nguyen@example.com,los angeles,33.0,Monitor Arm,$77.79,1,16-01-2025,Phone,77.79
+253,Elena Khan,elena.khan@example.com,PHILADELPHIA,39.0,USB-C Hub,$180.55,3,"May 14, 2025",online,541.65
+307,Liam Dubois,liam.dubois@example.com, Houston,26.0,Wireless Mouse,292.4,5,"October 08, 2025",In-Store,1462.0
+548,Maria Park,maria.park@example.com,New York,38.0,Monitor Arm,210.03,5,"January 29, 2025",IN-STORE,1050.15
+779,Diego Nguyen,DIEGO.NGUYEN@EXAMPLE.COM,New York,66.0,Laptop Stand,236.52,2,15-06-2025,Online,473.04
+847,Olivia Costa,olivia.costa@example.com, Houston,48.0,USB-C Hub,116.95,5,07-08-2024,Online,584.75
+429,James Smith,james.smith@example.com,los angeles,69.0,Webcam HD,138.74,3,"December 19, 2024",nan,416.22
+187,Priya Rossi,priya.rossi@example.com,New York,57.0,Laptop Stand,$53.84,2,"November 17, 2024",IN-STORE,107.68
+270,Olivia Smith,,Chicago ,24.0,Desk Lamp,205.67,2,08/12/2025,Phone,411.34
+163,Kenji Ivanov,KENJI.IVANOV@EXAMPLE.COM, Houston,43.0,Wireless Mouse,211.11,4,07/09/2025,In-Store,844.44
+414,James Chen,james.chen@example.com,los angeles,65.0,Noise Cancelling Headphones,$39.61,2,18-11-2025,Online,79.22
+766,Mia Kowalski,mia.kowalski@example.com,Phoenix,26.0,Desk Lamp,$256.58,4,"December 23, 2024",In-Store,1026.32
+703,Elena Silva,elena.silva@example.com,San Diego,61.0,Noise Cancelling Headphones,195.63,5,2024-08-04,online,978.15
+99,Chloe Silva,chloe.silva@example.com,san antonio,54.0,Desk Lamp,281.34,1,07-10-2024,nan,281.34
+7,James Kowalski,james.kowalski@example.com, Houston,38.0,Desk Lamp,297.24,2,31-03-2024,IN-STORE,594.48
+776,Priya Silva,priya.silva@example.com,los angeles,62.0,Monitor Arm,174.76,4,"May 11, 2025",Online,699.04
+805,Yusuf Müller,yusuf.müller@example.com,Phoenix,53.0,Noise Cancelling Headphones,$122.28,2,"April 03, 2025",online,
+230,Chloe Chen,chloe.chen@example.com,Phoenix,39.0,Laptop Stand,$22.69,3,13-06-2025,IN-STORE,68.07
+265,Maria Müller,maria.müller@example.com,san antonio,,Monitor Arm,$216.97,4,11/07/2024,nan,867.88
+369,Chloe Chen,chloe.chen@example.com,Chicago ,36.0,Webcam HD,$106.27,1,"May 17, 2024",online,106.27
+790,Elena Dubois,elena.dubois@example.com,los angeles,40.0,Noise Cancelling Headphones,211.45,1,2024-09-15,IN-STORE,211.45
+811,Yusuf Chen,yusuf.chen@example.com, Houston,,USB-C Hub,27.81,4,16-08-2025,Phone,111.24
+753,James Hayes,james.hayes@example.com,san antonio,51.0,Desk Lamp,75.58,5,"January 19, 2024",In-Store,377.9
+796,Sofia Kowalski,sofia.kowalski@example.com,Phoenix,52.0,Webcam HD,141.93,1,03/18/2025,In-Store,141.93
+404,Ava Nguyen,ava.nguyen@example.com,san antonio,37.0,Monitor Arm,$125.72,5,2024-02-10,online,628.6
+217,Lucas Nguyen,lucas.nguyen@example.com,New York,20.0,Wireless Mouse,$269.58,3,05/30/2024,nan,808.74
+611,Sofia Dubois,SOFIA.DUBOIS@EXAMPLE.COM,San Diego,38.0,USB-C Hub,15.24,1,2024-02-20,nan,15.24
+190,Maria Chen,maria.chen@example.com,New York,41.0,Mechanical Keyboard,$61.91,4,05/21/2025,IN-STORE,247.64
+333,Kenji Schmidt,, Houston,43.0,Noise Cancelling Headphones,269.54,1,06-12-2024,IN-STORE,269.54
+304,Noah Hayes,noah.hayes@example.com,PHILADELPHIA,38.0,Noise Cancelling Headphones,$56.2,1,10/25/2024,In-Store,56.2
+261,James Silva,james.silva@example.com,PHILADELPHIA,33.0,Noise Cancelling Headphones,$117.64,1,02/16/2024,Online,117.64
+145,Ava Schmidt,ava.schmidt@example.com, Houston,63.0,Laptop Stand,74.06,1,11/24/2024,Online,74.06
+284,Lucas Silva,,PHILADELPHIA,22.0,Desk Lamp,$249.5,1,"April 02, 2025",In-Store,249.5
+828,Mateo Hayes,,PHILADELPHIA,69.0,Noise Cancelling Headphones,$236.5,4,2024-07-17,nan,946.0
+12,Maria Kowalski,maria.kowalski@example.com,New York,52.0,USB-C Hub,$247.86,1,05/01/2025,In-Store,247.86
+727,Noah Hayes,NOAH.HAYES@EXAMPLE.COM,Chicago ,47.0,Desk Lamp,155.47,5,04/28/2025,nan,777.35
+595,Olivia Silva,olivia.silva@example.com,New York,40.0,Desk Lamp,$185.1,4,"September 30, 2024",IN-STORE,740.4
+532,Yusuf Rossi,yusuf.rossi@example.com,Phoenix,-5.0,USB-C Hub,$20.89,4,2025-10-25,In-Store,83.56
+470,Ava Smith,ava.smith@example.com,San Diego,36.0,Laptop Stand,145.43,4,10/22/2024,Phone,581.72
+128,Mia Rossi,mia.rossi@example.com,los angeles,47.0,Desk Lamp,$147.86,1,2024-03-18,Phone,147.86
+654,Mia Ivanov,mia.ivanov@example.com,san antonio,58.0,Wireless Mouse,109.74,4,"June 17, 2024",Online,438.96
+58,James Silva,james.silva@example.com,San Diego,65.0,Desk Lamp,$80.24,4,07/27/2025,Phone,320.96
+34,Noah Ivanov,noah.ivanov@example.com,los angeles,20.0,Laptop Stand,$165.18,4,"January 22, 2025",online,660.72
+238,Lucas Costa,lucas.costa@example.com,San Diego,54.0,USB-C Hub,138.96,4,31-10-2025,IN-STORE,555.84
+819,Noah Hayes,noah.hayes@example.com, Houston,23.0,Wireless Mouse,$141.5,1,"February 01, 2025",Online,141.5
+283,Mateo Schmidt,mateo.schmidt@example.com,New York,37.0,USB-C Hub,145.67,1,05/28/2024,Online,145.67
+587,Noah Smith,noah.smith@example.com,San Diego,31.0,Monitor Arm,248.85,4,14-05-2024,nan,995.4
+363,James Rossi,james.rossi@example.com,Phoenix,45.0,USB-C Hub,$274.69,5,11/21/2025,online,1373.45
+244,Elena Schmidt,elena.schmidt@example.com,los angeles,45.0,Desk Lamp,$44.13,1,2024-12-26,In-Store,44.13
+604,Ava Nguyen,ava.nguyen@example.com,los angeles,29.0,Monitor Arm,154.53,3,2024-09-11,Online,463.59
+93,Mia Rossi,mia.rossi@example.com,San Diego,,Webcam HD,182.28,5,22-03-2024,online,
+211,Priya Nguyen,priya.nguyen@example.com,los angeles,51.0,Noise Cancelling Headphones,58.11,1,"December 24, 2024",IN-STORE,58.11
+338,Yusuf Costa,yusuf.costa@example.com,San Diego,25.0,Laptop Stand,284.29,3,03/24/2024,online,
+302,Priya Kowalski,priya.kowalski@example.com,San Diego,23.0,USB-C Hub,$171.99,1,"October 07, 2025",online,171.99
+86,Elena Park,elena.park@example.com,san antonio,27.0,Noise Cancelling Headphones,217.02,2,09-07-2025,In-Store,434.04
+191,Diego Rossi,diego.rossi@example.com,Chicago ,-5.0,Webcam HD,191.74,5,10-01-2024,nan,958.7
+40,Liam Silva,liam.silva@example.com,New York,56.0,Wireless Mouse,153.9,4,2024-12-10,online,615.6
+501,Chloe Garcia,, Houston,51.0,Desk Lamp,$264.94,4,2025-07-28,Online,1059.76
+624,Mateo Silva,mateo.silva@example.com,san antonio,61.0,Webcam HD,$171.67,3,2024-01-09,Phone,515.01
+508,Priya Hayes,priya.hayes@example.com,San Diego,58.0,Desk Lamp,$246.06,3,2024-04-06,Phone,738.18
+635,Sofia Nguyen,,Phoenix,45.0,Noise Cancelling Headphones,$29.09,2,05/16/2024,online,58.18
+517,James Garcia,james.garcia@example.com,san antonio,63.0,Desk Lamp,121.95,1,02/13/2025,nan,121.95
+105,James Schmidt,james.schmidt@example.com,Phoenix,53.0,Mechanical Keyboard,234.76,4,05/01/2025,Phone,939.04
+720,Maria Garcia,maria.garcia@example.com,Phoenix,21.0,Monitor Arm,173.36,1,"February 22, 2024",In-Store,173.36
+234,Sofia Khan,,los angeles,56.0,Desk Lamp,203.73,5,2024-05-27,online,1018.65
+106,James Dubois,JAMES.DUBOIS@EXAMPLE.COM,Phoenix,36.0,Desk Lamp,208.16,4,09/29/2024,Online,832.64
+342,Olivia Rossi,olivia.rossi@example.com,San Diego,38.0,Monitor Arm,218.26,4,03-08-2025,IN-STORE,873.04
+254,Ava Schmidt,ava.schmidt@example.com, Houston,18.0,USB-C Hub,64.45,5,"January 02, 2025",In-Store,322.25
+409,Priya Schmidt,priya.schmidt@example.com,PHILADELPHIA,57.0,Mechanical Keyboard,103.9,5,2025-03-03,online,519.5
+423,Olivia Schmidt,olivia.schmidt@example.com,San Diego,57.0,Noise Cancelling Headphones,$51.82,2,2024-08-10,nan,103.64
+209,Diego Nguyen,diego.nguyen@example.com,Chicago ,64.0,Desk Lamp,227.83,2,"June 06, 2025",nan,455.66
+664,James Kowalski,,san antonio,43.0,Mechanical Keyboard,$197.58,4,2025-09-24,online,790.32
+686,James Hayes,james.hayes@example.com,New York,68.0,Wireless Mouse,$160.32,5,06/14/2025,IN-STORE,801.6
+83,Ava Chen,ava.chen@example.com,san antonio,48.0,Laptop Stand,102.87,1,"July 08, 2024",Phone,102.87
+498,Sofia Silva,sofia.silva@example.com,San Diego,50.0,Wireless Mouse,48.93,5,01/14/2024,online,
+817,Liam Dubois,liam.dubois@example.com,New York,39.0,Desk Lamp,$158.95,4,04-10-2024,IN-STORE,635.8
+584,Kenji Smith,kenji.smith@example.com,San Diego,46.0,USB-C Hub,$114.78,1,2024-03-08,nan,114.78
+695,Olivia Park,olivia.park@example.com,San Diego,56.0,USB-C Hub,262.95,2,09-03-2025,IN-STORE,525.9
+88,Yusuf Müller,yusuf.müller@example.com, Houston,35.0,Monitor Arm,$234.25,2,"July 20, 2025",Online,468.5
+65,Sofia Hayes,sofia.hayes@example.com,Chicago ,44.0,Mechanical Keyboard,$158.52,5,"November 09, 2025",In-Store,792.6
+271,Liam Khan,liam.khan@example.com,PHILADELPHIA,21.0,Laptop Stand,197.85,2,2024-04-22,online,395.7
+606,Diego Ivanov,diego.ivanov@example.com,New York,33.0,Laptop Stand,47.75,1,04/12/2024,nan,47.75
+275,James Garcia,james.garcia@example.com,Phoenix,55.0,USB-C Hub,134.19,1,2024-07-13,online,134.19
+774,Elena Costa,elena.costa@example.com,New York,43.0,Laptop Stand,226.44,2,2025-10-03,Phone,452.88
+706,Sofia Costa,sofia.costa@example.com,PHILADELPHIA,39.0,Mechanical Keyboard,$199.34,1,"August 13, 2024",nan,199.34
+793,Sofia Dubois,SOFIA.DUBOIS@EXAMPLE.COM,Chicago ,25.0,Laptop Stand,225.71,1,"April 10, 2025",Online,225.71
+154,James Kowalski,james.kowalski@example.com,PHILADELPHIA,19.0,Mechanical Keyboard,133.65,4,03/26/2024,online,534.6
+614,Liam Garcia,liam.garcia@example.com,New York,61.0,Webcam HD,233.64,1,"July 23, 2024",Phone,233.64
+697,James Müller,james.müller@example.com, Houston,61.0,Desk Lamp,$265.54,1,23-02-2025,online,265.54
+411,Olivia Ivanov,olivia.ivanov@example.com,los angeles,40.0,USB-C Hub,$286.04,2,14-02-2025,IN-STORE,
+518,Elena Hayes,elena.hayes@example.com,Chicago ,59.0,Noise Cancelling Headphones,87.71,1,25-05-2024,Online,87.71
+45,Mateo Silva,mateo.silva@example.com,Chicago ,59.0,USB-C Hub,141.83,1,2025-04-14,nan,141.83
+626,James Hayes,james.hayes@example.com,Chicago ,54.0,Noise Cancelling Headphones,96.5,2,02/05/2025,Phone,
+391,Diego Kowalski,diego.kowalski@example.com,PHILADELPHIA,18.0,Desk Lamp,24.09,3,07-07-2025,Phone,72.27
+221,Mia Chen,mia.chen@example.com,san antonio,63.0,Laptop Stand,205.98,4,10-03-2025,Phone,823.92
+141,Sofia Costa,sofia.costa@example.com,PHILADELPHIA,63.0,Noise Cancelling Headphones,$147.16,1,"November 27, 2024",Online,147.16
+350,Diego Chen,diego.chen@example.com, Houston,35.0,Monitor Arm,$245.36,2,"October 08, 2024",online,490.72
+358,Mateo Dubois,MATEO.DUBOIS@EXAMPLE.COM,los angeles,33.0,Noise Cancelling Headphones,111.49,4,2025-01-31,Online,445.96
+134,Ava Nguyen,ava.nguyen@example.com,PHILADELPHIA,40.0,Noise Cancelling Headphones,$109.86,1,08/05/2025,nan,109.86
+262,Elena Kowalski,elena.kowalski@example.com,San Diego,31.0,Desk Lamp,68.57,3,"September 07, 2025",Phone,205.71
+279,Olivia Müller,olivia.müller@example.com,san antonio,27.0,USB-C Hub,118.51,1,07-08-2025,Phone,118.51
+80,Lucas Silva,lucas.silva@example.com,san antonio,60.0,Webcam HD,217.69,2,08/10/2024,In-Store,435.38
+847,Olivia Costa,olivia.costa@example.com, Houston,48.0,USB-C Hub,116.95,5,07-08-2024,Online,584.75
+116,Ava Costa,ava.costa@example.com,PHILADELPHIA,49.0,Noise Cancelling Headphones,$176.84,3,"August 06, 2024",Online,530.52
+729,Liam Smith,liam.smith@example.com,PHILADELPHIA,29.0,USB-C Hub,145.49,2,14-07-2025,Phone,290.98
+831,Kenji Silva,kenji.silva@example.com,san antonio,52.0,Desk Lamp,45.71,4,"April 26, 2024",IN-STORE,182.84
+381,Liam Hayes,liam.hayes@example.com,Phoenix,33.0,Monitor Arm,206.2,2,10/24/2025,Phone,412.4
+829,Sofia Park,sofia.park@example.com,PHILADELPHIA,63.0,Wireless Mouse,268.8,1,"December 26, 2024",Phone,268.8
+185,Priya Khan,priya.khan@example.com,New York,55.0,Laptop Stand,49.5,4,08-10-2025,online,198.0
+733,Olivia Schmidt,olivia.schmidt@example.com,san antonio,34.0,Laptop Stand,164.86,4,"June 25, 2024",IN-STORE,659.44
+359,Yusuf Silva,yusuf.silva@example.com,san antonio,32.0,Noise Cancelling Headphones,236.35,3,09/09/2024,IN-STORE,709.05
+37,Sofia Chen,sofia.chen@example.com,los angeles,62.0,Webcam HD,78.2,2,03/28/2024,In-Store,156.4
+340,Ava Costa,ava.costa@example.com,New York,24.0,Laptop Stand,$38.69,4,19-07-2025,nan,154.76
+747,Noah Dubois,,Chicago ,48.0,Wireless Mouse,$257.27,4,31-07-2025,Phone,1029.08
+421,Mia Hayes,mia.hayes@example.com,San Diego,54.0,Laptop Stand,151.46,2,2024-05-05,IN-STORE,302.92
+150,Kenji Müller,kenji.müller@example.com,san antonio,54.0,Mechanical Keyboard,$23.9,2,"November 09, 2025",IN-STORE,47.8
+10,Ava Silva,ava.silva@example.com,San Diego,59.0,Wireless Mouse,49.38,4,2025-11-30,IN-STORE,197.52
+46,Olivia Chen,olivia.chen@example.com,New York,34.0,Noise Cancelling Headphones,82.51,2,2024-11-25,online,165.02
+96,Ava Rossi,,Phoenix,47.0,Monitor Arm,238.56,2,08-11-2024,online,477.12
+802,Liam Smith,liam.smith@example.com,PHILADELPHIA,19.0,Laptop Stand,236.74,5,2025-11-14,Phone,1183.7
+658,Mia Nguyen,mia.nguyen@example.com,san antonio,44.0,Laptop Stand,$242.01,3,06/18/2025,In-Store,726.03
+549,Sofia Chen,sofia.chen@example.com,PHILADELPHIA,30.0,Mechanical Keyboard,107.8,5,17-03-2024,online,
+561,Liam Park,liam.park@example.com,los angeles,19.0,USB-C Hub,184.08,2,"September 22, 2025",nan,368.16
+299,Lucas Rossi,lucas.rossi@example.com,los angeles,50.0,Noise Cancelling Headphones,$95.4,1,"June 18, 2024",Phone,95.4
+291,Priya Schmidt,priya.schmidt@example.com,Chicago ,32.0,Desk Lamp,271.55,5,2025-02-11,nan,1357.75
+416,Priya Rossi,priya.rossi@example.com,PHILADELPHIA,58.0,Monitor Arm,227.13,4,"February 14, 2025",In-Store,908.52
+314,Chloe Silva,chloe.silva@example.com, Houston,29.0,Mechanical Keyboard,48.24,5,04/26/2025,nan,241.2
+422,Chloe Garcia,chloe.garcia@example.com,Chicago ,53.0,Laptop Stand,$268.32,5,"February 19, 2024",IN-STORE,1341.6
+658,Mia Nguyen,mia.nguyen@example.com,san antonio,44.0,Laptop Stand,$242.01,3,06/18/2025,In-Store,726.03
+123,Maria Schmidt,maria.schmidt@example.com,los angeles,61.0,Desk Lamp,$209.77,2,29-06-2024,nan,
+750,Elena Dubois,elena.dubois@example.com, Houston,44.0,Monitor Arm,239.07,4,03/21/2024,nan,956.28
+730,Lucas Smith,lucas.smith@example.com,San Diego,22.0,Mechanical Keyboard,158.39,3,18-09-2025,Phone,475.17
+362,Elena Schmidt,elena.schmidt@example.com, Houston,44.0,Noise Cancelling Headphones,$257.18,5,2024-09-07,Online,
+337,Elena Ivanov,elena.ivanov@example.com,Chicago ,,Laptop Stand,298.87,4,"April 01, 2025",Online,1195.48
+136,Maria Schmidt,maria.schmidt@example.com,New York,19.0,Noise Cancelling Headphones,$279.5,1,"July 29, 2025",In-Store,279.5
+757,Olivia Rossi,olivia.rossi@example.com,New York,-5.0,Laptop Stand,$74.07,5,"February 26, 2025",In-Store,370.35
+710,Ava Khan,ava.khan@example.com,Chicago ,42.0,Wireless Mouse,$47.71,2,07-10-2025,nan,95.42
+652,Lucas Nguyen,lucas.nguyen@example.com,Phoenix,35.0,USB-C Hub,84.37,2,09/13/2025,In-Store,168.74
+368,Kenji Khan,kenji.khan@example.com,Chicago ,69.0,Wireless Mouse,29.42,4,2025-08-30,Online,117.68
+494,Diego Nguyen,diego.nguyen@example.com,New York,38.0,Webcam HD,$88.97,4,"March 05, 2024",nan,355.88
+804,Noah Kowalski,noah.kowalski@example.com,san antonio,35.0,Desk Lamp,168.96,1,16-01-2025,In-Store,168.96
+620,Sofia Chen,sofia.chen@example.com,Chicago ,20.0,Monitor Arm,169.92,2,03/09/2024,online,339.84
+9,Mia Rossi,mia.rossi@example.com,PHILADELPHIA,44.0,Monitor Arm,292.05,5,11-05-2024,Online,1460.25
+98,Sofia Ivanov,sofia.ivanov@example.com,los angeles,40.0,Laptop Stand,98.8,1,11/19/2025,nan,98.8
+287,Lucas Ivanov,lucas.ivanov@example.com,los angeles,50.0,Desk Lamp,$197.02,2,2025-11-16,Phone,394.04
+349,Noah Schmidt,noah.schmidt@example.com,Chicago ,22.0,Laptop Stand,$99.66,3,08-10-2025,Online,298.98
+510,Sofia Costa,sofia.costa@example.com,San Diego,62.0,USB-C Hub,54.8,4,2024-08-12,Phone,219.2
+850,Mia Smith,mia.smith@example.com,san antonio,25.0,Mechanical Keyboard,160.14,3,06-06-2024,online,
+704,Mia Nguyen,mia.nguyen@example.com,San Diego,41.0,USB-C Hub,159.06,3,2024-04-23,Online,477.18
+22,Yusuf Kowalski,yusuf.kowalski@example.com,PHILADELPHIA,-5.0,Mechanical Keyboard,263.37,5,2024-02-07,Phone,1316.85
+483,Maria Garcia,maria.garcia@example.com,New York,34.0,Mechanical Keyboard,205.64,2,"June 27, 2024",IN-STORE,411.28
+753,James Hayes,james.hayes@example.com,san antonio,51.0,Desk Lamp,75.58,5,"January 19, 2024",In-Store,377.9
+406,Olivia Smith,olivia.smith@example.com,PHILADELPHIA,37.0,Desk Lamp,133.63,4,2025-11-25,Online,534.52
+239,Diego Ivanov,diego.ivanov@example.com,Chicago ,34.0,Noise Cancelling Headphones,$189.6,2,08-10-2024,online,379.2
+755,Liam Khan,liam.khan@example.com,New York,67.0,Desk Lamp,$77.86,3,2024-06-27,Phone,233.58
+479,Olivia Kowalski,olivia.kowalski@example.com,PHILADELPHIA,51.0,Mechanical Keyboard,$96.55,2,06/08/2025,Phone,193.1
+591,Noah Ivanov,noah.ivanov@example.com, Houston,27.0,Webcam HD,142.44,3,"November 27, 2024",online,427.32
+492,Lucas Dubois,lucas.dubois@example.com,Phoenix,31.0,Desk Lamp,$30.54,2,06/17/2025,Online,61.08
+47,Priya Smith,priya.smith@example.com,Phoenix,27.0,Desk Lamp,169.75,2,06/20/2024,Phone,339.5
+365,Yusuf Costa,,PHILADELPHIA,29.0,Wireless Mouse,143.36,3,08-07-2025,Phone,430.08
+297,Diego Schmidt,diego.schmidt@example.com,Chicago ,60.0,Noise Cancelling Headphones,22.98,1,09/06/2025,In-Store,22.98
+50,Mateo Khan,mateo.khan@example.com,New York,62.0,Wireless Mouse,213.02,5,"May 17, 2025",nan,1065.1
+488,Priya Nguyen,priya.nguyen@example.com,Phoenix,36.0,Laptop Stand,$105.12,1,"May 02, 2025",nan,105.12
+225,Maria Dubois,maria.dubois@example.com,Chicago ,44.0,USB-C Hub,166.62,3,2024-02-19,In-Store,499.86
+220,Kenji Nguyen,,New York,50.0,Noise Cancelling Headphones,150.09,4,2025-07-20,IN-STORE,600.36
+839,Ava Smith,ava.smith@example.com, Houston,63.0,Monitor Arm,214.12,4,"May 21, 2025",Phone,856.48
+720,Maria Garcia,maria.garcia@example.com,Phoenix,21.0,Monitor Arm,173.36,1,"February 22, 2024",In-Store,173.36
+648,Maria Dubois,,Phoenix,23.0,Wireless Mouse,$221.33,5,07/09/2025,nan,1106.65
+202,Priya Kowalski,priya.kowalski@example.com, Houston,69.0,Mechanical Keyboard,252.09,3,"November 13, 2025",Phone,756.27
+563,Maria Kowalski,maria.kowalski@example.com,San Diego,68.0,Webcam HD,$202.64,1,03-03-2024,nan,202.64
+623,Lucas Rossi,lucas.rossi@example.com,Phoenix,52.0,Webcam HD,70.49,2,04-06-2024,In-Store,140.98
+736,Ava Müller,ava.müller@example.com,Phoenix,53.0,USB-C Hub,$84.47,1,04/28/2025,online,84.47
+64,Noah Schmidt,noah.schmidt@example.com,Phoenix,63.0,USB-C Hub,$101.34,3,12-09-2025,IN-STORE,304.02
+605,Olivia Park,olivia.park@example.com,PHILADELPHIA,30.0,Wireless Mouse,$236.77,2,09/29/2024,Phone,473.54
+246,Noah Park,noah.park@example.com,PHILADELPHIA,30.0,Mechanical Keyboard,225.66,3,02/18/2025,nan,676.98
+443,Priya Dubois,,PHILADELPHIA,58.0,Wireless Mouse,185.43,3,01/18/2025,nan,556.29
+778,Lucas Costa,lucas.costa@example.com,New York,69.0,Wireless Mouse,$119.29,5,"July 19, 2024",online,596.45
+575,Elena Hayes,elena.hayes@example.com,San Diego,36.0,Mechanical Keyboard,230.43,4,11/18/2024,In-Store,921.72
+1,Diego Kowalski,diego.kowalski@example.com,New York,39.0,Desk Lamp,269.49,3,01/14/2024,online,
+540,Maria Silva,maria.silva@example.com,PHILADELPHIA,38.0,Wireless Mouse,156.24,2,03-05-2025,Online,312.48
+763,Olivia Park,olivia.park@example.com,los angeles,43.0,Laptop Stand,134.86,4,2024-05-06,online,539.44
+690,Liam Müller,liam.müller@example.com,Phoenix,58.0,USB-C Hub,267.57,1,"January 01, 2025",In-Store,267.57
+188,Maria Hayes,maria.hayes@example.com,Chicago ,63.0,Webcam HD,$266.07,5,06-02-2024,Online,1330.35
+407,Mateo Hayes,mateo.hayes@example.com,New York,38.0,Desk Lamp,$299.06,5,"June 18, 2025",Online,1495.3
+149,Kenji Smith,kenji.smith@example.com,Chicago ,58.0,USB-C Hub,236.38,1,"June 25, 2024",IN-STORE,236.38
+752,Mateo Garcia,mateo.garcia@example.com, Houston,44.0,Noise Cancelling Headphones,181.98,1,16-10-2025,nan,181.98
+27,Sofia Smith,sofia.smith@example.com,New York,51.0,Desk Lamp,$228.7,3,11-04-2024,Online,686.1
+462,Elena Ivanov,,PHILADELPHIA,68.0,Mechanical Keyboard,226.68,5,21-05-2024,Online,1133.4
+671,Kenji Müller,,New York,55.0,Laptop Stand,$258.41,2,2024-04-09,Phone,516.82
+656,Mateo Garcia,mateo.garcia@example.com, Houston,48.0,Desk Lamp,141.27,3,2025-08-26,nan,423.81
+60,Diego Park,diego.park@example.com,Chicago ,,Monitor Arm,114.35,2,05/12/2025,Phone,228.7
+715,Sofia Khan,sofia.khan@example.com,san antonio,-5.0,Webcam HD,$20.63,1,"March 25, 2024",Phone,20.63
+327,Liam Silva,,New York,27.0,Mechanical Keyboard,153.18,3,03/20/2024,In-Store,459.54
+425,Mateo Rossi,mateo.rossi@example.com,Phoenix,45.0,Wireless Mouse,90.84,3,05/13/2025,Online,272.52
+721,Elena Schmidt,,Chicago ,-5.0,USB-C Hub,38.5,5,"June 23, 2025",online,192.5
+478,Liam Hayes,liam.hayes@example.com,san antonio,31.0,Webcam HD,50.52,1,"January 23, 2024",In-Store,50.52
+44,Priya Costa,priya.costa@example.com,san antonio,33.0,Noise Cancelling Headphones,$221.1,2,19-04-2025,online,442.2
+662,Liam Dubois,liam.dubois@example.com,PHILADELPHIA,57.0,USB-C Hub,297.3,4,18-10-2025,In-Store,1189.2
+636,Priya Ivanov,priya.ivanov@example.com,Chicago ,41.0,Noise Cancelling Headphones,247.79,1,30-11-2025,Phone,247.79
+529,Lucas Müller,lucas.müller@example.com,Phoenix,35.0,Desk Lamp,$186.61,3,19-10-2024,Online,559.83
+737,Lucas Hayes,lucas.hayes@example.com, Houston,28.0,Wireless Mouse,224.51,5,09/22/2024,online,1122.55
+484,Maria Chen,maria.chen@example.com,San Diego,57.0,Webcam HD,$132.14,2,09/25/2025,nan,264.28
+219,James Ivanov,james.ivanov@example.com,Phoenix,41.0,Noise Cancelling Headphones,191.59,4,"May 18, 2025",Phone,766.36
+742,Olivia Dubois,olivia.dubois@example.com,san antonio,18.0,Laptop Stand,$17.53,5,2024-08-13,IN-STORE,87.65
+292,Priya Nguyen,priya.nguyen@example.com,New York,58.0,Laptop Stand,$72.97,3,29-11-2024,online,218.91
+820,Maria Smith,maria.smith@example.com, Houston,47.0,Mechanical Keyboard,33.93,5,2025-01-08,Phone,169.65
+610,Sofia Smith,sofia.smith@example.com,los angeles,18.0,Desk Lamp,$256.99,4,2025-07-04,Phone,1027.96
+486,Chloe Chen,,los angeles,31.0,Mechanical Keyboard,42.51,4,22-05-2024,online,170.04
+126,Lucas Kowalski,lucas.kowalski@example.com,los angeles,49.0,Laptop Stand,$92.45,3,27-11-2025,Online,277.35
+803,Elena Kowalski,ELENA.KOWALSKI@EXAMPLE.COM,San Diego,55.0,Laptop Stand,192.33,1,"January 22, 2024",online,192.33
+62,Priya Rossi,priya.rossi@example.com,los angeles,,Laptop Stand,47.5,3,"March 02, 2025",Online,142.5
+82,Chloe Nguyen,chloe.nguyen@example.com,New York,23.0,Mechanical Keyboard,113.6,2,"November 26, 2025",Online,227.2
+681,Noah Costa,noah.costa@example.com,San Diego,61.0,Noise Cancelling Headphones,165.34,2,02/02/2024,IN-STORE,330.68
+325,Priya Smith,priya.smith@example.com,los angeles,62.0,Webcam HD,290.41,4,02-12-2024,Online,1161.64
+386,Yusuf Garcia,yusuf.garcia@example.com,New York,31.0,Webcam HD,142.32,2,12/02/2024,nan,284.64
+225,Maria Dubois,maria.dubois@example.com,Chicago ,44.0,USB-C Hub,166.62,3,2024-02-19,In-Store,499.86
+57,Priya Park,PRIYA.PARK@EXAMPLE.COM,San Diego,68.0,Noise Cancelling Headphones,160.17,4,2024-12-09,nan,640.68
+20,Diego Ivanov,diego.ivanov@example.com,los angeles,28.0,Mechanical Keyboard,189.3,2,"October 19, 2024",IN-STORE,378.6
+560,Mia Dubois,mia.dubois@example.com, Houston,31.0,Webcam HD,145.03,5,"March 21, 2025",online,725.15
+87,Priya Ivanov,priya.ivanov@example.com,Chicago ,41.0,Mechanical Keyboard,95.38,2,03/08/2024,Phone,190.76
+759,Kenji Chen,kenji.chen@example.com,PHILADELPHIA,18.0,Wireless Mouse,63.8,5,2025-08-08,In-Store,319.0
+650,Noah Smith,,Chicago ,19.0,Mechanical Keyboard,199.09,2,14-08-2024,IN-STORE,
+317,Diego Nguyen,diego.nguyen@example.com,los angeles,69.0,USB-C Hub,$292.38,5,05-05-2024,In-Store,1461.9
+35,James Schmidt,james.schmidt@example.com,san antonio,60.0,Noise Cancelling Headphones,$32.4,4,2024-07-07,online,129.6
+809,Diego Park,diego.park@example.com,PHILADELPHIA,65.0,Mechanical Keyboard,257.15,1,2024-09-04,nan,257.15
+139,Mateo Schmidt,mateo.schmidt@example.com,los angeles,49.0,Webcam HD,134.33,3,02/11/2024,online,402.99
+767,Maria Müller,maria.müller@example.com,PHILADELPHIA,65.0,Webcam HD,$31.8,3,2024-04-19,online,95.4
+589,Sofia Khan,sofia.khan@example.com,San Diego,59.0,USB-C Hub,223.23,3,2024-10-15,IN-STORE,669.69
+499,Ava Kowalski,ava.kowalski@example.com,Chicago ,27.0,Monitor Arm,$204.57,5,"July 12, 2025",In-Store,1022.85
+539,Mateo Chen,mateo.chen@example.com,PHILADELPHIA,23.0,Mechanical Keyboard,57.22,5,28-06-2024,Phone,286.1
+801,Kenji Garcia,kenji.garcia@example.com,los angeles,47.0,Wireless Mouse,16.7,5,"October 05, 2024",In-Store,83.5
+556,Maria Smith,maria.smith@example.com,PHILADELPHIA,50.0,Desk Lamp,101.72,4,04-05-2024,nan,406.88
+97,Mia Chen,mia.chen@example.com,los angeles,27.0,Monitor Arm,105.37,4,2024-09-15,IN-STORE,421.48
+84,Mia Silva,MIA.SILVA@EXAMPLE.COM,san antonio,41.0,Webcam HD,117.9,1,"April 22, 2025",IN-STORE,117.9
+447,Mia Smith,,San Diego,45.0,Mechanical Keyboard,173.52,3,03/12/2024,Online,520.56
+475,Mia Dubois,mia.dubois@example.com,New York,51.0,Desk Lamp,$31.19,5,2024-04-05,IN-STORE,155.95
+765,Maria Silva,maria.silva@example.com,Phoenix,51.0,Mechanical Keyboard,131.7,5,04/24/2025,Online,658.5
+367,Sofia Schmidt,sofia.schmidt@example.com,los angeles,51.0,Wireless Mouse,$289.23,1,25-04-2024,online,289.23
+698,Liam Kowalski,liam.kowalski@example.com,San Diego,63.0,Monitor Arm,295.46,5,2025-04-24,Online,1477.3
+586,Ava Müller,ava.müller@example.com,PHILADELPHIA,31.0,Monitor Arm,$87.74,4,2024-08-20,IN-STORE,350.96
+833,Noah Kowalski,noah.kowalski@example.com,New York,42.0,Monitor Arm,$54.22,4,03-09-2025,nan,216.88
+761,Elena Silva,elena.silva@example.com,San Diego,26.0,USB-C Hub,133.1,1,2024-08-07,online,133.1
+402,Noah Ivanov,noah.ivanov@example.com,Chicago ,62.0,Desk Lamp,$298.32,5,05/22/2025,nan,1491.6
+760,Liam Smith,liam.smith@example.com,San Diego,49.0,Noise Cancelling Headphones,$144.14,4,"September 28, 2025",Online,576.56
+393,Mia Dubois,mia.dubois@example.com,New York,18.0,Laptop Stand,$24.57,3,07-01-2025,IN-STORE,73.71
+834,Maria Smith,maria.smith@example.com,los angeles,36.0,Laptop Stand,198.02,1,07-02-2025,nan,198.02
+746,Maria Ivanov,maria.ivanov@example.com,san antonio,47.0,Monitor Arm,141.53,2,"March 10, 2024",Online,283.06
+272,Priya Müller,priya.müller@example.com,Phoenix,54.0,USB-C Hub,$25.52,5,"January 14, 2024",IN-STORE,127.6
+507,Yusuf Silva,yusuf.silva@example.com,Chicago ,35.0,USB-C Hub,$126.36,2,"August 15, 2025",online,252.72
+783,Mateo Silva,mateo.silva@example.com,San Diego,43.0,Wireless Mouse,$234.22,4,04/15/2025,Phone,936.88
+435,Chloe Nguyen,chloe.nguyen@example.com,San Diego,54.0,USB-C Hub,109.75,5,23-04-2025,online,548.75
+649,Diego Hayes,diego.hayes@example.com,Chicago ,69.0,Mechanical Keyboard,$167.83,1,"September 26, 2025",nan,167.83
+808,Yusuf Smith,yusuf.smith@example.com,los angeles,67.0,Monitor Arm,$271.38,2,"September 08, 2024",nan,542.76
+562,Noah Silva,noah.silva@example.com,San Diego,40.0,Mechanical Keyboard,$160.66,3,06/23/2024,online,481.98
+208,Lucas Costa,lucas.costa@example.com,los angeles,64.0,Wireless Mouse,256.4,5,26-11-2025,Online,1282.0
+320,Mia Hayes,mia.hayes@example.com,Phoenix,41.0,Mechanical Keyboard,253.67,1,10/30/2025,In-Store,
+308,Elena Chen,elena.chen@example.com,Phoenix,62.0,USB-C Hub,$45.06,2,"August 29, 2024",In-Store,90.12
+133,Ava Costa,ava.costa@example.com,Chicago ,,Wireless Mouse,288.42,5,2024-03-28,In-Store,1442.1
+51,Priya Ivanov,priya.ivanov@example.com, Houston,33.0,Monitor Arm,$139.08,1,26-06-2025,nan,139.08
+239,Diego Ivanov,diego.ivanov@example.com,Chicago ,34.0,Noise Cancelling Headphones,$189.6,2,08-10-2024,online,379.2
+565,Diego Chen,diego.chen@example.com,Phoenix,31.0,Webcam HD,$23.48,4,2025-01-17,IN-STORE,93.92
+593,Kenji Hayes,kenji.hayes@example.com,New York,67.0,Webcam HD,211.2,2,08-10-2025,Online,422.4
+451,Mia Hayes,mia.hayes@example.com,Phoenix,26.0,USB-C Hub,24.53,3,10-07-2024,IN-STORE,73.59
+32,Chloe Kowalski,chloe.kowalski@example.com, Houston,60.0,Laptop Stand,59.46,3,2024-12-02,In-Store,178.38
+122,Lucas Costa,lucas.costa@example.com,los angeles,34.0,Noise Cancelling Headphones,$58.11,5,2025-06-01,online,290.55
+212,Maria Rossi,maria.rossi@example.com,Chicago ,57.0,Webcam HD,107.62,2,10/12/2024,IN-STORE,215.24
+352,Diego Garcia,diego.garcia@example.com, Houston,44.0,USB-C Hub,271.68,4,2024-12-01,In-Store,1086.72
+455,Chloe Garcia,chloe.garcia@example.com,Chicago ,45.0,Wireless Mouse,55.39,4,24-08-2024,Online,221.56
+303,Noah Nguyen,noah.nguyen@example.com,san antonio,51.0,Wireless Mouse,228.86,4,10/09/2024,In-Store,915.44
+709,Priya Rossi,priya.rossi@example.com,New York,68.0,Wireless Mouse,59.77,5,"April 03, 2025",In-Store,298.85
+89,Mia Garcia,mia.garcia@example.com,PHILADELPHIA,68.0,Wireless Mouse,187.14,4,22-11-2025,Online,748.56
+326,Olivia Kowalski,,Phoenix,22.0,USB-C Hub,117.02,4,10-02-2024,IN-STORE,468.08
+324,Sofia Khan,sofia.khan@example.com,New York,62.0,USB-C Hub,278.14,4,"July 20, 2024",nan,1112.56
+256,Lucas Rossi,lucas.rossi@example.com,san antonio,41.0,Mechanical Keyboard,177.96,5,2025-04-18,Online,889.8
+571,Sofia Ivanov,sofia.ivanov@example.com,San Diego,60.0,Noise Cancelling Headphones,$262.77,1,2024-11-04,In-Store,262.77
+546,Mia Silva,mia.silva@example.com,Chicago ,47.0,Noise Cancelling Headphones,112.59,1,05/01/2024,In-Store,112.59
+551,Sofia Chen,,los angeles,18.0,Noise Cancelling Headphones,$233.1,5,2025-11-22,online,1165.5
+360,Ava Hayes,ava.hayes@example.com,San Diego,33.0,Laptop Stand,$214.89,2,17-02-2025,nan,429.78
+52,Ava Garcia,AVA.GARCIA@EXAMPLE.COM,San Diego,18.0,Noise Cancelling Headphones,45.52,4,13-11-2024,IN-STORE,182.08
+773,Ava Schmidt,ava.schmidt@example.com,San Diego,42.0,Desk Lamp,171.78,2,"December 03, 2024",nan,343.56
+103,James Garcia,,San Diego,68.0,Desk Lamp,28.98,2,2024-01-07,Phone,57.96
+196,Lucas Schmidt,lucas.schmidt@example.com,los angeles,20.0,Monitor Arm,$135.43,3,12-01-2024,Phone,406.29
+680,Liam Nguyen,liam.nguyen@example.com,los angeles,24.0,Laptop Stand,201.93,3,04-09-2024,Phone,605.79
+806,Noah Rossi,noah.rossi@example.com,San Diego,56.0,Desk Lamp,121.27,4,"October 12, 2024",IN-STORE,485.08
+629,Chloe Chen,,New York,63.0,Wireless Mouse,$209.48,4,10/26/2024,IN-STORE,837.92
+125,Ava Costa,ava.costa@example.com,New York,48.0,Noise Cancelling Headphones,48.09,2,16-01-2024,Phone,96.18
+405,Noah Silva,noah.silva@example.com, Houston,53.0,Mechanical Keyboard,139.75,3,2024-05-07,Online,419.25
+731,Diego Müller,diego.müller@example.com,los angeles,45.0,Laptop Stand,150.61,1,"January 10, 2025",In-Store,150.61
+288,Elena Müller,elena.müller@example.com,PHILADELPHIA,61.0,Webcam HD,$218.76,4,02/24/2024,online,875.04
+832,Noah Hayes,,San Diego,61.0,Wireless Mouse,$206.95,1,2024-02-16,IN-STORE,206.95
+48,Sofia Nguyen,sofia.nguyen@example.com,Phoenix,23.0,Laptop Stand,282.0,1,06/24/2024,Phone,282.0
+726,Liam Schmidt,liam.schmidt@example.com,New York,27.0,Desk Lamp,146.64,1,24-12-2024,online,146.64
+588,Mia Smith,mia.smith@example.com, Houston,-5.0,Laptop Stand,37.36,1,30-08-2024,Phone,37.36
+608,Mateo Park,,Chicago ,55.0,Desk Lamp,77.31,5,"August 04, 2024",online,386.55
+434,Olivia Silva,olivia.silva@example.com,san antonio,50.0,Monitor Arm,47.93,4,11/16/2025,Online,191.72
+675,Liam Hayes,liam.hayes@example.com,San Diego,46.0,Webcam HD,78.9,3,2025-03-07,In-Store,236.7
+264,Priya Kowalski,PRIYA.KOWALSKI@EXAMPLE.COM,Chicago ,-5.0,USB-C Hub,$92.68,1,2024-02-20,Online,92.68
+361,Priya Garcia,priya.garcia@example.com, Houston,,Noise Cancelling Headphones,$264.39,3,2024-12-28,nan,793.17
+76,Noah Khan,noah.khan@example.com, Houston,48.0,Wireless Mouse,228.75,1,13-06-2024,IN-STORE,228.75
+467,Liam Kowalski,liam.kowalski@example.com,Chicago ,65.0,Webcam HD,269.07,1,2024-10-11,online,269.07
+300,Liam Schmidt,liam.schmidt@example.com,New York,57.0,Wireless Mouse,$21.63,1,"September 05, 2024",IN-STORE,21.63
+535,Ava Costa,ava.costa@example.com,San Diego,32.0,Noise Cancelling Headphones,22.13,1,11/17/2025,Phone,22.13
+585,Ava Schmidt,ava.schmidt@example.com,los angeles,20.0,Wireless Mouse,$58.73,4,10/09/2024,nan,234.92
+494,Diego Nguyen,diego.nguyen@example.com,New York,38.0,Webcam HD,$88.97,4,"March 05, 2024",nan,355.88
+528,Elena Khan,ELENA.KHAN@EXAMPLE.COM,Phoenix,65.0,Desk Lamp,207.77,4,16-03-2024,nan,831.08
+169,Liam Ivanov,liam.ivanov@example.com,New York,33.0,Wireless Mouse,78.86,1,2024-12-03,nan,78.86

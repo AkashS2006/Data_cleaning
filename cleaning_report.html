@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Scrub — Data Quality Report</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.4/chart.umd.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#21241B; --ink-2:#2C3024; --paper:#F6F4ED; --paper-2:#EEEADD;
+    --line:#D9D4C2; --sage:#5C7A52; --clay:#B5602F; --umber:#8C6A3F; --rust:#A14431;
+    --slate:#666051; --text:#1C1A14;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--text);font-family:'Inter',sans-serif;}
+  .app{display:grid;grid-template-columns:248px 1fr;min-height:100vh;}
+
+  .sidebar{background:var(--ink);color:#E7E8DD;padding:28px 22px;display:flex;flex-direction:column;gap:24px;}
+  .brand .mark{font-family:'Fraunces',serif;font-size:22px;font-weight:700;color:#fff;}
+  .brand .sub{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:#C7DDAA;margin-top:2px;}
+  .brand{border-bottom:1px solid rgba(231,232,221,0.16);padding-bottom:18px;}
+
+  .step-list{display:flex;flex-direction:column;gap:3px;}
+  .step-list h4{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:#A6A990;margin:0 0 6px;}
+  .step{font-size:11.5px;line-height:1.5;padding:8px 9px;border-radius:5px;border-left:2px solid rgba(231,232,221,0.25);color:#D4D6C7;}
+  .step b{color:#fff;}
+  .step:hover{background:rgba(231,232,221,0.06);}
+
+  .main{padding:30px 36px 50px;}
+  .title-block h1{font-family:'Fraunces',serif;font-size:30px;margin:0;font-weight:700;}
+  .title-block p{margin:4px 0 22px;color:var(--slate);font-size:13px;}
+
+  .kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px;}
+  .kpi{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 18px;border-top:3px solid var(--sage);}
+  .kpi:nth-child(2){border-top-color:var(--clay);}
+  .kpi:nth-child(3){border-top-color:var(--umber);}
+  .kpi:nth-child(4){border-top-color:var(--rust);}
+  .kpi .label{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--slate);}
+  .kpi .value{font-family:'Fraunces',serif;font-size:26px;font-weight:600;margin:6px 0 4px;}
+  .kpi .sub{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--slate);}
+  .kpi .sub.good{color:var(--sage);}
+
+  .panel{background:#fff;border:1px solid var(--line);border-radius:6px;padding:18px 20px;margin-bottom:16px;}
+  .panel h3{font-family:'Fraunces',serif;font-size:15px;font-weight:600;margin:0 0 12px;display:flex;justify-content:space-between;align-items:center;}
+  .panel h3 span.tag{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--slate);font-weight:400;}
+  .chart-wrap{position:relative;height:280px;}
+  .grid-row{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;}
+
+  .score-bar{display:flex;align-items:center;gap:16px;}
+  .score-num{font-family:'Fraunces',serif;font-size:44px;font-weight:700;color:var(--sage);}
+  .score-track{flex:1;height:10px;background:var(--paper-2);border-radius:6px;overflow:hidden;}
+  .score-fill{height:100%;background:linear-gradient(90deg,var(--clay),var(--sage));border-radius:6px;}
+
+  table{width:100%;border-collapse:collapse;font-size:12.5px;}
+  th{text-align:left;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:0.8px;text-transform:uppercase;color:var(--slate);padding:7px 6px;border-bottom:1px solid var(--line);}
+  td{padding:8px 6px;border-bottom:1px solid var(--paper-2);}
+  td.num,th.num{text-align:right;font-family:'JetBrains Mono',monospace;}
+  tr:hover td{background:var(--paper-2);}
+  .pill{display:inline-block;padding:2px 8px;border-radius:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;}
+  .pill.fixed{background:rgba(92,122,82,0.15);color:var(--sage);}
+  .pill.remaining{background:rgba(161,68,49,0.12);color:var(--rust);}
+
+  .footer-note{margin-top:8px;color:var(--slate);font-size:11.5px;font-family:'JetBrains Mono',monospace;}
+
+  @media (max-width:980px){
+    .app{grid-template-columns:1fr;}
+    .kpi-row{grid-template-columns:repeat(2,1fr);}
+    .grid-row{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="mark">Scrub</div>
+      <div class="sub">Data Quality Report</div>
+    </div>
+
+    <div class="step-list">
+      <h4>Pipeline Steps Run</h4>
+      <div id="stepList"></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="title-block">
+      <h1>Data Cleaning &amp; Reporting Automation</h1>
+      <p>Automated summary of the cleaning pipeline — what was found, what was fixed, and what's left to review.</p>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="label">Rows</div><div class="value" id="kpiRows">—</div><div class="sub" id="kpiRowsSub"></div></div>
+      <div class="kpi"><div class="label">Duplicates Removed</div><div class="value" id="kpiDupes">—</div><div class="sub">exact row matches</div></div>
+      <div class="kpi"><div class="label">Missing Values Fixed</div><div class="value" id="kpiMissingFixed">—</div><div class="sub" id="kpiMissingSub"></div></div>
+      <div class="kpi"><div class="label">Completeness</div><div class="value" id="kpiCompleteness">—</div><div class="sub good" id="kpiCompletenessSub"></div></div>
+    </div>
+
+    <div class="panel">
+      <h3>Data Quality Score <span class="tag">COMPLETENESS, POST-CLEAN</span></h3>
+      <div class="score-bar">
+        <div class="score-num" id="scoreNum">—</div>
+        <div class="score-track"><div class="score-fill" id="scoreFill" style="width:0%"></div></div>
+      </div>
+    </div>
+
+    <div class="grid-row">
+      <div class="panel">
+        <h3>Missing Values by Column <span class="tag">BEFORE vs. AFTER</span></h3>
+        <div class="chart-wrap"><canvas id="missingChart"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3>Row Volume <span class="tag">BEFORE vs. AFTER</span></h3>
+        <div class="chart-wrap"><canvas id="rowsChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>Column-Level Detail <span class="tag">ISSUES RESOLVED</span></h3>
+      <table>
+        <thead><tr><th>Column</th><th class="num">Missing Before</th><th class="num">Missing After</th><th class="num">Fixed</th><th>Status</th></tr></thead>
+        <tbody id="colTable"></tbody>
+      </table>
+    </div>
+
+    <div class="footer-note" id="footerNote"></div>
+  </main>
+</div>
+
+<script id="report-data" type="application/json">{
+  "input_file": "messy_orders.csv",
+  "rows_before": 890,
+  "rows_after": 850,
+  "duplicates_removed": 40,
+  "missing_total_before": 312,
+  "missing_total_after": 212,
+  "missing_by_column_before": {
+    "OrderID": 0,
+    "CustomerName": 0,
+    "Email": 70,
+    "City": 0,
+    "Age": 47,
+    "Product": 0,
+    "UnitPrice": 0,
+    "Quantity": 0,
+    "OrderDate": 0,
+    "Channel": 154,
+    "Revenue": 41
+  },
+  "missing_by_column_after": {
+    "OrderID": 0,
+    "CustomerName": 0,
+    "Email": 67,
+    "City": 0,
+    "Age": 0,
+    "Product": 0,
+    "UnitPrice": 0,
+    "Quantity": 0,
+    "OrderDate": 0,
+    "Channel": 145,
+    "Revenue": 0,
+    "EmailMissing": 0
+  },
+  "completeness_pct_before": 96.8,
+  "completeness_pct_after": 97.9,
+  "actions_log": [
+    "Loaded raw file: 890 rows x 11 columns.",
+    "Standardized text formatting in 'CustomerName' (trimmed whitespace, normalized casing).",
+    "Standardized text formatting in 'City' (trimmed whitespace, normalized casing).",
+    "Standardized text formatting in 'Product' (trimmed whitespace, normalized casing).",
+    "Standardized text formatting in 'Channel' (trimmed whitespace, normalized casing).",
+    "Parsed 'UnitPrice' as numeric, stripping currency symbols (337 values reformatted).",
+    "Flagged 27 implausible 'Age' values (negative or >110) as missing.",
+    "Parsed 'OrderDate' from mixed date formats (0 values could not be parsed and are now null).",
+    "'Email': Lowercased for consistency; 70 missing values flagged via 'EmailMissing' (not imputed \u2014 contact info shouldn't be guessed).",
+    "'Age': 74 missing/invalid values imputed with median age (45).",
+    "'Revenue': 41 missing values recomputed as UnitPrice x Quantity (0 remain null where inputs were also missing).",
+    "Removed 40 duplicate rows (full-row match)."
+  ]
+}</script>
+<script>
+const R = JSON.parse(document.getElementById('report-data').textContent);
+
+document.getElementById('kpiRows').textContent = R.rows_after.toLocaleString();
+document.getElementById('kpiRowsSub').textContent = `from ${R.rows_before.toLocaleString()} raw rows`;
+document.getElementById('kpiDupes').textContent = R.duplicates_removed;
+const missingFixed = R.missing_total_before - R.missing_total_after;
+document.getElementById('kpiMissingFixed').textContent = missingFixed;
+document.getElementById('kpiMissingSub').textContent = `${R.missing_total_before} → ${R.missing_total_after} remaining`;
+document.getElementById('kpiCompleteness').textContent = R.completeness_pct_after + '%';
+document.getElementById('kpiCompletenessSub').textContent = `up from ${R.completeness_pct_before}%`;
+
+document.getElementById('scoreNum').textContent = R.completeness_pct_after + '%';
+document.getElementById('scoreFill').style.width = R.completeness_pct_after + '%';
+
+document.getElementById('footerNote').textContent =
+  `Source: ${R.input_file} · pipeline ran ${R.actions_log.length} steps · ${R.duplicates_removed} duplicate rows removed · ${missingFixed} missing/invalid values resolved`;
+
+// Step list
+const stepWrap = document.getElementById('stepList');
+R.actions_log.forEach((s,i)=>{
+  const div = document.createElement('div');
+  div.className = 'step';
+  div.innerHTML = `<b>${i+1}.</b> ${s}`;
+  stepWrap.appendChild(div);
+});
+
+// Missing values by column chart
+const cols = Object.keys(R.missing_by_column_before);
+const before = cols.map(c=>R.missing_by_column_before[c]||0);
+const after = cols.map(c=>R.missing_by_column_after[c]||0);
+new Chart(document.getElementById('missingChart'), {
+  type:'bar',
+  data:{ labels:cols, datasets:[
+    { label:'Before', data:before, backgroundColor:'#A14431', borderRadius:3 },
+    { label:'After', data:after, backgroundColor:'#5C7A52', borderRadius:3 },
+  ]},
+  options:{ responsive:true, maintainAspectRatio:false,
+    plugins:{ legend:{ position:'bottom', labels:{boxWidth:10,font:{size:10.5}} } },
+    scales:{ x:{ ticks:{font:{size:9.5}}, grid:{display:false} }, y:{ grid:{color:'#EEEADD'} } } }
+});
+
+// Row volume chart
+new Chart(document.getElementById('rowsChart'), {
+  type:'bar',
+  data:{ labels:['Before','After'], datasets:[{
+    data:[R.rows_before, R.rows_after], backgroundColor:['#A14431','#5C7A52'], borderRadius:4
+  }]},
+  options:{ responsive:true, maintainAspectRatio:false,
+    plugins:{ legend:{display:false} },
+    scales:{ y:{ grid:{color:'#EEEADD'} }, x:{ grid:{display:false} } } }
+});
+
+// Column detail table
+const tbody = document.getElementById('colTable');
+cols.forEach(c=>{
+  const b = R.missing_by_column_before[c]||0;
+  const a = R.missing_by_column_after[c]||0;
+  const fixed = b - a;
+  const tr = document.createElement('tr');
+  const status = a===0 ? '<span class="pill fixed">Resolved</span>' :
+                 fixed>0 ? '<span class="pill remaining">Partially fixed</span>' :
+                 b===0 ? '<span class="pill fixed">Clean</span>' : '<span class="pill remaining">Needs review</span>';
+  tr.innerHTML = `<td>${c}</td><td class="num">${b}</td><td class="num">${a}</td><td class="num">${fixed}</td><td>${status}</td>`;
+  tbody.appendChild(tr);
+});
+</script>
+</body>
+</html>
